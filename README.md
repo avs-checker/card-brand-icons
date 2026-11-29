@@ -43,7 +43,7 @@
 
 银行卡片正面设计图（空白卡面，无芯片 / 无卡号），统一 **1000×630 WebP**，比例 1.586，用于卡面展示。
 
-全部平铺在 `cardfaces/` 下，文件名 `NNNN_card.svg`（0001~0390 连续编号），共 **290** 张。原始来源：uscardforum / cloudfront / paypal / cubeupload / 微信。
+全部平铺在 `cardfaces/` 下，文件名 `NNNN_card.svg`（编号连续，缺号即已剔除），共 **272** 张。来源：uscardforum / cloudfront / paypal / cubeupload（微信截条已剔除）。
 
 ```text
 https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/cardfaces/0231_card.svg
