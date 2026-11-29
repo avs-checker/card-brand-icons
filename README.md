@@ -53,3 +53,6 @@ https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/cardfaces/us
 ```
 
 文件名为序号，与银行对应关系见 `cardfaces/index.csv`（待人工标注）。
+
+每张图同时提供 `.webp`（18 KB 级，网页用）与同名 `.svg`（内嵌 WebP 的 1000×630 容器，矢量容器 + 原始像素）。
+
