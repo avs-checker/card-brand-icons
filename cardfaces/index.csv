@@ -1,273 +1,1166 @@
-file,is_full_card,bank,brand,country,notes
-cardfaces/acorns-0373.svg,true,ACORNS,visa,UNITED STATES,绿底橡果debit
-cardfaces/agricultural-bank-of-china-0155.svg,true,AGRICULTURAL BANK OF CHINA,unionpay,CHINA,农行借记绿水滴
-cardfaces/agricultural-bank-of-china-0166.svg,true,AGRICULTURAL BANK OF CHINA,unionpay,CHINA,白金信用卡
-cardfaces/albert-0194.svg,true,ALBERT,mastercard,UNITED STATES,App借记卡
-cardfaces/ally-0195.svg,true,ALLY,mastercard,UNITED STATES,借记卡
-cardfaces/american-express-0128.svg,true,AMERICAN EXPRESS,amex,,Amex卡背面
-cardfaces/american-express-0131.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,万豪联名美运
-cardfaces/american-express-0138.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,Business Cash
-cardfaces/american-express-0140.svg,true,AMERICAN EXPRESS,amex,FRANCE,运通空白模板卡
-cardfaces/american-express-0196.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,百夫长Business
-cardfaces/american-express-0197.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,亚马逊商务黑卡
-cardfaces/american-express-0199.svg,true,AMERICAN EXPRESS,amex,,商务加卡
-cardfaces/american-express-0200.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,运通BlueCash
-cardfaces/american-express-0201.svg,true,AMERICAN EXPRESS,amex,,Amex卡背面
-cardfaces/american-express-0202.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,Business绿
-cardfaces/american-express-0205.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,百夫长绿卡
-cardfaces/american-express-0206.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,希尔顿蓝卡
-cardfaces/american-express-0207.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,希尔顿荣誉客会
-cardfaces/american-express-0208.svg,true,AMERICAN EXPRESS,amex,,Hilton联名
-cardfaces/american-express-0209.svg,true,AMERICAN EXPRESS,amex,,万豪联名
-cardfaces/american-express-0210.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,运通万豪联名卡
-cardfaces/american-express-0212.svg,true,AMERICAN EXPRESS,amex,,百夫长银卡
-cardfaces/american-express-0213.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,Schwab联名白金
-cardfaces/american-express-0214.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,商务卡酒红
-cardfaces/american-express-0341.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,Business金
-cardfaces/american-express-0342.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,花卉版
-cardfaces/american-express-0364.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,百夫长金卡空白
-cardfaces/american-express-0374.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,金卡百夫长空白
-cardfaces/american-express-0375.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,完整正面
-cardfaces/american-express-0385.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,Delta联名
-cardfaces/aod-federal-credit-union-0152.svg,true,AOD FEDERAL CREDIT UNION,visa,UNITED STATES,国旗图案
-cardfaces/apple-cash-0168.svg,true,APPLE CASH,visa,UNITED STATES,苹果现金虚拟卡
-cardfaces/banana-republic-0326.svg,true,BANANA REPUBLIC,visa,UNITED STATES,香蕉共和国灰卡
-cardfaces/bank-of-america-0117.svg,true,BANK OF AMERICA,visa,UNITED STATES,美银校友联名借记
-cardfaces/bank-of-america-0151.svg,true,BANK OF AMERICA,visa,UNITED STATES,完整卡面
-cardfaces/bank-of-america-0179.svg,true,BANK OF AMERICA,visa,UNITED STATES,美银雕像借记卡
-cardfaces/bank-of-america-0218.svg,true,BANK OF AMERICA,mastercard,UNITED STATES,美银白底模板
-cardfaces/bank-of-america-0224.svg,true,BANK OF AMERICA,visa,UNITED STATES,粉红丝带联名
-cardfaces/bank-of-america-0225.svg,true,BANK OF AMERICA,visa,UNITED STATES,WWF虎面
-cardfaces/bank-of-america-0227.svg,true,BANK OF AMERICA,mastercard,UNITED STATES,卡其斜纹
-cardfaces/bank-of-america-0230.svg,true,BANK OF AMERICA,mastercard,,定制返现
-cardfaces/bank-of-america-0231.svg,true,BANK OF AMERICA,visa,UNITED STATES,现金返现卡
-cardfaces/bank-of-america-0232.svg,true,BANK OF AMERICA,visa,UNITED STATES,美银红色借记卡
-cardfaces/bank-of-america-0234.svg,true,BANK OF AMERICA,visa,UNITED STATES,Premium Rewards
-cardfaces/bank-of-america-0236.svg,true,BANK OF AMERICA,visa,UNITED STATES,UCI校友
-cardfaces/bank-of-america-0237.svg,true,BANK OF AMERICA,visa,UNITED STATES,密歇根校友
-cardfaces/bank-of-america-0289.svg,true,BANK OF AMERICA,visa,UNITED STATES,返现卡
-cardfaces/bank-of-america-0351.svg,true,BANK OF AMERICA,visa,UNITED STATES,Brandeis校友
-cardfaces/bank-of-america-0383.svg,true,BANK OF AMERICA,visa,UNITED STATES,密歇根校友M
-cardfaces/bank-of-china-0163.svg,true,中国银行,unionpay,CHINA,长城借记卡
-cardfaces/bank-of-china-0167.svg,true,BANK OF CHINA,unionpay,CHINA,长城环球通
-cardfaces/bank-of-china-hk-0169.svg,true,BANK OF CHINA HK,unionpay,HONG KONG,中银卡
-cardfaces/bank-of-communications-0158.svg,true,BANK OF COMMUNICATIONS,unionpay,CHINA,交行太平洋借记
-cardfaces/bank-of-communications-0159.svg,true,BANK OF COMMUNICATIONS,unionpay,CHINA,交行太平洋卡
-cardfaces/barclaycard-0219.svg,true,BARCLAYCARD,mastercard,UNITEDKINGDOM,arrival卡
-cardfaces/barclaycard-0221.svg,true,BARCLAYCARD,mastercard,UNITED KINGDOM,巴克莱奖励万事达
-cardfaces/beijing-pass-0118.svg,true,BEIJING PASS,other,CHINA,T-Union交通卡
-cardfaces/bmo-0134.svg,true,BMO,mastercard,CANADA,麦吉尔校友
-cardfaces/bmo-0376.svg,true,BMO,mastercard,CANADA,蓝色几何
-cardfaces/brex-0238.svg,true,BREX,mastercard,UNITED STATES,黑灰极简
-cardfaces/brex-0343.svg,true,BREX,mastercard,UNITED STATES,米色橙带
-cardfaces/california-bank-trust-0124.svg,true,CALIFORNIA BANK & TRUST,visa,UNITED STATES,蓝黑波浪
-cardfaces/capital-one-0317.svg,true,CAPITAL ONE,visa,UNITED STATES,Quicksilver
-cardfaces/capital-one-0346.svg,true,CAPITAL ONE,,,Venture X
-cardfaces/capital-one-0355.svg,true,CAPITAL ONE,mastercard,UNITED STATES,纯蓝借记
-cardfaces/cash-app-0242.svg,true,CASH APP,visa,UNITED STATES,CashApp黑卡
-cardfaces/center-parc-credit-union-0347.svg,true,CENTER PARC CREDIT UNION,visa,UNITED STATES,信用社Visa借记
-cardfaces/charles-schwab-bank-0323.svg,true,CHARLES SCHWAB BANK,visa,UNITED STATES,嘉信借记竖条
-cardfaces/chase-0150.svg,true,CHASE,visa,UNITED STATES,Quest联名
-cardfaces/chase-0189.svg,true,CHASE,visa,UNITED STATES,大通蓝宝石优选卡
-cardfaces/chase-0246.svg,true,CHASE,visa,UNITED STATES,Disney联名借记
-cardfaces/chase-0247.svg,true,CHASE,visa,UNITED STATES,Freedom
-cardfaces/chase-0248.svg,true,CHASE,mastercard,UNITED STATES,Freedom Flex
-cardfaces/chase-0249.svg,true,CHASE,visa,UNITED STATES,Chase自由无限
-cardfaces/chase-0252.svg,true,CHASE,visa,,Ink商业返现
-cardfaces/chase-0253.svg,true,CHASE,visa,UNITED STATES,大通商务优选卡
-cardfaces/chase-0258.svg,true,CHASE,visa,UNITED STATES,蓝宝石
-cardfaces/chase-0262.svg,true,CHASE,visa,,星战联名
-cardfaces/chase-0263.svg,true,CHASE,visa,UNITED STATES,大通美联航联名卡
-cardfaces/chase-0269.svg,true,CHASE,visa,UNITED STATES,Sapphire黑卡
-cardfaces/chase-0348.svg,true,CHASE,visa,UNITED STATES,公司现金卡
-cardfaces/chase-0352.svg,true,CHASE,visa,UNITED STATES,美联航Gateway
-cardfaces/chase-0384.svg,true,CHASE,mastercard,UNITED STATES,IHG精英卡浅蓝
-cardfaces/cheese-0264.svg,true,CHEESE,mastercard,UNITED STATES,极简黄底
-cardfaces/china-citic-bank-international-0137.svg,true,CHINA CITIC BANK INTERNATIONAL,mastercard,HONG KONG,中信国际Jewel
-cardfaces/china-citic-bank-international-0190.svg,true,CHINA CITIC BANK INTERNATIONAL,mastercard,HONG KONG,Motion白金
-cardfaces/china-construction-bank-0160.svg,true,CHINA CONSTRUCTION BANK,unionpay,CHINA,龙纹金卡
-cardfaces/china-construction-bank-0171.svg,true,CHINA CONSTRUCTION BANK,unionpay,CHINA,白金数字50
-cardfaces/china-merchants-bank-0154.svg,true,CHINA MERCHANTS BANK,unionpay,CHINA,飞鸟纹白金
-cardfaces/china-merchants-bank-0170.svg,true,CHINA MERCHANTS BANK,unionpay,CHINA,招行一卡通金卡
-cardfaces/cibc-0119.svg,true,CIBC,visa,CANADA,Aventura黑金
-cardfaces/citi-0266.svg,true,CITI,mastercard,UNITED STATES,美航联名
-cardfaces/citi-0268.svg,true,CITI,mastercard,UNITED STATES,双倍返现
-cardfaces/citi-0271.svg,true,CITI,mastercard,UNITED STATES,Rewards+
-cardfaces/citi-0354.svg,true,CITI,visa,UNITED STATES,灰底吉约纹
-cardfaces/citi-0358.svg,true,CITI,mastercard,UNITED STATES,美航联名
-cardfaces/citibank-0259.svg,true,CITIBANK,mastercard,,Citigold棕金
-cardfaces/citibank-0272.svg,true,CITIBANK,mastercard,UNITED STATES,ThankYou优选
-cardfaces/citibank-0353.svg,true,CITIBANK,mastercard,UNITED STATES,AAdvantage航图
-cardfaces/citizens-bank-0273.svg,true,CITIZENS BANK,visa,,薄荷绿借记
-cardfaces/clydesdale-bank-0241.svg,true,CLYDESDALE BANK,mastercard,UNITED KINGDOM,曼联联名
-cardfaces/columbia-bank-0274.svg,true,COLUMBIA BANK,visa,UNITED STATES,哥伦比亚银行借记
-cardfaces/ctbc-bank-0331.svg,true,CTBC BANK,visa,TAIWAN,中信签账商务
-cardfaces/current-0275.svg,true,CURRENT,visa,UNITED STATES,渐变边框
-cardfaces/curve-0276.svg,true,CURVE,mastercard,UNITEDKINGDOM,虚拟卡设计
-cardfaces/deserve-0279.svg,true,DESERVE,mastercard,UNITED STATES,EDU学生卡
-cardfaces/discover-0136.svg,true,,discover,UNITED STATES,完整卡面
-cardfaces/discover-0280.svg,true,DISCOVER,discover,UNITED STATES,Cashback三角形
-cardfaces/discover-0284.svg,true,DISCOVER,discover,UNITED STATES,优胜美地风景卡
-cardfaces/discover-0288.svg,true,,discover,UNITED STATES,狼头特写
-cardfaces/discover-bank-0281.svg,true,DISCOVER BANK,discover,UNITED STATES,it卡蓝色模板
-cardfaces/e-trade-0356.svg,true,E*TRADE,mastercard,,纯紫借记
-cardfaces/fairwinds-credit-union-0290.svg,true,FAIRWINDS CREDIT UNION,visa,UNITED STATES,深蓝帆形debit
-cardfaces/fidelity-0291.svg,true,FIDELITY,visa,UNITED STATES,完整卡面
-cardfaces/first-national-bank-of-omaha-0292.svg,true,FIRST NATIONAL BANK OF OMAHA,visa,UNITED STATES,第一银行蓝块
-cardfaces/generic-0114.svg,true,,,UNITED STATES,州旗图案无标识
-cardfaces/generic-0116.svg,true,,,,州主题卡 无品牌
-cardfaces/gesa-credit-union-0294.svg,true,GESA CREDIT UNION,visa,,蓝绿菱格
-cardfaces/hmbradley-0186.svg,true,HMBRADLEY,mastercard,UNITED STATES,竖条纹薄荷绿
-cardfaces/hmbradley-0295.svg,true,HMBRADLEY,mastercard,UNITED STATES,黑色万事达借记
-cardfaces/hmbradley-0296.svg,true,HMBRADLEY,mastercard,UNITED STATES,黑白条纹
-cardfaces/hmbradley-0297.svg,true,HMBRADLEY,mastercard,UNITED STATES,竖版极简
-cardfaces/hmbradley-0299.svg,true,HMBRADLEY,mastercard,UNITED STATES,竖版卡面
-cardfaces/hmbradley-0300.svg,true,HMBRADLEY,mastercard,UNITED STATES,竖版借记
-cardfaces/hmbradley-0301.svg,true,HMBRADLEY,mastercard,UNITED STATES,竖版带芯片
-cardfaces/hsbc-0113.svg,true,HSBC,,,全卡面缺卡号
-cardfaces/hsbc-0130.svg,true,HSBC,mastercard,HONG KONG,Red World
-cardfaces/hsbc-0133.svg,true,HSBC,mastercard,,Premier卡
-cardfaces/hsbc-0142.svg,true,HSBC,unionpay,CHINA,汇丰钻石银联
-cardfaces/hsbc-0145.svg,true,HSBC,mastercard,UNITED STATES,完整卡面
-cardfaces/hsbc-0185.svg,true,HSBC,mastercard,,紫狮Premier
-cardfaces/hsbc-0192.svg,true,HSBC,mastercard,UNITED KINGDOM,汇丰world借记
-cardfaces/hsbc-0302.svg,true,HSBC,mastercard,UNITED KINGDOM,汇丰借记狮头
-cardfaces/hsbc-0304.svg,true,HSBC,mastercard,,狮头低多边形
-cardfaces/hsbc-0305.svg,true,HSBC,mastercard,,汇丰黑狮Premier
-cardfaces/hsbc-0318.svg,true,HSBC,mastercard,HONG KONG,Red狮子
-cardfaces/hsbc-0365.svg,true,HSBC,visa,UNITED KINGDOM,Everyday Global
-cardfaces/hsbc-0377.svg,true,HSBC,visa,AUSTRALIA,汇丰白金借记卡
-cardfaces/icbc-0183.svg,true,ICBC,visa,CHINA,Pisces星座
-cardfaces/industrial-bank-0156.svg,true,INDUSTRIAL BANK,unionpay,CHINA,兴业白金
-cardfaces/ing-0306.svg,true,ING,maestro,NETHERLANDS,Betaalpas借记
-cardfaces/jr-east-0129.svg,true,JR东日本,other,JAPAN,绿色Suica企鹅卡
-cardfaces/jr-east-0362.svg,true,JR EAST,other,JAPAN,西瓜交通卡
-cardfaces/lili-0307.svg,true,LILI,visa,UNITED STATES,黑色lili
-cardfaces/mastercard-0127.svg,true,,mastercard,,苹果信用卡
-cardfaces/mastercard-0180.svg,true,,mastercard,UNITED STATES,JetBlue联名
-cardfaces/mastercard-0217.svg,true,,mastercard,,米色森林debit
-cardfaces/mastercard-0239.svg,true,,mastercard,UNITED STATES,凯尔特人队卡面
-cardfaces/mastercard-0240.svg,true,,mastercard,UNITED STATES,骑士队联名
-cardfaces/mastercard-0251.svg,true,,mastercard,UNITED STATES,IHG联名
-cardfaces/mastercard-0366.svg,true,,mastercard,,黄色极简
-cardfaces/mastercard-0378.svg,true,,mastercard,,Revolut虚拟卡
-cardfaces/navy-federal-0126.svg,true,NAVY FEDERAL,visa,UNITED STATES,完整卡面
-cardfaces/navy-federal-0141.svg,true,NAVY FEDERAL,amex,UNITED STATES,More Rewards
-cardfaces/netspend-0310.svg,true,NETSPEND,visa,UNITED STATES,预付借记
-cardfaces/occu-0311.svg,true,OCCU,visa,UNITED STATES,OSU联名卡
-cardfaces/octopus-0143.svg,true,OCTOPUS,,HONG KONG,八达通储值卡
-cardfaces/paypower-0122.svg,true,PAYPOWER,mastercard,CANADA,预付卡全幅
-cardfaces/penfed-0313.svg,true,PENFED,visa,UNITED STATES,灰底V字箭头
-cardfaces/penfed-credit-union-0312.svg,true,PENFED CREDIT UNION,visa,UNITED STATES,灰底Debit
-cardfaces/pnc-bank-0315.svg,true,PNC BANK,visa,,彩色光绘
-cardfaces/pnc-bank-0316.svg,true,PNC BANK,visa,UNITED STATES,密歇根大学联名卡
-cardfaces/postal-savings-bank-of-china-0174.svg,true,邮政储蓄银行,unionpay,CHINA,U+卡借记
-cardfaces/rbc-0371.svg,true,RBC,visa,CANADA,RBC奖励卡
-cardfaces/rejects/american-express-0125.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,百夫长局部裁切
-cardfaces/rejects/american-express-0144.svg,false,AMERICAN EXPRESS,amex,CANADA,百夫长黑金
-cardfaces/rejects/american-express-0147.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,仅背面百夫长
-cardfaces/rejects/american-express-0181.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,局部裁切
-cardfaces/rejects/american-express-0191.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,仅背面金框
-cardfaces/rejects/american-express-0198.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,仅背面
-cardfaces/rejects/american-express-0203.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,达美航空联名
-cardfaces/rejects/american-express-0204.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,全息标局部
-cardfaces/rejects/american-express-0211.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,仅背面
-cardfaces/rejects/american-express-0215.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,仅卡背
-cardfaces/rejects/american-express-0340.svg,false,AMERICAN EXPRESS,amex,CANADA,加航Aeroplan
-cardfaces/rejects/american-express-0349.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,下部裁切
-cardfaces/rejects/american-express-0350.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,Preferred灰白
-cardfaces/rejects/american-express-0363.svg,false,AMERICAN EXPRESS,amex,,希尔顿卡背面
-cardfaces/rejects/american-express-0368.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,白金局部裁切
-cardfaces/rejects/anz-0367.svg,false,ANZ,visa,AUSTRALIA,ANZ粉色卡局部
-cardfaces/rejects/apple-0360.svg,false,APPLE,other,UNITED STATES,苹果账户卡
-cardfaces/rejects/bank-of-america-0139.svg,false,BANK OF AMERICA,visa,,局部特写
-cardfaces/rejects/bank-of-america-0228.svg,false,BANK OF AMERICA,visa,UNITED STATES,美银返现局部
-cardfaces/rejects/bank-of-america-0229.svg,false,BANK OF AMERICA,mastercard,UNITED STATES,出血裁切
-cardfaces/rejects/bank-of-america-0233.svg,false,BANK OF AMERICA,mastercard,UNITED STATES,满幅裁切
-cardfaces/rejects/bank-of-america-0235.svg,false,BANK OF AMERICA,visa,UNITED STATES,旅行奖励卡
-cardfaces/rejects/bank-of-china-0157.svg,false,BANK OF CHINA,mastercard,CHINA,局部特写
-cardfaces/rejects/bank-of-ningbo-0153.svg,false,宁波银行,unionpay,CHINA,汇通卡局部
-cardfaces/rejects/barclaycard-0135.svg,false,BARCLAYCARD,mastercard,UNITED KINGDOM,背面缩略图
-cardfaces/rejects/barclays-0146.svg,false,BARCLAYS,visa,UNITED KINGDOM,无卡缘设计稿
-cardfaces/rejects/brex-0344.svg,false,BREX,mastercard,UNITED STATES,Brex右侧裁切
-cardfaces/rejects/chase-0187.svg,false,CHASE,visa,UNITED STATES,满幅无边框
-cardfaces/rejects/chase-0244.svg,false,CHASE,visa,UNITED STATES,四角裁切
-cardfaces/rejects/chase-0245.svg,false,CHASE,visa,UNITED STATES,迪士尼冰雪
-cardfaces/rejects/chase-0254.svg,false,CHASE,visa,,仅背面图
-cardfaces/rejects/chase-0255.svg,false,CHASE,visa,UNITED STATES,四角裁切
-cardfaces/rejects/chase-0256.svg,false,CHASE,visa,UNITED STATES,私人客户借记
-cardfaces/rejects/chase-0260.svg,false,CHASE,visa,UNITED STATES,西南航空卡局部
-cardfaces/rejects/chase-0277.svg,false,CHASE,visa,UNITED STATES,西南航空联名
-cardfaces/rejects/chase-0345.svg,false,CHASE,visa,UNITED STATES,Ink裁切
-cardfaces/rejects/chase-0382.svg,false,CHASE,visa,UNITED STATES,万豪Boundless
-cardfaces/rejects/chime-0265.svg,false,CHIME,visa,UNITED STATES,白底右裁切
-cardfaces/rejects/china-citic-bank-0162.svg,false,CHINA CITIC BANK,unionpay,CHINA,局部裁切
-cardfaces/rejects/china-construction-bank-0161.svg,false,中国建设银行,unionpay,CHINA,龙卡通储蓄卡
-cardfaces/rejects/citi-0267.svg,false,CITI,mastercard,UNITED STATES,局部裁切
-cardfaces/rejects/citi-0278.svg,false,CITI,mastercard,UNITED STATES,局部裁切
-cardfaces/rejects/citibank-0270.svg,false,CITIBANK,mastercard,UNITED STATES,花旗Premier裁切
-cardfaces/rejects/dave-0369.svg,false,DAVE,mastercard,UNITED STATES,局部裁切
-cardfaces/rejects/dcu-0193.svg,false,DCU,visa,UNITED STATES,绿色几何借记
-cardfaces/rejects/discover-0182.svg,false,DISCOVER,discover,UNITED STATES,纽约夜景
-cardfaces/rejects/discover-0282.svg,false,,discover,UNITED STATES,仅上部裁切
-cardfaces/rejects/discover-0283.svg,false,DISCOVER,discover,,上条裁切
-cardfaces/rejects/discover-0285.svg,false,DISCOVER,discover,UNITED STATES,粉底右侧裁切
-cardfaces/rejects/discover-0286.svg,false,,discover,UNITED STATES,磁带非卡面
-cardfaces/rejects/discover-0287.svg,false,DISCOVER,discover,UNITED STATES,彩虹圆点
-cardfaces/rejects/fidelity-0178.svg,false,FIDELITY,visa,,上下裁切
-cardfaces/rejects/generic-0361.svg,false,,,,仅左上局部
-cardfaces/rejects/genisys-credit-union-0293.svg,false,GENISYS CREDIT UNION,mastercard,UNITED STATES,借记卡裁切
-cardfaces/rejects/hmbradley-0188.svg,false,HMBRADLEY,mastercard,,四边裁切
-cardfaces/rejects/hmbradley-0298.svg,false,HMBRADLEY,mastercard,UNITED STATES,粉黑竖条
-cardfaces/rejects/hsbc-0303.svg,false,HSBC,visa,AUSTRALIA,满幅裁切
-cardfaces/rejects/icbc-0176.svg,false,ICBC,unionpay,CHINA,工行卡面无卡号
-cardfaces/rejects/iivi-0177.svg,false,IIVI,mastercard,TURKEY,深蓝线条裁切
-cardfaces/rejects/jd-pay-0165.svg,false,JD PAY,unionpay,CHINA,京东闪付横幅
-cardfaces/rejects/mastercard-0216.svg,false,,mastercard,UNITED STATES,苹果卡模板
-cardfaces/rejects/mastercard-0220.svg,false,,mastercard,,裁剪 无行名
-cardfaces/rejects/mastercard-0359.svg,false,,mastercard,,黑底局部
-cardfaces/rejects/monifi-0308.svg,false,MONIFI,visa,UNITED STATES,橙白斜切
-cardfaces/rejects/monzo-0332.svg,false,MONZO,mastercard,UNITED KINGDOM,纯色设计稿
-cardfaces/rejects/n26-0309.svg,false,N26,visa,GERMANY,裁切无边角
-cardfaces/rejects/ocbc-0172.svg,false,OCBC,visa,SINGAPORE,借记白金红橙
-cardfaces/rejects/paypal-0173.svg,false,PAYPAL,mastercard,,上下裁切
-cardfaces/rejects/penfed-0314.svg,false,PENFED,visa,UNITED STATES,局部裁切
-cardfaces/rejects/remitly-0370.svg,false,REMITLY,visa,UNITED STATES,Passbook借记
-cardfaces/rejects/revolut-0319.svg,false,REVOLUT,maestro,UNITED KINGDOM,蓝紫渐变
-cardfaces/rejects/sable-0321.svg,false,SABLE,mastercard,UNITED STATES,局部无号码
-cardfaces/rejects/shanghai-public-transport-card-0164.svg,false,SHANGHAI PUBLIC TRANSPORT CARD,,CHINA,交通卡非银行
-cardfaces/rejects/treecard-0329.svg,false,TREECARD,mastercard,UNITED KINGDOM,木纹质感
-cardfaces/rejects/u-s-bank-0334.svg,false,U.S. BANK,visa,UNITED STATES,Altitude裁切
-cardfaces/rejects/u-s-bank-0381.svg,false,U.S. BANK,visa,UNITED STATES,仅上条带
-cardfaces/rejects/upgrade-0380.svg,false,UPGRADE,visa,UNITED STATES,纯绿借记
-cardfaces/rejects/vakifbank-0327.svg,false,VAKIFBANK,visa,TURKEY,局部裁切
-cardfaces/rejects/visa-0132.svg,false,,visa,UNITED STATES,Atmos奖励卡
-cardfaces/rejects/visa-0222.svg,false,,visa,,满幅裁切
-cardfaces/rejects/wells-fargo-0338.svg,false,WELLS FARGO,amex,UNITED STATES,局部裁切
-cardfaces/robinhood-0320.svg,true,ROBINHOOD,mastercard,UNITED STATES,绿底借记
-cardfaces/santander-0322.svg,true,SANTANDER,mastercard,,红白火焰
-cardfaces/sofi-0372.svg,true,SOFI,mastercard,UNITED STATES,world debit
-cardfaces/spiral-0324.svg,true,SPIRAL,visa,UNITED STATES,粉色debit卡
-cardfaces/sunflower-bank-0325.svg,true,SUNFLOWER BANK,visa,,蓝色菱格
-cardfaces/tap-go-0379.svg,true,TAP & GO,mastercard,HONG KONG,黑白波普
-cardfaces/td-0115.svg,true,TD,visa,CANADA,完整卡面
-cardfaces/td-0123.svg,true,TD,visa,CANADA,TD旅行卡
-cardfaces/td-bank-0328.svg,true,TD BANK,visa,UNITED STATES,绿色借记卡
-cardfaces/u-s-bank-0120.svg,true,U.S. BANK,visa,UNITED STATES,完整卡面艺术
-cardfaces/u-s-bank-0184.svg,true,U.S. BANK,visa,UNITED STATES,Altitude
-cardfaces/u-s-bank-0333.svg,true,U.S. BANK,visa,UNITED STATES,Altitude Go红
-cardfaces/u-s-bank-0335.svg,true,U.S. BANK,visa,UNITED STATES,Leverage卡
-cardfaces/varo-0336.svg,true,VARO,visa,,紫底马线稿
-cardfaces/venmo-0357.svg,true,VENMO,mastercard,UNITED STATES,Venmo白色借记卡
-cardfaces/verity-credit-union-0337.svg,true,VERITY CREDIT UNION,visa,UNITED STATES,西雅图市场风景卡
-cardfaces/visa-0121.svg,true,,visa,,虚拟卡绿色六边
-cardfaces/visa-0149.svg,true,,visa,UNITED STATES,全食超市联名
-cardfaces/visa-0223.svg,true,,visa,,纯蓝无行名
-cardfaces/visa-0226.svg,true,,visa,UNITED STATES,阿拉斯加航空
-cardfaces/visa-0243.svg,true,,visa,,Amazon局部
-cardfaces/visa-0250.svg,true,,visa,UNITED STATES,World of Hyatt
-cardfaces/visa-0257.svg,true,,visa,UNITED STATES,Ritz-Carlton联名
-cardfaces/visa-0261.svg,true,,visa,UNITED STATES,Southwest联名
-cardfaces/visa-0330.svg,true,,visa,TAIWAN,台北101
-cardfaces/workers-credit-union-0339.svg,true,WORKERS CREDIT UNION,mastercard,UNITED STATES,橙色边框借记
-cardfaces/zolve-0175.svg,true,ZOLVE,visa,UNITED STATES,青绿Z标
+file,is_full_card,bank,brand,country,type,bins,notes
+cardfaces/acorns-0373.svg,true,ACORNS,visa,UNITED STATES,,,绿底橡果debit
+cardfaces/agricultural-bank-of-china-0155.svg,true,AGRICULTURAL BANK OF CHINA,unionpay,CHINA,,,农行借记绿水滴
+cardfaces/agricultural-bank-of-china-0166.svg,true,AGRICULTURAL BANK OF CHINA,unionpay,CHINA,,,白金信用卡
+cardfaces/albert-0194.svg,true,ALBERT,mastercard,UNITED STATES,,,App借记卡
+cardfaces/ally-0195.svg,true,ALLY,mastercard,UNITED STATES,,,借记卡
+cardfaces/american-express-0128.svg,true,AMERICAN EXPRESS,amex,,,,Amex卡背面
+cardfaces/american-express-0131.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,万豪联名美运
+cardfaces/american-express-0138.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,Business Cash
+cardfaces/american-express-0140.svg,true,AMERICAN EXPRESS,amex,FRANCE,,,运通空白模板卡
+cardfaces/american-express-0196.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,百夫长Business
+cardfaces/american-express-0197.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,亚马逊商务黑卡
+cardfaces/american-express-0199.svg,true,AMERICAN EXPRESS,amex,,,,商务加卡
+cardfaces/american-express-0200.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,运通BlueCash
+cardfaces/american-express-0201.svg,true,AMERICAN EXPRESS,amex,,,,Amex卡背面
+cardfaces/american-express-0202.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,Business绿
+cardfaces/american-express-0205.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,百夫长绿卡
+cardfaces/american-express-0206.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,希尔顿蓝卡
+cardfaces/american-express-0207.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,希尔顿荣誉客会
+cardfaces/american-express-0208.svg,true,AMERICAN EXPRESS,amex,,,,Hilton联名
+cardfaces/american-express-0209.svg,true,AMERICAN EXPRESS,amex,,,,万豪联名
+cardfaces/american-express-0210.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,运通万豪联名卡
+cardfaces/american-express-0212.svg,true,AMERICAN EXPRESS,amex,,,,百夫长银卡
+cardfaces/american-express-0213.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,Schwab联名白金
+cardfaces/american-express-0214.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,商务卡酒红
+cardfaces/american-express-0341.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,Business金
+cardfaces/american-express-0342.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,花卉版
+cardfaces/american-express-0364.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,百夫长金卡空白
+cardfaces/american-express-0374.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,金卡百夫长空白
+cardfaces/american-express-0375.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,完整正面
+cardfaces/american-express-0385.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,,,Delta联名
+cardfaces/aod-federal-credit-union-0152.svg,true,AOD FEDERAL CREDIT UNION,visa,UNITED STATES,,,国旗图案
+cardfaces/apple-cash-0168.svg,true,APPLE CASH,visa,UNITED STATES,,,苹果现金虚拟卡
+cardfaces/banana-republic-0326.svg,true,BANANA REPUBLIC,visa,UNITED STATES,,,香蕉共和国灰卡
+cardfaces/bank-of-america-0117.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,美银校友联名借记
+cardfaces/bank-of-america-0151.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,完整卡面
+cardfaces/bank-of-america-0179.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,美银雕像借记卡
+cardfaces/bank-of-america-0218.svg,true,BANK OF AMERICA,mastercard,UNITED STATES,,,美银白底模板
+cardfaces/bank-of-america-0224.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,粉红丝带联名
+cardfaces/bank-of-america-0225.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,WWF虎面
+cardfaces/bank-of-america-0227.svg,true,BANK OF AMERICA,mastercard,UNITED STATES,,,卡其斜纹
+cardfaces/bank-of-america-0230.svg,true,BANK OF AMERICA,mastercard,,,,定制返现
+cardfaces/bank-of-america-0231.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,现金返现卡
+cardfaces/bank-of-america-0232.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,美银红色借记卡
+cardfaces/bank-of-america-0234.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,Premium Rewards
+cardfaces/bank-of-america-0236.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,UCI校友
+cardfaces/bank-of-america-0237.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,密歇根校友
+cardfaces/bank-of-america-0289.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,返现卡
+cardfaces/bank-of-america-0351.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,Brandeis校友
+cardfaces/bank-of-america-0383.svg,true,BANK OF AMERICA,visa,UNITED STATES,,,密歇根校友M
+cardfaces/bank-of-china-0163.svg,true,中国银行,unionpay,CHINA,,,长城借记卡
+cardfaces/bank-of-china-0167.svg,true,BANK OF CHINA,unionpay,CHINA,,,长城环球通
+cardfaces/bank-of-china-hk-0169.svg,true,BANK OF CHINA HK,unionpay,HONG KONG,,,中银卡
+cardfaces/bank-of-communications-0158.svg,true,BANK OF COMMUNICATIONS,unionpay,CHINA,,,交行太平洋借记
+cardfaces/bank-of-communications-0159.svg,true,BANK OF COMMUNICATIONS,unionpay,CHINA,,,交行太平洋卡
+cardfaces/barclaycard-0219.svg,true,BARCLAYCARD,mastercard,UNITEDKINGDOM,,,arrival卡
+cardfaces/barclaycard-0221.svg,true,BARCLAYCARD,mastercard,UNITED KINGDOM,,,巴克莱奖励万事达
+cardfaces/beijing-pass-0118.svg,true,BEIJING PASS,other,CHINA,,,T-Union交通卡
+cardfaces/bmo-0134.svg,true,BMO,mastercard,CANADA,,,麦吉尔校友
+cardfaces/bmo-0376.svg,true,BMO,mastercard,CANADA,,,蓝色几何
+cardfaces/brex-0238.svg,true,BREX,mastercard,UNITED STATES,,,黑灰极简
+cardfaces/brex-0343.svg,true,BREX,mastercard,UNITED STATES,,,米色橙带
+cardfaces/california-bank-trust-0124.svg,true,CALIFORNIA BANK & TRUST,visa,UNITED STATES,,,蓝黑波浪
+cardfaces/capital-one-0317.svg,true,CAPITAL ONE,visa,UNITED STATES,,,Quicksilver
+cardfaces/capital-one-0346.svg,true,CAPITAL ONE,,,,,Venture X
+cardfaces/capital-one-0355.svg,true,CAPITAL ONE,mastercard,UNITED STATES,,,纯蓝借记
+cardfaces/cash-app-0242.svg,true,CASH APP,visa,UNITED STATES,,,CashApp黑卡
+cardfaces/center-parc-credit-union-0347.svg,true,CENTER PARC CREDIT UNION,visa,UNITED STATES,,,信用社Visa借记
+cardfaces/charles-schwab-bank-0323.svg,true,CHARLES SCHWAB BANK,visa,UNITED STATES,,,嘉信借记竖条
+cardfaces/chase-0150.svg,true,CHASE,visa,UNITED STATES,,,Quest联名
+cardfaces/chase-0189.svg,true,CHASE,visa,UNITED STATES,,,大通蓝宝石优选卡
+cardfaces/chase-0246.svg,true,CHASE,visa,UNITED STATES,,,Disney联名借记
+cardfaces/chase-0247.svg,true,CHASE,visa,UNITED STATES,,,Freedom
+cardfaces/chase-0248.svg,true,CHASE,mastercard,UNITED STATES,,,Freedom Flex
+cardfaces/chase-0249.svg,true,CHASE,visa,UNITED STATES,,,Chase自由无限
+cardfaces/chase-0252.svg,true,CHASE,visa,,,,Ink商业返现
+cardfaces/chase-0253.svg,true,CHASE,visa,UNITED STATES,,,大通商务优选卡
+cardfaces/chase-0258.svg,true,CHASE,visa,UNITED STATES,,,蓝宝石
+cardfaces/chase-0262.svg,true,CHASE,visa,,,,星战联名
+cardfaces/chase-0263.svg,true,CHASE,visa,UNITED STATES,,,大通美联航联名卡
+cardfaces/chase-0269.svg,true,CHASE,visa,UNITED STATES,,,Sapphire黑卡
+cardfaces/chase-0348.svg,true,CHASE,visa,UNITED STATES,,,公司现金卡
+cardfaces/chase-0352.svg,true,CHASE,visa,UNITED STATES,,,美联航Gateway
+cardfaces/chase-0384.svg,true,CHASE,mastercard,UNITED STATES,,,IHG精英卡浅蓝
+cardfaces/cheese-0264.svg,true,CHEESE,mastercard,UNITED STATES,,,极简黄底
+cardfaces/china-citic-bank-international-0137.svg,true,CHINA CITIC BANK INTERNATIONAL,mastercard,HONG KONG,,,中信国际Jewel
+cardfaces/china-citic-bank-international-0190.svg,true,CHINA CITIC BANK INTERNATIONAL,mastercard,HONG KONG,,,Motion白金
+cardfaces/china-construction-bank-0160.svg,true,CHINA CONSTRUCTION BANK,unionpay,CHINA,,,龙纹金卡
+cardfaces/china-construction-bank-0171.svg,true,CHINA CONSTRUCTION BANK,unionpay,CHINA,,,白金数字50
+cardfaces/china-merchants-bank-0154.svg,true,CHINA MERCHANTS BANK,unionpay,CHINA,,,飞鸟纹白金
+cardfaces/china-merchants-bank-0170.svg,true,CHINA MERCHANTS BANK,unionpay,CHINA,,,招行一卡通金卡
+cardfaces/cibc-0119.svg,true,CIBC,visa,CANADA,,,Aventura黑金
+cardfaces/citi-0266.svg,true,CITI,mastercard,UNITED STATES,,,美航联名
+cardfaces/citi-0268.svg,true,CITI,mastercard,UNITED STATES,,,双倍返现
+cardfaces/citi-0271.svg,true,CITI,mastercard,UNITED STATES,,,Rewards+
+cardfaces/citi-0354.svg,true,CITI,visa,UNITED STATES,,,灰底吉约纹
+cardfaces/citi-0358.svg,true,CITI,mastercard,UNITED STATES,,,美航联名
+cardfaces/citibank-0259.svg,true,CITIBANK,mastercard,,,,Citigold棕金
+cardfaces/citibank-0272.svg,true,CITIBANK,mastercard,UNITED STATES,,,ThankYou优选
+cardfaces/citibank-0353.svg,true,CITIBANK,mastercard,UNITED STATES,,,AAdvantage航图
+cardfaces/citizens-bank-0273.svg,true,CITIZENS BANK,visa,,,,薄荷绿借记
+cardfaces/clydesdale-bank-0241.svg,true,CLYDESDALE BANK,mastercard,UNITED KINGDOM,,,曼联联名
+cardfaces/columbia-bank-0274.svg,true,COLUMBIA BANK,visa,UNITED STATES,,,哥伦比亚银行借记
+cardfaces/ctbc-bank-0331.svg,true,CTBC BANK,visa,TAIWAN,,,中信签账商务
+cardfaces/current-0275.svg,true,CURRENT,visa,UNITED STATES,,,渐变边框
+cardfaces/curve-0276.svg,true,CURVE,mastercard,UNITEDKINGDOM,,,虚拟卡设计
+cardfaces/deserve-0279.svg,true,DESERVE,mastercard,UNITED STATES,,,EDU学生卡
+cardfaces/discover-0136.svg,true,,discover,UNITED STATES,,,完整卡面
+cardfaces/discover-0280.svg,true,DISCOVER,discover,UNITED STATES,,,Cashback三角形
+cardfaces/discover-0284.svg,true,DISCOVER,discover,UNITED STATES,,,优胜美地风景卡
+cardfaces/discover-0288.svg,true,,discover,UNITED STATES,,,狼头特写
+cardfaces/discover-bank-0281.svg,true,DISCOVER BANK,discover,UNITED STATES,,,it卡蓝色模板
+cardfaces/e-trade-0356.svg,true,E*TRADE,mastercard,,,,纯紫借记
+cardfaces/fairwinds-credit-union-0290.svg,true,FAIRWINDS CREDIT UNION,visa,UNITED STATES,,,深蓝帆形debit
+cardfaces/fidelity-0291.svg,true,FIDELITY,visa,UNITED STATES,,,完整卡面
+cardfaces/first-national-bank-of-omaha-0292.svg,true,FIRST NATIONAL BANK OF OMAHA,visa,UNITED STATES,,,第一银行蓝块
+cardfaces/generic-0114.svg,true,,,UNITED STATES,,,州旗图案无标识
+cardfaces/generic-0116.svg,true,,,,,,州主题卡 无品牌
+cardfaces/gesa-credit-union-0294.svg,true,GESA CREDIT UNION,visa,,,,蓝绿菱格
+cardfaces/hmbradley-0186.svg,true,HMBRADLEY,mastercard,UNITED STATES,,,竖条纹薄荷绿
+cardfaces/hmbradley-0295.svg,true,HMBRADLEY,mastercard,UNITED STATES,,,黑色万事达借记
+cardfaces/hmbradley-0296.svg,true,HMBRADLEY,mastercard,UNITED STATES,,,黑白条纹
+cardfaces/hmbradley-0297.svg,true,HMBRADLEY,mastercard,UNITED STATES,,,竖版极简
+cardfaces/hmbradley-0299.svg,true,HMBRADLEY,mastercard,UNITED STATES,,,竖版卡面
+cardfaces/hmbradley-0300.svg,true,HMBRADLEY,mastercard,UNITED STATES,,,竖版借记
+cardfaces/hmbradley-0301.svg,true,HMBRADLEY,mastercard,UNITED STATES,,,竖版带芯片
+cardfaces/hsbc-0113.svg,true,HSBC,,,,,全卡面缺卡号
+cardfaces/hsbc-0130.svg,true,HSBC,mastercard,HONG KONG,,,Red World
+cardfaces/hsbc-0133.svg,true,HSBC,mastercard,,,,Premier卡
+cardfaces/hsbc-0142.svg,true,HSBC,unionpay,CHINA,,,汇丰钻石银联
+cardfaces/hsbc-0145.svg,true,HSBC,mastercard,UNITED STATES,,,完整卡面
+cardfaces/hsbc-0185.svg,true,HSBC,mastercard,,,,紫狮Premier
+cardfaces/hsbc-0192.svg,true,HSBC,mastercard,UNITED KINGDOM,,,汇丰world借记
+cardfaces/hsbc-0302.svg,true,HSBC,mastercard,UNITED KINGDOM,,,汇丰借记狮头
+cardfaces/hsbc-0304.svg,true,HSBC,mastercard,,,,狮头低多边形
+cardfaces/hsbc-0305.svg,true,HSBC,mastercard,,,,汇丰黑狮Premier
+cardfaces/hsbc-0318.svg,true,HSBC,mastercard,HONG KONG,,,Red狮子
+cardfaces/hsbc-0365.svg,true,HSBC,visa,UNITED KINGDOM,,,Everyday Global
+cardfaces/hsbc-0377.svg,true,HSBC,visa,AUSTRALIA,,,汇丰白金借记卡
+cardfaces/icbc-0183.svg,true,ICBC,visa,CHINA,,,Pisces星座
+cardfaces/industrial-bank-0156.svg,true,INDUSTRIAL BANK,unionpay,CHINA,,,兴业白金
+cardfaces/ing-0306.svg,true,ING,maestro,NETHERLANDS,,,Betaalpas借记
+cardfaces/jr-east-0129.svg,true,JR东日本,other,JAPAN,,,绿色Suica企鹅卡
+cardfaces/jr-east-0362.svg,true,JR EAST,other,JAPAN,,,西瓜交通卡
+cardfaces/lili-0307.svg,true,LILI,visa,UNITED STATES,,,黑色lili
+cardfaces/mastercard-0127.svg,true,,mastercard,,,,苹果信用卡
+cardfaces/mastercard-0180.svg,true,,mastercard,UNITED STATES,,,JetBlue联名
+cardfaces/mastercard-0217.svg,true,,mastercard,,,,米色森林debit
+cardfaces/mastercard-0239.svg,true,,mastercard,UNITED STATES,,,凯尔特人队卡面
+cardfaces/mastercard-0240.svg,true,,mastercard,UNITED STATES,,,骑士队联名
+cardfaces/mastercard-0251.svg,true,,mastercard,UNITED STATES,,,IHG联名
+cardfaces/mastercard-0366.svg,true,,mastercard,,,,黄色极简
+cardfaces/mastercard-0378.svg,true,,mastercard,,,,Revolut虚拟卡
+cardfaces/navy-federal-0126.svg,true,NAVY FEDERAL,visa,UNITED STATES,,,完整卡面
+cardfaces/navy-federal-0141.svg,true,NAVY FEDERAL,amex,UNITED STATES,,,More Rewards
+cardfaces/netspend-0310.svg,true,NETSPEND,visa,UNITED STATES,,,预付借记
+cardfaces/occu-0311.svg,true,OCCU,visa,UNITED STATES,,,OSU联名卡
+cardfaces/octopus-0143.svg,true,OCTOPUS,,HONG KONG,,,八达通储值卡
+cardfaces/paypower-0122.svg,true,PAYPOWER,mastercard,CANADA,,,预付卡全幅
+cardfaces/penfed-0313.svg,true,PENFED,visa,UNITED STATES,,,灰底V字箭头
+cardfaces/penfed-credit-union-0312.svg,true,PENFED CREDIT UNION,visa,UNITED STATES,,,灰底Debit
+cardfaces/pnc-bank-0315.svg,true,PNC BANK,visa,,,,彩色光绘
+cardfaces/pnc-bank-0316.svg,true,PNC BANK,visa,UNITED STATES,,,密歇根大学联名卡
+cardfaces/postal-savings-bank-of-china-0174.svg,true,邮政储蓄银行,unionpay,CHINA,,,U+卡借记
+cardfaces/rbc-0371.svg,true,RBC,visa,CANADA,,,RBC奖励卡
+cardfaces/rejects/american-express-0125.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,百夫长局部裁切
+cardfaces/rejects/american-express-0144.svg,false,AMERICAN EXPRESS,amex,CANADA,,,百夫长黑金
+cardfaces/rejects/american-express-0147.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,仅背面百夫长
+cardfaces/rejects/american-express-0181.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,局部裁切
+cardfaces/rejects/american-express-0191.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,仅背面金框
+cardfaces/rejects/american-express-0198.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,仅背面
+cardfaces/rejects/american-express-0203.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,达美航空联名
+cardfaces/rejects/american-express-0204.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,全息标局部
+cardfaces/rejects/american-express-0211.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,仅背面
+cardfaces/rejects/american-express-0215.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,仅卡背
+cardfaces/rejects/american-express-0340.svg,false,AMERICAN EXPRESS,amex,CANADA,,,加航Aeroplan
+cardfaces/rejects/american-express-0349.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,下部裁切
+cardfaces/rejects/american-express-0350.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,Preferred灰白
+cardfaces/rejects/american-express-0363.svg,false,AMERICAN EXPRESS,amex,,,,希尔顿卡背面
+cardfaces/rejects/american-express-0368.svg,false,AMERICAN EXPRESS,amex,UNITED STATES,,,白金局部裁切
+cardfaces/rejects/anz-0367.svg,false,ANZ,visa,AUSTRALIA,,,ANZ粉色卡局部
+cardfaces/rejects/apple-0360.svg,false,APPLE,other,UNITED STATES,,,苹果账户卡
+cardfaces/rejects/bank-of-america-0139.svg,false,BANK OF AMERICA,visa,,,,局部特写
+cardfaces/rejects/bank-of-america-0228.svg,false,BANK OF AMERICA,visa,UNITED STATES,,,美银返现局部
+cardfaces/rejects/bank-of-america-0229.svg,false,BANK OF AMERICA,mastercard,UNITED STATES,,,出血裁切
+cardfaces/rejects/bank-of-america-0233.svg,false,BANK OF AMERICA,mastercard,UNITED STATES,,,满幅裁切
+cardfaces/rejects/bank-of-america-0235.svg,false,BANK OF AMERICA,visa,UNITED STATES,,,旅行奖励卡
+cardfaces/rejects/bank-of-china-0157.svg,false,BANK OF CHINA,mastercard,CHINA,,,局部特写
+cardfaces/rejects/bank-of-ningbo-0153.svg,false,宁波银行,unionpay,CHINA,,,汇通卡局部
+cardfaces/rejects/barclaycard-0135.svg,false,BARCLAYCARD,mastercard,UNITED KINGDOM,,,背面缩略图
+cardfaces/rejects/barclays-0146.svg,false,BARCLAYS,visa,UNITED KINGDOM,,,无卡缘设计稿
+cardfaces/rejects/brex-0344.svg,false,BREX,mastercard,UNITED STATES,,,Brex右侧裁切
+cardfaces/rejects/chase-0187.svg,false,CHASE,visa,UNITED STATES,,,满幅无边框
+cardfaces/rejects/chase-0244.svg,false,CHASE,visa,UNITED STATES,,,四角裁切
+cardfaces/rejects/chase-0245.svg,false,CHASE,visa,UNITED STATES,,,迪士尼冰雪
+cardfaces/rejects/chase-0254.svg,false,CHASE,visa,,,,仅背面图
+cardfaces/rejects/chase-0255.svg,false,CHASE,visa,UNITED STATES,,,四角裁切
+cardfaces/rejects/chase-0256.svg,false,CHASE,visa,UNITED STATES,,,私人客户借记
+cardfaces/rejects/chase-0260.svg,false,CHASE,visa,UNITED STATES,,,西南航空卡局部
+cardfaces/rejects/chase-0277.svg,false,CHASE,visa,UNITED STATES,,,西南航空联名
+cardfaces/rejects/chase-0345.svg,false,CHASE,visa,UNITED STATES,,,Ink裁切
+cardfaces/rejects/chase-0382.svg,false,CHASE,visa,UNITED STATES,,,万豪Boundless
+cardfaces/rejects/chime-0265.svg,false,CHIME,visa,UNITED STATES,,,白底右裁切
+cardfaces/rejects/china-citic-bank-0162.svg,false,CHINA CITIC BANK,unionpay,CHINA,,,局部裁切
+cardfaces/rejects/china-construction-bank-0161.svg,false,中国建设银行,unionpay,CHINA,,,龙卡通储蓄卡
+cardfaces/rejects/citi-0267.svg,false,CITI,mastercard,UNITED STATES,,,局部裁切
+cardfaces/rejects/citi-0278.svg,false,CITI,mastercard,UNITED STATES,,,局部裁切
+cardfaces/rejects/citibank-0270.svg,false,CITIBANK,mastercard,UNITED STATES,,,花旗Premier裁切
+cardfaces/rejects/dave-0369.svg,false,DAVE,mastercard,UNITED STATES,,,局部裁切
+cardfaces/rejects/dcu-0193.svg,false,DCU,visa,UNITED STATES,,,绿色几何借记
+cardfaces/rejects/discover-0182.svg,false,DISCOVER,discover,UNITED STATES,,,纽约夜景
+cardfaces/rejects/discover-0282.svg,false,,discover,UNITED STATES,,,仅上部裁切
+cardfaces/rejects/discover-0283.svg,false,DISCOVER,discover,,,,上条裁切
+cardfaces/rejects/discover-0285.svg,false,DISCOVER,discover,UNITED STATES,,,粉底右侧裁切
+cardfaces/rejects/discover-0286.svg,false,,discover,UNITED STATES,,,磁带非卡面
+cardfaces/rejects/discover-0287.svg,false,DISCOVER,discover,UNITED STATES,,,彩虹圆点
+cardfaces/rejects/fidelity-0178.svg,false,FIDELITY,visa,,,,上下裁切
+cardfaces/rejects/generic-0361.svg,false,,,,,,仅左上局部
+cardfaces/rejects/genisys-credit-union-0293.svg,false,GENISYS CREDIT UNION,mastercard,UNITED STATES,,,借记卡裁切
+cardfaces/rejects/hmbradley-0188.svg,false,HMBRADLEY,mastercard,,,,四边裁切
+cardfaces/rejects/hmbradley-0298.svg,false,HMBRADLEY,mastercard,UNITED STATES,,,粉黑竖条
+cardfaces/rejects/hsbc-0303.svg,false,HSBC,visa,AUSTRALIA,,,满幅裁切
+cardfaces/rejects/icbc-0176.svg,false,ICBC,unionpay,CHINA,,,工行卡面无卡号
+cardfaces/rejects/iivi-0177.svg,false,IIVI,mastercard,TURKEY,,,深蓝线条裁切
+cardfaces/rejects/jd-pay-0165.svg,false,JD PAY,unionpay,CHINA,,,京东闪付横幅
+cardfaces/rejects/mastercard-0216.svg,false,,mastercard,UNITED STATES,,,苹果卡模板
+cardfaces/rejects/mastercard-0220.svg,false,,mastercard,,,,裁剪 无行名
+cardfaces/rejects/mastercard-0359.svg,false,,mastercard,,,,黑底局部
+cardfaces/rejects/monifi-0308.svg,false,MONIFI,visa,UNITED STATES,,,橙白斜切
+cardfaces/rejects/monzo-0332.svg,false,MONZO,mastercard,UNITED KINGDOM,,,纯色设计稿
+cardfaces/rejects/n26-0309.svg,false,N26,visa,GERMANY,,,裁切无边角
+cardfaces/rejects/ocbc-0172.svg,false,OCBC,visa,SINGAPORE,,,借记白金红橙
+cardfaces/rejects/paypal-0173.svg,false,PAYPAL,mastercard,,,,上下裁切
+cardfaces/rejects/penfed-0314.svg,false,PENFED,visa,UNITED STATES,,,局部裁切
+cardfaces/rejects/remitly-0370.svg,false,REMITLY,visa,UNITED STATES,,,Passbook借记
+cardfaces/rejects/revolut-0319.svg,false,REVOLUT,maestro,UNITED KINGDOM,,,蓝紫渐变
+cardfaces/rejects/sable-0321.svg,false,SABLE,mastercard,UNITED STATES,,,局部无号码
+cardfaces/rejects/shanghai-public-transport-card-0164.svg,false,SHANGHAI PUBLIC TRANSPORT CARD,,CHINA,,,交通卡非银行
+cardfaces/rejects/treecard-0329.svg,false,TREECARD,mastercard,UNITED KINGDOM,,,木纹质感
+cardfaces/rejects/u-s-bank-0334.svg,false,U.S. BANK,visa,UNITED STATES,,,Altitude裁切
+cardfaces/rejects/u-s-bank-0381.svg,false,U.S. BANK,visa,UNITED STATES,,,仅上条带
+cardfaces/rejects/upgrade-0380.svg,false,UPGRADE,visa,UNITED STATES,,,纯绿借记
+cardfaces/rejects/vakifbank-0327.svg,false,VAKIFBANK,visa,TURKEY,,,局部裁切
+cardfaces/rejects/visa-0132.svg,false,,visa,UNITED STATES,,,Atmos奖励卡
+cardfaces/rejects/visa-0222.svg,false,,visa,,,,满幅裁切
+cardfaces/rejects/wells-fargo-0338.svg,false,WELLS FARGO,amex,UNITED STATES,,,局部裁切
+cardfaces/robinhood-0320.svg,true,ROBINHOOD,mastercard,UNITED STATES,,,绿底借记
+cardfaces/santander-0322.svg,true,SANTANDER,mastercard,,,,红白火焰
+cardfaces/sofi-0372.svg,true,SOFI,mastercard,UNITED STATES,,,world debit
+cardfaces/spiral-0324.svg,true,SPIRAL,visa,UNITED STATES,,,粉色debit卡
+cardfaces/sunflower-bank-0325.svg,true,SUNFLOWER BANK,visa,,,,蓝色菱格
+cardfaces/tap-go-0379.svg,true,TAP & GO,mastercard,HONG KONG,,,黑白波普
+cardfaces/td-0115.svg,true,TD,visa,CANADA,,,完整卡面
+cardfaces/td-0123.svg,true,TD,visa,CANADA,,,TD旅行卡
+cardfaces/td-bank-0328.svg,true,TD BANK,visa,UNITED STATES,,,绿色借记卡
+cardfaces/u-s-bank-0120.svg,true,U.S. BANK,visa,UNITED STATES,,,完整卡面艺术
+cardfaces/u-s-bank-0184.svg,true,U.S. BANK,visa,UNITED STATES,,,Altitude
+cardfaces/u-s-bank-0333.svg,true,U.S. BANK,visa,UNITED STATES,,,Altitude Go红
+cardfaces/u-s-bank-0335.svg,true,U.S. BANK,visa,UNITED STATES,,,Leverage卡
+cardfaces/varo-0336.svg,true,VARO,visa,,,,紫底马线稿
+cardfaces/venmo-0357.svg,true,VENMO,mastercard,UNITED STATES,,,Venmo白色借记卡
+cardfaces/verity-credit-union-0337.svg,true,VERITY CREDIT UNION,visa,UNITED STATES,,,西雅图市场风景卡
+cardfaces/visa-0121.svg,true,,visa,,,,虚拟卡绿色六边
+cardfaces/visa-0149.svg,true,,visa,UNITED STATES,,,全食超市联名
+cardfaces/visa-0223.svg,true,,visa,,,,纯蓝无行名
+cardfaces/visa-0226.svg,true,,visa,UNITED STATES,,,阿拉斯加航空
+cardfaces/visa-0243.svg,true,,visa,,,,Amazon局部
+cardfaces/visa-0250.svg,true,,visa,UNITED STATES,,,World of Hyatt
+cardfaces/visa-0257.svg,true,,visa,UNITED STATES,,,Ritz-Carlton联名
+cardfaces/visa-0261.svg,true,,visa,UNITED STATES,,,Southwest联名
+cardfaces/visa-0330.svg,true,,visa,TAIWAN,,,台北101
+cardfaces/workers-credit-union-0339.svg,true,WORKERS CREDIT UNION,mastercard,UNITED STATES,,,橙色边框借记
+cardfaces/zolve-0175.svg,true,ZOLVE,visa,UNITED STATES,,,青绿Z标
+cardfaces/7-eleven-australia-102cfe3f95.svg,true,7-Eleven Australia,visa,AU,Prepaid,428313,7-Eleven Gift Card
+cardfaces/afterpay-af26d25e53.svg,true,Afterpay,mastercard,AU,Prepaid,523163,Afterpay Card
+cardfaces/amp-bank-8d19f5b71c.svg,true,AMP Bank,mastercard,AU,Debit,54503423,AMP Bank GO Personal Debit Card
+cardfaces/australia-and-new-zealand-banking-group-1b97b65ad8.svg,true,Australia and New Zealand Banking Group,visa,AU,Debit,462239,ANZ Access Visa Debit
+cardfaces/australia-and-new-zealand-banking-group-f5156e90d5.svg,true,Australia and New Zealand Banking Group,visa,AU,Debit,462239,ANZ Plus Visa Debit
+cardfaces/bank-of-melbourne-6b7572bb9b.svg,true,Bank of Melbourne,visa,AU,Debit,423953,Bank of Melbourne Visa Debit
+cardfaces/banksa-99ae1ec521.svg,true,BankSA,visa,AU,Debit,423954,BankSA Visa Debit
+cardfaces/bankwest-3d95921f45.svg,true,Bankwest,mastercard,AU,Debit,528013,Bankwest Debit Mastercard (Pink)
+cardfaces/bankwest-29c6713632.svg,true,Bankwest,mastercard,AU,Debit,528013,Bankwest Debit Virtual Mastercard (Fremantle Dockers)
+cardfaces/bybit-c304ab7348.svg,true,Bybit,mastercard,AU,Debit,539900,Bybit Card
+cardfaces/bybit-fd7becac53.svg,true,Bybit,mastercard,AU,Prepaid,539900,Bybit Card (VIP Gala 2026)
+cardfaces/bybit-bbe5592711.svg,true,Bybit,mastercard,AU,Prepaid,539900,Bybit Mastercard
+cardfaces/bybit-4dfdfc6f40.svg,true,Bybit,mastercard,AU,Prepaid,539900,Bybit Virtual Mastercard (Football)
+cardfaces/bybit-1fe1c4c8d9.svg,true,Bybit,mastercard,AU,Prepaid,539900,Bybit Virtual Mastercard (Tomorrowland)
+cardfaces/coinjar-8df717bdef.svg,true,CoinJar,mastercard,AU,Prepaid,527528,CoinJar Card
+cardfaces/commonwealth-bank-of-australia-9d050bf977.svg,true,Commonwealth Bank of Australia,mastercard,AU,Debit,521729,Debit Mastercard
+cardfaces/eatclub-australia-18c3e0133a.svg,true,EatClub Australia,mastercard,AU,Prepaid,55408603,EatClub Cavier Reserve
+cardfaces/eatclub-australia-dc47bff354.svg,true,EatClub Australia,mastercard,AU,Prepaid,55408603,EatClub Pay (Yellow)
+cardfaces/hsbc-bank-australia-2aa1efa9a7.svg,true,HSBC Bank (Australia),visa,AU,Debit,458594,HSBC Everyday Global Visa Debit
+cardfaces/hsbc-bank-australia-dbd3c6eff3.svg,true,HSBC Bank (Australia),visa,AU,Debit,458594,HSBC Premier Visa Debit Card
+cardfaces/imb-bank-c28d8bbdeb.svg,true,IMB Bank,visa,AU,Debit,456441,IMB Visa Debit
+cardfaces/macquarie-bank-29ecedd0aa.svg,true,Macquarie Bank,mastercard,AU,Debit,536036,Macquarie Platinum Debit Mastercard
+cardfaces/commonwealth-bank-of-australia-1d1e3c0f31.svg,true,Commonwealth Bank of Australia,mastercard,AU,Credit,552351,Mastercard Neo
+cardfaces/okx-2e1f4edef8.svg,true,OKX,mastercard,AU,Debit,518453,OKX Card
+cardfaces/ing-bank-australia-b321fbd5b4.svg,true,ING Bank (Australia),visa,AU,Debit,462263,Orange Everyday
+cardfaces/qantas-c7a3a3e940.svg,true,Qantas,mastercard,AU,Prepaid,538646,Qantas Pay
+cardfaces/revolut-australia-51f839ff21.svg,true,Revolut Australia,visa,AU,Debit,421604,Revolut Animal Print (Cow) Visa Debit
+cardfaces/revolut-australia-ebfc4fad70.svg,true,Revolut Australia,visa,AU,Debit,421604,Revolut Audi Revolut F1 Team (Apex) Visa Debit
+cardfaces/revolut-australia-039209f2c5.svg,true,Revolut Australia,visa,AU,Debit,421604,Revolut Blood Drop Visa Debit
+cardfaces/revolut-australia-53cd64bd06.svg,true,Revolut Australia,visa,AU,Credit,44136379,Revolut Metal (Black) Visa Credit
+cardfaces/revolut-australia-44573d169b.svg,true,Revolut Australia,mastercard,AU,Debit,555389,Revolut Metal (Sliver) Mastercard Debit
+cardfaces/revolut-australia-384a8f3047.svg,true,Revolut Australia,visa,AU,Debit,421604,Revolut Metal Visa (Black)
+cardfaces/revolut-australia-33d990c5bc.svg,true,Revolut Australia,visa,AU,Credit,44136379,Revolut Plus (Magenta) Visa Credit
+cardfaces/revolut-australia-db23d2625f.svg,true,Revolut Australia,visa,AU,Credit,44136379,Revolut Premium (Sage Green) Visa Credit
+cardfaces/revolut-australia-23c91355c0.svg,true,Revolut Australia,visa,AU,Debit,421604,Revolut Premium (Slate Grey) Visa Debit
+cardfaces/revolut-australia-fd71664b20.svg,true,Revolut Australia,mastercard,AU,Debit,555389,Revolut Pride Edition (One Heart) Mastercard Debit
+cardfaces/revolut-australia-0ce67f1781.svg,true,Revolut Australia,mastercard,AU,Debit,555389,Revolut Prismatic White Mastercard Debit
+cardfaces/revolut-australia-b673abb450.svg,true,Revolut Australia,visa,AU,Debit,421604,Revolut Rose Pink Visa Debit
+cardfaces/revolut-australia-12730d2dd4.svg,true,Revolut Australia,mastercard,AU,Debit,555389,Revolut Standard (Original) Mastercard Debit
+cardfaces/revolut-australia-17d7e6e45f.svg,true,Revolut Australia,visa,AU,Credit,44136379,Revolut Virtual (Black) Visa Credit
+cardfaces/revolut-australia-ae40b37fff.svg,true,Revolut Australia,mastercard,AU,Debit,555389,Revolut Virtual Cyberpunk (Pagoda) Mastercard Debit
+cardfaces/revolut-australia-e02b9f9f0e.svg,true,Revolut Australia,visa,AU,Debit,421604,Revolut Virtual Football (France) Visa Debit
+cardfaces/revolut-australia-e5a3550e81.svg,true,Revolut Australia,visa,AU,Debit,421604,Revolut Virtual Manchester City (Dark Blue) Visa Debit
+cardfaces/revolut-australia-3d720a9d28.svg,true,Revolut Australia,visa,AU,Debit,,Revolut Visa
+cardfaces/stgeorge-bank-2dfc1931f5.svg,true,St.George Bank,visa,AU,Debit,423953,St.George Visa Debit
+cardfaces/american-express-9a21393236.svg,true,American Express,amex,AU,Credit,379515,The American Express Essential Rewards Credit Card
+cardfaces/american-express-715f8126d9.svg,true,American Express,amex,AU,Credit,379515,The Qantas American Express Discovery Card
+cardfaces/up-77e1a09a3e.svg,true,Up,mastercard,AU,Debit,518868,Up Mastercard
+cardfaces/up-01b5b8f2db.svg,true,Up,mastercard,AU,Debit,518868,Up Mastercard Digital
+cardfaces/westpac-621a0b0e67.svg,true,Westpac,mastercard,AU,Debit,516361,Westpac Debit Mastercard
+cardfaces/wirex-73d67e7e0f.svg,true,Wirex,visa,AU,Debit,481380,Wirex Virtual (Purple)
+cardfaces/wise-18061a3d5d.svg,true,Wise,visa,AU,Debit,459693,Wise Card Australia
+cardfaces/wise-e7734c79bb.svg,true,Wise,visa,AU,Debit,459693,Wise Card Australia (Virtual)
+cardfaces/wise-c2eaaa1622.svg,true,Wise,mastercard,AU,Debit,535240,Wise Card Mastercard
+cardfaces/wise-c5d6254b6c.svg,true,Wise,mastercard,AU,Debit,535240,Wise Card Virtual Mastercard
+cardfaces/commonwealth-bank-of-australia-b776f8ccde.svg,true,Commonwealth Bank of Australia,mastercard,AU,Debit,536763,World Debit Mastercard
+cardfaces/youtrip-69a8eb857d.svg,true,YouTrip,mastercard,AU,Debit,53020026,YouTrip AU Titanium Mastercard Debit
+cardfaces/youtrip-f17c9aa9b6.svg,true,YouTrip,mastercard,AU,Debit,53020026,YouTrip AU Virtual Card Titanium Mastercard Debit
+cardfaces/myfin-ce01921732.svg,true,MyFin,visa,BG,Debit,,MyFin
+cardfaces/american-express-591bfe7762.svg,true,American Express,amex,CA,Credit,340176,AMEX SimplyCash
+cardfaces/koho-b3881566de.svg,true,KOHO,mastercard,CA,Prepaid,559994,KOHO Prepaid MasterCard
+cardfaces/american-express-b45c8d3870.svg,true,American Express,amex,CA,Credit,340176,Marriott Bonvoy® American Express® Card
+cardfaces/national-bank-of-canada-6cd4af69cb.svg,true,National Bank of Canada,mastercard,CA,Debit,500235,National Bank of Canada Debit Card
+cardfaces/presidents-choice-financial-588148e0ce.svg,true,President's Choice Financial,mastercard,CA,Debit,533866,President's Choice Money Account
+cardfaces/presidents-choice-financial-e664b4253b.svg,true,President's Choice Financial,mastercard,CA,Credit,522879,President's Choice World Mastercard
+cardfaces/royal-bank-of-canada-29446accd8.svg,true,Royal Bank of Canada,mastercard,CA,Credit,541590,RBC Cash Back Mastercard
+cardfaces/scotiabank-8d97464271.svg,true,Scotiabank,visa,CA,Credit,535666,Scene+ Visa Card
+cardfaces/american-express-48f19986ba.svg,true,American Express,amex,CA,Credit,379865,Supplementary Gold
+cardfaces/the-toronto-dominion-bank-98e76d9228.svg,true,The Toronto-Dominion Bank,visa,CA,Debit,452034,TD Cash Back Visa Card
+cardfaces/neo-financial-7bb7f86039.svg,true,Neo Financial,mastercard,CA,Debit,,Neo Money card
+cardfaces/neo-financial-a830122f18.svg,true,Neo Financial,mastercard,CA,Credit,,Neo World Mastercard
+cardfaces/royal-bank-of-canada-0cb78bf819.svg,true,Royal Bank of Canada,visa,CA,Debit,,RBC Visa Virtual Debit
+cardfaces/the-toronto-dominion-bank-b22530c59b.svg,true,The Toronto-Dominion Bank,visa,CA,Credit,,TD Cash Back Visa Infinite* Card
+cardfaces/hsbc-bank-canada-0bc5d280b7.svg,true,HSBC Bank (Canada),mastercard,CA,Credit,529918,HSBC Canada World Elite Mastercard
+cardfaces/bitget-bfd5d1c0f8.svg,true,Bitget,mastercard,CH,Debit,54810849,Fiat 24 Bitget Wallet
+cardfaces/safepal-5088e0fa73.svg,true,SafePal,mastercard,CH,Debit,54810849,Fiat24 SafePal
+cardfaces/ur-29e8054521.svg,true,UR,mastercard,CH,Debit,,UR Card
+cardfaces/china-guangfa-bank-a887a8d04f.svg,true,China Guangfa Bank,unionpay,CN,Debit,,CGBCZSTANDARD
+cardfaces/china-merchants-bank-c3606d06fb.svg,true,China Merchants Bank,unionpay,CN,Debit,621483,HelloKitty联名金葵花卡
+cardfaces/postal-savings-bank-of-china-e3f759ac46.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,623677,U+卡
+cardfaces/shanghai-pudong-development-bank-58ba969eff.svg,true,Shanghai Pudong Development Bank,visa,CN,Credit,478060,VISA World Talk 主题卡奥运纪念版
+cardfaces/china-merchants-bank-20289af08b.svg,true,China Merchants Bank,visa,CN,Credit,451461,VISA 招商银行bilibili联名信用卡
+cardfaces/china-merchants-bank-d7a8df522d.svg,true,China Merchants Bank,unionpay,CN,Credit,622576,Young卡(青年版)炫酷黑
+cardfaces/china-merchants-bank-d349d5aad9.svg,true,China Merchants Bank,unionpay,CN,Debit,,一卡通M+借记卡
+cardfaces/china-citic-bank-ff3d3a612c.svg,true,China Citic Bank,mastercard,CN,Debit,559166,万事达人民币美元双币借记卡世界卡
+cardfaces/china-citic-bank-f017cb3112.svg,true,China Citic Bank,mastercard,CN,Debit,528225,万事达人民币美元双币借记卡白金卡
+cardfaces/china-citic-bank-c5a6cdbb05.svg,true,China Citic Bank,mastercard,CN,Debit,522401,万事达人民币美元双币借记卡金卡
+cardfaces/agricultural-bank-of-china-e7a93ea05d.svg,true,Agricultural Bank of China,mastercard,CN,Credit,,万事达全球支付白金信用卡
+cardfaces/china-merchants-bank-dc37236c7c.svg,true,China Merchants Bank,mastercard,CN,Debit,531063,万事达金葵花卡借记卡
+cardfaces/china-citic-bank-e924992932.svg,true,China Citic Bank,unionpay,CN,Credit,622688,万豪旅享家银联联名卡精逸白金卡
+cardfaces/bank-of-china-89e53772da.svg,true,Bank of China,unionpay,CN,Debit,612790,上海哔哩哔哩联名借记卡
+cardfaces/the-bank-of-east-asia-china-d82b33c509.svg,true,The Bank of East Asia (China),unionpay,CN,Debit,622938,东亚银行两地通借记卡
+cardfaces/bank-of-shanghai-28079f00c6.svg,true,Bank of Shanghai,unionpay,CN,Credit,,东方航空联名卡（金卡）
+cardfaces/agricultural-bank-of-china-4845ceb685.svg,true,Agricultural Bank of China,visa,CN,Credit,,东航联名信用卡VISA金卡
+cardfaces/bank-of-shanghai-84207a3a8d.svg,true,Bank of Shanghai,unionpay,CN,Debit,,东航联名借记卡（普卡）
+cardfaces/china-zheshang-bank-bc9b47629d.svg,true,China Zheshang Bank,unionpay,CN,Debit,,东航联名卡
+cardfaces/china-citic-bank-fd406d655e.svg,true,China Citic Bank,visa,CN,Debit,438576,中信银行Visa外币借记卡
+cardfaces/china-citic-bank-b4a742caa4.svg,true,China Citic Bank,mastercard,CN,Credit,548278,中信银行万事达钛金EMV信用卡
+cardfaces/china-citic-bank-f34cfe14e7.svg,true,China Citic Bank,mastercard,CN,Debit,,中信银行中信南航联名白金借记卡
+cardfaces/china-citic-bank-b51d017141.svg,true,China Citic Bank,mastercard,CN,Credit,,中信银行国航万事达双币金卡（万事达）
+cardfaces/china-citic-bank-91d3e1f9c4.svg,true,China Citic Bank,unionpay,CN,Credit,,中信银行国航万事达双币金卡（银联）
+cardfaces/industrial-and-commercial-bank-of-china-cca1049862.svg,true,Industrial and Commercial Bank of China,visa,CN,Credit,,中国工商银行宇宙星座卡简约白金卡·天秤座
+cardfaces/china-minsheng-bank-da80de3008.svg,true,China Minsheng Bank,unionpay,CN,Debit,,中国民生银行悦+卡（珠海版）
+cardfaces/bank-of-china-0b5d26c4c5.svg,true,Bank of China,mastercard,CN,Credit,,中国银行长城万事达白金卡
+cardfaces/bank-of-china-2c621e2115.svg,true,Bank of China,mastercard,CN,Credit,,中国银行长城卓隽万事达港币卡
+cardfaces/bank-of-china-f4a340db29.svg,true,Bank of China,unionpay,CN,Credit,,中银无界数字白金卡
+cardfaces/china-everbright-bank-f1b78321c6.svg,true,China Everbright Bank,unionpay,CN,Debit,622663,中青旅出国+联名卡
+cardfaces/agricultural-bank-of-china-ed9124a8de.svg,true,Agricultural Bank of China,unionpay,CN,Debit,621336,乡村振兴卡
+cardfaces/bank-of-nanjing-0488a532f2.svg,true,Bank of Nanjing,unionpay,CN,Debit,,乡村振兴卡
+cardfaces/jd-finance-0ef158e987.svg,true,JD Finance,unionpay,CN,Debit,,京东闪付
+cardfaces/beijing-rural-commercial-bank-1d7f7c4d17.svg,true,Beijing Rural Commercial Bank,unionpay,CN,Debit,621067,凤凰卡
+cardfaces/china-merchants-bank-b68f110c77.svg,true,China Merchants Bank,unionpay,CN,Debit,,北京体育大学校友联名卡
+cardfaces/china-merchants-bank-80b1fe5591.svg,true,China Merchants Bank,unionpay,CN,Debit,,北京师范大学联名卡
+cardfaces/agricultural-bank-of-china-07982760fe.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,北师大珠海校区联名卡
+cardfaces/china-merchants-bank-77550c9f27.svg,true,China Merchants Bank,unionpay,CN,Debit,,北师香港浸会大学联名卡
+cardfaces/china-zheshang-bank-290e665639.svg,true,China Zheshang Bank,unionpay,CN,Debit,,华润通联名卡
+cardfaces/agricultural-bank-of-china-962042b43a.svg,true,Agricultural Bank of China,visa,CN,Credit,469146,厦航白鹭联名信用卡VISA金卡
+cardfaces/ping-an-bank-2efdec45df.svg,true,Ping An Bank,unionpay,CN,Debit,,厦航联名借记卡普卡
+cardfaces/xiamen-international-bank-c4c64e4d1e.svg,true,Xiamen International Bank,unionpay,CN,Debit,,厦门航空联名卡
+cardfaces/china-merchants-bank-cff5e5d07b.svg,true,China Merchants Bank,mastercard,CN,Credit,518710,哆啦A梦粉丝卡神奇现身普卡（万事达卡网络）
+cardfaces/jiangsu-rural-commercial-united-bank-98b0a28357.svg,true,Jiangsu Rural Commercial United Bank,unionpay,CN,Debit,,圆鼎卡（红）
+cardfaces/china-construction-bank-5eec979838.svg,true,China Construction Bank,unionpay,CN,Debit,,大鹏新市民卡
+cardfaces/bank-of-communications-fb845403fc.svg,true,Bank of Communications,unionpay,CN,Debit,622262,太平洋借记卡
+cardfaces/bank-of-communications-a90d179649.svg,true,Bank of Communications,unionpay,CN,Debit,,太平洋珠海UIC联名卡
+cardfaces/industrial-and-commercial-bank-of-china-b2ca89c437.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Credit,625249,宇宙星座卡普卡校园版·双鱼座
+cardfaces/industrial-and-commercial-bank-of-china-6dd90273a4.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Credit,,宇宙星座卡简约白金卡·天秤座
+cardfaces/fubon-bank-china-1a7cfba87f.svg,true,Fubon Bank (China),unionpay,CN,Debit,623565,富邦标准借记卡金卡
+cardfaces/bank-of-hangzhou-d1eafabdee.svg,true,Bank of Hangzhou,unionpay,CN,Debit,,小马宝莉联名借记卡（卡面1）
+cardfaces/agricultural-bank-of-china-cb3f268f0e.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,山水贵宾卡（普卡）
+cardfaces/agricultural-bank-of-china-c3c2032d0b.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,山水贵宾卡（金卡）
+cardfaces/industrial-and-commercial-bank-of-china-806405f439.svg,true,Industrial and Commercial Bank of China,visa,CN,Credit,,工银Visa星座卡（射手座）
+cardfaces/industrial-and-commercial-bank-of-china-2690d4d4e3.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,622203;622202;621225;621226,工银灵通卡
+cardfaces/ping-an-bank-fc344419f7.svg,true,Ping An Bank,unionpay,CN,Debit,623058,平安银行IC借记卡普卡
+cardfaces/bank-of-china-b46fe73c65.svg,true,Bank of China,unionpay,CN,Debit,,广东省第三代社保卡
+cardfaces/china-guangfa-bank-800b730ee5.svg,true,China Guangfa Bank,unionpay,CN,Debit,,广发银行珠海大剧院卡
+cardfaces/agricultural-bank-of-china-80287f81d9.svg,true,Agricultural Bank of China,unionpay,CN,Credit,625998,悠然白金卡蓝色版
+cardfaces/china-merchants-bank-3b21573766.svg,true,China Merchants Bank,unionpay,CN,Credit,622576,招商银行 First 信用卡
+cardfaces/china-merchants-bank-5610957243.svg,true,China Merchants Bank,unionpay,CN,Debit,621485,招商银行一卡通（金卡IC卡）
+cardfaces/china-merchants-bank-8047eef13d.svg,true,China Merchants Bank,mastercard,CN,Debit,,招商银行万事达人民币普卡
+cardfaces/china-merchants-bank-03e99a4cf6.svg,true,China Merchants Bank,amex,CN,Credit,,招商银行美国运通®人民币金卡
+cardfaces/china-merchants-bank-59a640cb59.svg,true,China Merchants Bank,unionpay,CN,Debit,621483,招商银行萌宠卡（猫）
+cardfaces/china-merchants-bank-742318f455.svg,true,China Merchants Bank,mastercard,CN,Credit,537832,招行万事达标准信用卡芯片版
+cardfaces/bank-of-shanghai-f6c907bfba.svg,true,Bank of Shanghai,unionpay,CN,Debit,620522,新市民城市卡
+cardfaces/china-citic-bank-f3b0250046.svg,true,China Citic Bank,unionpay,CN,Debit,,普卡
+cardfaces/bank-of-ningbo-ed756be0bc.svg,true,Bank of NingBo,unionpay,CN,Debit,621418,标准白金卡
+cardfaces/china-merchants-bank-ed50f056c0.svg,true,China Merchants Bank,unionpay,CN,Debit,,梵高星夜金葵花卡
+cardfaces/china-minsheng-bank-8f8af08427.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生银行苏韵城市主题卡镇江
+cardfaces/hsbc-bank-china-9a11b33042.svg,true,HSBC Bank (China),unionpay,CN,Debit,622946,汇丰银行（中国）卓越理财借记卡
+cardfaces/bank-of-ningbo-f509f455d7.svg,true,Bank of NingBo,unionpay,CN,Debit,621418,汇通卡
+cardfaces/agricultural-bank-of-china-e82b0c5fab.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,汽水音乐联名卡
+cardfaces/shanghai-pudong-development-bank-69ca52bf39.svg,true,Shanghai Pudong Development Bank,visa,CN,Credit,,浦发银行Visa浦发米兰东奥EGO卡之雪镇滑行
+cardfaces/shanghai-pudong-development-bank-cfe8b4548c.svg,true,Shanghai Pudong Development Bank,mastercard,CN,Credit,,浦发银行万事达卡无价世界卡
+cardfaces/shanghai-pudong-development-bank-c37059aa6a.svg,true,Shanghai Pudong Development Bank,unionpay,CN,Debit,,浦发银行马年生肖卡普卡
+cardfaces/guangdong-rural-credit-union-0c1d246375.svg,true,Guangdong Rural Credit Union,unionpay,CN,Debit,,珠江平安普卡
+cardfaces/bank-of-nanjing-6566ce9871.svg,true,Bank of Nanjing,unionpay,CN,Debit,,福鑫卡
+cardfaces/bank-of-china-7c75643058.svg,true,Bank of China,unionpay,CN,Credit,,线条小狗金卡春日版
+cardfaces/postal-savings-bank-of-china-b6fc9b5c1d.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,绿卡通
+cardfaces/postal-savings-bank-of-china-db8d348cde.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,绿卡通副卡
+cardfaces/postal-savings-bank-of-china-7ba4cd99dd.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,绿卡通（美团联名卡）橙色版
+cardfaces/postal-savings-bank-of-china-237cbf7ae1.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,绿卡通（镇江市民卡）
+cardfaces/bank-of-china-6a9a544aa5.svg,true,Bank of China,mastercard,CN,Credit,518473,罗纳河星空卡
+cardfaces/agricultural-bank-of-china-da95a3300f.svg,true,Agricultural Bank of China,unionpay,CN,Debit,622848,腹有诗书气自华（春）
+cardfaces/jiangsu-su-merchants-bank-7b0faaddf9.svg,true,Jiangsu Su Merchants Bank,unionpay,CN,Debit,,苏宁银行金卡
+cardfaces/china-merchants-bank-99c0d067b4.svg,true,China Merchants Bank,unionpay,CN,Debit,612483,财富绽放金葵花卡
+cardfaces/agricultural-bank-of-china-80a87e7398.svg,true,Agricultural Bank of China,unionpay,CN,Debit,622848,金穗借记卡普卡
+cardfaces/china-construction-bank-5e64b6176d.svg,true,China Construction Bank,unionpay,CN,Debit,621700,银联储蓄卡
+cardfaces/agricultural-bank-of-china-b28dcc27b6.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,银联卡
+cardfaces/bank-of-jiangsu-3d17697376.svg,true,Bank of Jiangsu,unionpay,CN,Debit,622876,镇江博物馆联名借记卡
+cardfaces/bank-of-china-269211cbc9.svg,true,Bank of China,unionpay,CN,Debit,,长城借记卡
+cardfaces/bank-of-china-ca782ef06e.svg,true,Bank of China,unionpay,CN,Debit,621669,长城冰雪借记卡
+cardfaces/bank-of-china-bfa897f5f5.svg,true,Bank of China,unionpay,CN,Debit,,长城校园卡
+cardfaces/bank-of-china-dec44848b4.svg,true,Bank of China,unionpay,CN,Debit,612790,长城洛天依联名借记卡
+cardfaces/bank-of-china-90d7f3e189.svg,true,Bank of China,unionpay,CN,Credit,,长城环球通信用卡（发卡30周年纪念）
+cardfaces/bank-of-china-a1a2872f56.svg,true,Bank of China,unionpay,CN,Debit,623573,长城薪享借记卡（金卡）
+cardfaces/jiangsu-changjiang-commercial-bank-c42055e938.svg,true,Jiangsu Changjiang Commercial Bank,unionpay,CN,Debit,,长江借记卡
+cardfaces/china-citic-bank-e02785d521.svg,true,China Citic Bank,unionpay,CN,Debit,621773,麦当劳联名借记卡
+cardfaces/china-citic-bank-db8e83ca9e.svg,true,China Citic Bank,unionpay,CN,Credit,,麦当劳联名银联信用卡金卡
+cardfaces/china-construction-bank-c6a63d9e63.svg,true,China Construction Bank,unionpay,CN,Credit,622708,龙卡JOY信用卡
+cardfaces/china-construction-bank-7075bf4a20.svg,true,China Construction Bank,unionpay,CN,Debit,,龙卡镇江惠生活联名卡
+cardfaces/china-construction-bank-a3f6f8d54a.svg,true,China Construction Bank,unionpay,CN,Credit,,2233
+cardfaces/china-merchants-bank-fc6ee486b2.svg,true,China Merchants Bank,unionpay,CN,Debit,,HELLOKITTY珍珠白
+cardfaces/china-merchants-bank-6150cfb3dd.svg,true,China Merchants Bank,unionpay,CN,Credit,,hellokitty粉
+cardfaces/china-merchants-bank-1cc1c72edd.svg,true,China Merchants Bank,unionpay,CN,Credit,,kitty涂鸦
+cardfaces/china-merchants-bank-f0de47a994.svg,true,China Merchants Bank,unionpay,CN,Debit,,kitty金卡
+cardfaces/china-merchants-bank-f66be7871d.svg,true,China Merchants Bank,unionpay,CN,Credit,,VISA双币普卡
+cardfaces/china-merchants-bank-1a26b10914.svg,true,China Merchants Bank,unionpay,CN,Credit,,VISA双币金卡
+cardfaces/shanghai-pudong-development-bank-4f38ba3287.svg,true,Shanghai Pudong Development Bank,unionpay,CN,Debit,,世界高度
+cardfaces/china-merchants-bank-b170820978.svg,true,China Merchants Bank,unionpay,CN,Credit,,低碳卡
+cardfaces/china-merchants-bank-2946aa50a3.svg,true,China Merchants Bank,unionpay,CN,Credit,,八重樱
+cardfaces/bank-of-china-7db1ce6118.svg,true,Bank of China,unionpay,CN,Credit,,初音未来
+cardfaces/china-merchants-bank-0e62b5007f.svg,true,China Merchants Bank,unionpay,CN,Credit,,初音未来
+cardfaces/china-merchants-bank-a8151a5bb7.svg,true,China Merchants Bank,unionpay,CN,Credit,,初音未来境遇
+cardfaces/ping-an-bank-1de2a85819.svg,true,Ping An Bank,unionpay,CN,Debit,,厦航白金卡
+cardfaces/ping-an-bank-b024876b23.svg,true,Ping An Bank,unionpay,CN,Debit,,厦航钻石卡
+cardfaces/ping-an-bank-074ccea6b7.svg,true,Ping An Bank,unionpay,CN,Debit,,哔哩哔哩
+cardfaces/china-construction-bank-ef1f9bbc3e.svg,true,China Construction Bank,unionpay,CN,Credit,,哔哩哔哩2
+cardfaces/china-construction-bank-d4900f7c2e.svg,true,China Construction Bank,unionpay,CN,Credit,,哔哩哔哩太空探索
+cardfaces/china-merchants-bank-4eadc1344a.svg,true,China Merchants Bank,unionpay,CN,Credit,,哔哩哔哩干杯
+cardfaces/china-merchants-bank-1fc6be1f96.svg,true,China Merchants Bank,unionpay,CN,Credit,,宝可梦粉丝卡皮卡丘版
+cardfaces/china-industrial-bank-8fdf5c5f0a.svg,true,China Industrial Bank,unionpay,CN,Debit,,寰宇人生
+cardfaces/ping-an-bank-4c388ffa19.svg,true,Ping An Bank,unionpay,CN,Debit,,小财娘1
+cardfaces/ping-an-bank-f4477f06f8.svg,true,Ping An Bank,unionpay,CN,Debit,,小财娘2
+cardfaces/ping-an-bank-f835ac9549.svg,true,Ping An Bank,unionpay,CN,Debit,,小财娘3
+cardfaces/ping-an-bank-1d85da0265.svg,true,Ping An Bank,unionpay,CN,Debit,,小财娘4
+cardfaces/ping-an-bank-2f649e2358.svg,true,Ping An Bank,unionpay,CN,Debit,,小财娘6
+cardfaces/ping-an-bank-6406d4a8e2.svg,true,Ping An Bank,unionpay,CN,Debit,,小财娘数字人
+cardfaces/china-merchants-bank-6342552a91.svg,true,China Merchants Bank,unionpay,CN,Credit,,崩3草履虫
+cardfaces/ping-an-bank-537edf8c2e.svg,true,Ping An Bank,unionpay,CN,Debit,,平安银行-BLG
+cardfaces/china-construction-bank-3a11c5d079.svg,true,China Construction Bank,unionpay,CN,Credit,,建行生活plus
+cardfaces/bank-of-communications-b4523efc9b.svg,true,Bank of Communications,unionpay,CN,Credit,,得利卡
+cardfaces/shanghai-pudong-development-bank-cbe589a63a.svg,true,Shanghai Pudong Development Bank,unionpay,CN,Debit,,无界卡
+cardfaces/china-merchants-bank-8545177a38.svg,true,China Merchants Bank,unionpay,CN,Credit,,星巴克
+cardfaces/ping-an-bank-82f199a314.svg,true,Ping An Bank,unionpay,CN,Debit,,星空
+cardfaces/china-merchants-bank-51ddfdec56.svg,true,China Merchants Bank,unionpay,CN,Credit,,标准普卡
+cardfaces/bank-of-communications-9be8474580.svg,true,Bank of Communications,unionpay,CN,Credit,,标准白金卡
+cardfaces/china-merchants-bank-0f72ceb5f1.svg,true,China Merchants Bank,unionpay,CN,Debit,,标准金卡
+cardfaces/china-construction-bank-afca95af4d.svg,true,China Construction Bank,unionpay,CN,Credit,,正青春
+cardfaces/bank-of-communications-ac6798cf82.svg,true,Bank of Communications,unionpay,CN,Debit,,沃德卡
+cardfaces/bank-of-communications-88c9598c02.svg,true,Bank of Communications,unionpay,CN,Credit,,泡泡玛特atm
+cardfaces/bank-of-communications-6c0a774d2e.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依一剑寒霜
+cardfaces/bank-of-communications-c1398a96b1.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依依见倾心
+cardfaces/bank-of-communications-d154a6a961.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依十周年
+cardfaces/bank-of-communications-e7fe967152.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依夜航星
+cardfaces/bank-of-communications-97eb248773.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依新年
+cardfaces/bank-of-communications-5abf5f0762.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依洛舞樱花
+cardfaces/bank-of-communications-43446f4b90.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依知交逍遥
+cardfaces/bank-of-communications-001e456e0c.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依维吾尔族
+cardfaces/bank-of-communications-6db14f8c58.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依苗族
+cardfaces/bank-of-communications-ad7d1d3a19.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依蒙古族
+cardfaces/bank-of-communications-7d09c1206c.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依藏族
+cardfaces/bank-of-communications-7c7cae0366.svg,true,Bank of Communications,unionpay,CN,Credit,,洛天依虎虎生V
+cardfaces/china-merchants-bank-8b0930eebc.svg,true,China Merchants Bank,unionpay,CN,Debit,,海绵宝宝联名哈哈卡
+cardfaces/bank-of-communications-9328b8baee.svg,true,Bank of Communications,unionpay,CN,Credit,,焕然白金
+cardfaces/china-industrial-bank-ca56193ef2.svg,true,China Industrial Bank,unionpay,CN,Debit,,熊猫1
+cardfaces/china-industrial-bank-480ba68203.svg,true,China Industrial Bank,unionpay,CN,Debit,,熊猫2
+cardfaces/china-merchants-bank-b1633b08f1.svg,true,China Merchants Bank,unionpay,CN,Credit,,美少女战士
+cardfaces/china-merchants-bank-6ebbade8cf.svg,true,China Merchants Bank,unionpay,CN,Credit,,美少女战士变身
+cardfaces/china-merchants-bank-1920f3f71e.svg,true,China Merchants Bank,unionpay,CN,Credit,,自由人生白金卡
+cardfaces/china-merchants-bank-eb59d04c3b.svg,true,China Merchants Bank,unionpay,CN,Credit,,自由人生白金卡粉色
+cardfaces/china-construction-bank-c374a82300.svg,true,China Construction Bank,unionpay,CN,Credit,,花开敦煌
+cardfaces/bank-of-china-c35ede7336.svg,true,Bank of China,unionpay,CN,Debit,,茈凌2021
+cardfaces/china-merchants-bank-75f40875fd.svg,true,China Merchants Bank,unionpay,CN,Debit,,萌气卡1
+cardfaces/china-merchants-bank-8e1f55919e.svg,true,China Merchants Bank,unionpay,CN,Debit,,萌气卡2
+cardfaces/china-merchants-bank-1987eb5c37.svg,true,China Merchants Bank,unionpay,CN,Debit,,葵花绽放
+cardfaces/shanghai-pudong-development-bank-3cea9af262.svg,true,Shanghai Pudong Development Bank,unionpay,CN,Debit,,长三角星耀
+cardfaces/postal-savings-bank-of-china-b5ca624b2e.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,闪光卡
+cardfaces/china-merchants-bank-126b405e7a.svg,true,China Merchants Bank,unionpay,CN,Debit,,闪耀暖暖
+cardfaces/china-merchants-bank-76696a5360.svg,true,China Merchants Bank,unionpay,CN,Debit,,闪耀暖暖2
+cardfaces/bank-of-communications-0619c07067.svg,true,Bank of Communications,unionpay,CN,Credit,,青鸟
+cardfaces/bank-of-communications-c897759045.svg,true,Bank of Communications,unionpay,CN,Credit,,高达独角兽
+cardfaces/china-construction-bank-73fa755ebf.svg,true,China Construction Bank,unionpay,CN,Debit,,龙年贺岁
+cardfaces/china-merchants-bank-e69e7235ae.svg,true,China Merchants Bank,unionpay,CN,Debit,,HelloKitty联名借记卡 (樱花好运系列-心愿达成款)
+cardfaces/china-merchants-bank-46b4d7ee94.svg,true,China Merchants Bank,unionpay,CN,Debit,,HelloKitty联名借记卡 (樱花好运系列-招财纳福款)
+cardfaces/industrial-and-commercial-bank-of-china-614f1a6918.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,i小宇主题借记卡低碳版
+cardfaces/industrial-and-commercial-bank-of-china-47fef97ba5.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,i小宇主题借记卡未来版
+cardfaces/china-merchants-bank-445865cd26.svg,true,China Merchants Bank,unionpay,CN,Credit,,YOUNG卡青年版-校园版
+cardfaces/china-merchants-bank-e48c774b53.svg,true,China Merchants Bank,unionpay,CN,Debit,612476,一网通账户
+cardfaces/china-minsheng-bank-4d558aa361.svg,true,China Minsheng Bank,unionpay,CN,Debit,,上海三代社保卡外国人工作许可证
+cardfaces/industrial-and-commercial-bank-of-china-d22709ecdd.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,上海华东师范大学联名卡
+cardfaces/china-minsheng-bank-c0925ed95b.svg,true,China Minsheng Bank,unionpay,CN,Debit,,上海社会保障卡（儿童卡）
+cardfaces/agricultural-bank-of-china-6f128db693.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,上海社保卡（成人版）
+cardfaces/bank-of-shanghai-33fcffbfa6.svg,true,Bank of Shanghai,unionpay,CN,Credit,,上海银行吉祥航空联名金卡
+cardfaces/the-bank-of-east-asia-china-3e6279d889.svg,true,The Bank of East Asia (China),unionpay,CN,Debit,,东亚银行（中国）显卓理财借记卡
+cardfaces/agricultural-bank-of-china-e4cb5d6d68.svg,true,Agricultural Bank of China,unionpay,CN,Credit,622836,东航联名信用卡（银联金卡）
+cardfaces/china-citic-bank-8b6e9a8967.svg,true,China Citic Bank,unionpay,CN,Credit,,中信银行南航联名精英信用卡银联白金卡
+cardfaces/china-citic-bank-fb8755ba42.svg,true,China Citic Bank,amex,CN,Credit,,中信银行美国运通Safari白金卡（精英级）
+cardfaces/agricultural-bank-of-china-e71fac3ca5.svg,true,Agricultural Bank of China,unionpay,CN,Credit,,中国农业银行东航联名信用卡（银联白金卡）
+cardfaces/agricultural-bank-of-china-f28620efe8.svg,true,Agricultural Bank of China,unionpay,CN,Credit,,中国农业银行南航明珠联名信用卡（银联白金卡）
+cardfaces/agricultural-bank-of-china-8748575013.svg,true,Agricultural Bank of China,visa,CN,Credit,,中国农业银行尊然白金信用卡（精粹版）
+cardfaces/china-minsheng-bank-6d6491e637.svg,true,China Minsheng Bank,unionpay,CN,Credit,,中国民生银行山姆联名信用卡
+cardfaces/bank-of-china-34896ff4f5.svg,true,Bank of China,unionpay,CN,Debit,,中国银行银联非遗借记卡（北京竹马）
+cardfaces/bank-of-china-fc926bfcd3.svg,true,Bank of China,unionpay,CN,Debit,,中国银行银联非遗借记卡（景泰蓝）
+cardfaces/bank-of-china-ded4051b13.svg,true,Bank of China,unionpay,CN,Debit,,中国银行银联非遗借记卡（皮影戏）
+cardfaces/bank-of-china-b5ce2ce1f6.svg,true,Bank of China,unionpay,CN,Debit,,中国银行马年生肖卡
+cardfaces/agricultural-bank-of-china-bf9e743a4c.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,临汾外国人社保卡（有交标）
+cardfaces/postal-savings-bank-of-china-63d5adef04.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,乡村振兴卡
+cardfaces/bank-of-communications-63ea0ec8fe.svg,true,Bank of Communications,unionpay,CN,Debit,622262,乡村振兴系列 太平洋借记卡
+cardfaces/bank-of-communications-39331c8aa3.svg,true,Bank of Communications,unionpay,CN,Debit,,交通银行太平洋学子卡
+cardfaces/bank-of-communications-15fa7811ca.svg,true,Bank of Communications,unionpay,CN,Debit,,交通银行太平洋马年生肖卡
+cardfaces/bank-of-communications-0a6e212d2a.svg,true,Bank of Communications,unionpay,CN,Credit,,交通银行银联东方航空信用卡金卡
+cardfaces/bank-of-communications-822369ce85.svg,true,Bank of Communications,unionpay,CN,Credit,,交通银行银联标准白金卡
+cardfaces/agricultural-bank-of-china-5bb31f1e30.svg,true,Agricultural Bank of China,unionpay,CN,Credit,,京东PLUS联名卡
+cardfaces/china-guangfa-bank-2d95993a26.svg,true,China Guangfa Bank,unionpay,CN,Credit,,京东联名卡金卡
+cardfaces/bank-of-beijing-78e992dc67.svg,true,Bank of Beijing,unionpay,CN,Debit,,京津冀借记卡
+cardfaces/beijing-rural-commercial-bank-9207365223.svg,true,Beijing Rural Commercial Bank,unionpay,CN,Debit,,京津冀农银通卡
+cardfaces/china-merchants-bank-0eb5f488bc.svg,true,China Merchants Bank,unionpay,CN,Credit,,亲情信用卡
+cardfaces/standard-chartered-bank-china-c18fc84276.svg,true,Standard Chartered Bank (China),unionpay,CN,Debit,622994,优先理财白金借记卡
+cardfaces/standard-chartered-bank-china-040ea5a75b.svg,true,Standard Chartered Bank (China),unionpay,CN,Debit,622994,优先私人理财钻石借记卡
+cardfaces/standard-chartered-bank-china-be9f9e92cd.svg,true,Standard Chartered Bank (China),unionpay,CN,Debit,622994,优逸理财借记卡
+cardfaces/industrial-and-commercial-bank-of-china-cf2e2fd23f.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,兔年生肖主题借记卡
+cardfaces/china-industrial-bank-1010557bb2.svg,true,China Industrial Bank,unionpay,CN,Credit,,兴业银行绿色低碳版
+cardfaces/china-industrial-bank-d7a699d25f.svg,true,China Industrial Bank,amex,CN,Debit,370508,兴业银行美国运通安愉借记卡
+cardfaces/agricultural-bank-of-china-ff4538839c.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,农行重庆分行第三代社会保障卡
+cardfaces/beijing-rural-commercial-bank-d2a174c5ed.svg,true,Beijing Rural Commercial Bank,unionpay,CN,Debit,,凤凰家园卡
+cardfaces/beijing-rural-commercial-bank-e60553e4b0.svg,true,Beijing Rural Commercial Bank,unionpay,CN,Debit,,凤凰居民健康卡
+cardfaces/beijing-rural-commercial-bank-ef61ab5fea.svg,true,Beijing Rural Commercial Bank,unionpay,CN,Debit,,凤凰福农卡
+cardfaces/china-merchants-bank-95e65e31d2.svg,true,China Merchants Bank,unionpay,CN,Credit,622576,初音未来巧克力版
+cardfaces/china-minsheng-bank-a1e48ffec6.svg,true,China Minsheng Bank,unionpay,CN,Debit,,北京三代社保卡外籍许可证
+cardfaces/agricultural-bank-of-china-81f00562de.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,北京民生卡（带盲文）
+cardfaces/industrial-and-commercial-bank-of-china-ef00e87f7d.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,北京环球度假区联名卡1
+cardfaces/industrial-and-commercial-bank-of-china-1205203f66.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,北京环球度假区联名卡2
+cardfaces/industrial-and-commercial-bank-of-china-82d62ddef9.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,北京航空航天大学联名借记卡
+cardfaces/china-merchants-bank-ee2e0de292.svg,true,China Merchants Bank,unionpay,CN,Debit,,北京航空航天大学联名卡
+cardfaces/beijing-rural-commercial-bank-358209763a.svg,true,Beijing Rural Commercial Bank,unionpay,CN,Debit,,北京通养老助残卡
+cardfaces/huaxia-bank-98aecacfb9.svg,true,Huaxia Bank,unionpay,CN,Credit,,华夏银行优享白金信用卡
+cardfaces/bank-of-china-1869d2234d.svg,true,Bank of China,unionpay,CN,Debit,621669,南科大联名卡
+cardfaces/bank-of-jiangsu-a925c2dc90.svg,true,Bank of Jiangsu,unionpay,CN,Debit,,南通机关事务局后勤服务保障卡
+cardfaces/china-merchants-bank-cf8fd4d7fc.svg,true,China Merchants Bank,unionpay,CN,Credit,,原神联名卡LOGO款
+cardfaces/china-merchants-bank-003ea6cfe2.svg,true,China Merchants Bank,unionpay,CN,Credit,,原神联名卡甘雨款
+cardfaces/agricultural-bank-of-china-d2b38dc192.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,吉林省三代社保卡（公民兵役证）
+cardfaces/agricultural-bank-of-china-a5d89fe698.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,吉林社保三代卡外国人工作证
+cardfaces/industrial-and-commercial-bank-of-china-b722129da5.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,吉祥凤凰借记卡
+cardfaces/bank-of-china-f81d18d899.svg,true,Bank of China,unionpay,CN,Debit,621669,哈尔滨第九届亚冬会联名卡
+cardfaces/bank-of-china-6483b05681.svg,true,Bank of China,unionpay,CN,Debit,621790,哔哩哔哩2233联名借记卡
+cardfaces/china-merchants-bank-005a3436b0.svg,true,China Merchants Bank,unionpay,CN,Debit,612483,哔哩哔哩联名借记卡
+cardfaces/china-citic-bank-7ad07b4d22.svg,true,China Citic Bank,unionpay,CN,Debit,,四叶草普卡
+cardfaces/china-citic-bank-b6a8d32342.svg,true,China Citic Bank,unionpay,CN,Debit,,四叶草金卡
+cardfaces/china-construction-bank-cf6255fa48.svg,true,China Construction Bank,unionpay,CN,Debit,,四川宜宾第三代社会保障卡
+cardfaces/agricultural-bank-of-china-75ad263e47.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,四川来华工作外国人社会保障卡
+cardfaces/industrial-and-commercial-bank-of-china-beca0aa860.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,四川熊猫借记卡b
+cardfaces/jiangsu-rural-commercial-united-bank-f8e9b09ef1.svg,true,Jiangsu Rural Commercial United Bank,unionpay,CN,Debit,,圆鼎IC卡
+cardfaces/jiangsu-rural-commercial-united-bank-508c173f41.svg,true,Jiangsu Rural Commercial United Bank,unionpay,CN,Debit,,圆鼎个人金卡
+cardfaces/jiangsu-rural-commercial-united-bank-b46d4e6600.svg,true,Jiangsu Rural Commercial United Bank,unionpay,CN,Debit,,圆鼎学生卡
+cardfaces/jiangsu-rural-commercial-united-bank-2232c99e1a.svg,true,Jiangsu Rural Commercial United Bank,unionpay,CN,Debit,,圆鼎车友卡
+cardfaces/jiangsu-rural-commercial-united-bank-9bd8f56588.svg,true,Jiangsu Rural Commercial United Bank,unionpay,CN,Debit,,圆鼎青年卡
+cardfaces/jiangsu-rural-commercial-united-bank-2be6a09dfd.svg,true,Jiangsu Rural Commercial United Bank,unionpay,CN,Debit,,圆鼎鲁班卡
+cardfaces/china-minsheng-bank-d9ac8884c6.svg,true,China Minsheng Bank,unionpay,CN,Debit,,城市卡-山海连城
+cardfaces/shanghai-pudong-development-bank-e50b688bbb.svg,true,Shanghai Pudong Development Bank,unionpay,CN,Debit,,外滩12号主题卡-外滩彩绘
+cardfaces/china-merchants-bank-dcf2447650.svg,true,China Merchants Bank,unionpay,CN,Debit,,大卫贝肯IC联名卡-嘻哈贝肯
+cardfaces/china-merchants-bank-2d4ec4cf61.svg,true,China Merchants Bank,unionpay,CN,Debit,,大卫贝肯IC联名卡-文艺贝肯
+cardfaces/china-merchants-bank-60abb663cd.svg,true,China Merchants Bank,unionpay,CN,Debit,,大卫贝肯IC联名卡-运动贝肯
+cardfaces/bank-of-communications-0244ea43fd.svg,true,Bank of Communications,unionpay,CN,Debit,,太平洋镇江建工联名主题卡
+cardfaces/industrial-and-commercial-bank-of-china-780906f742.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,如意卡
+cardfaces/bank-of-jiangsu-090eb6c005.svg,true,Bank of Jiangsu,unionpay,CN,Debit,,姜堰三水人才IC卡
+cardfaces/zhejiang-rural-commercial-united-bank-40f2c4fb7f.svg,true,Zhejiang Rural Commercial United Bank,unionpay,CN,Debit,,宁波市区农信联社5·1服务卡
+cardfaces/zhejiang-rural-commercial-united-bank-de0839169d.svg,true,Zhejiang Rural Commercial United Bank,unionpay,CN,Debit,,宁波市区农信联社宁波慈孝卡
+cardfaces/zhejiang-rural-commercial-united-bank-262e6e8b2b.svg,true,Zhejiang Rural Commercial United Bank,unionpay,CN,Debit,,宁波市区农信联社新宁波人卡
+cardfaces/zhejiang-tailong-commercial-bank-48f034a3a6.svg,true,Zhejiang Tailong Commercial Bank,unionpay,CN,Debit,,宁波志愿者卡
+cardfaces/ping-an-bank-dbd08ef7a2.svg,true,Ping An Bank,unionpay,CN,Debit,,宇宙软着陆金卡
+cardfaces/huishang-bank-26ce0cf56b.svg,true,Huishang Bank,unionpay,CN,Debit,,安徽居民服务一卡通
+cardfaces/china-merchants-bank-9cc80bf518.svg,true,China Merchants Bank,unionpay,CN,Debit,,宝可梦联名借记卡 (皮卡丘)
+cardfaces/china-merchants-bank-238809e1ff.svg,true,China Merchants Bank,unionpay,CN,Debit,,宝可梦联名借记卡(可达鸭)
+cardfaces/china-merchants-bank-3308ce4cea.svg,true,China Merchants Bank,unionpay,CN,Debit,,宝可梦联名借记卡(喷火龙)
+cardfaces/china-merchants-bank-f1238af90c.svg,true,China Merchants Bank,unionpay,CN,Debit,,宝可梦联名借记卡(妙蛙种子)
+cardfaces/china-merchants-bank-046a949814.svg,true,China Merchants Bank,unionpay,CN,Debit,,宝可梦联名借记卡(鲤鱼王)
+cardfaces/jiangsu-changjiang-commercial-bank-5627f9a345.svg,true,Jiangsu Changjiang Commercial Bank,unionpay,CN,Debit,,宝贝卡
+cardfaces/china-zheshang-bank-11b575f6b7.svg,true,China Zheshang Bank,unionpay,CN,Debit,,家在中原安居卡
+cardfaces/fubon-bank-china-4329775fc6.svg,true,Fubon Bank (China),unionpay,CN,Debit,623565,富邦小微企业卡
+cardfaces/fubon-bank-china-960c968bab.svg,true,Fubon Bank (China),unionpay,CN,Debit,623565,富邦菁英留学生借记卡
+cardfaces/fubon-bank-china-dc8ebae41f.svg,true,Fubon Bank (China),unionpay,CN,Debit,623565,富邦邦邦留学生借记卡
+cardfaces/bank-of-hangzhou-13703ce44f.svg,true,Bank of Hangzhou,unionpay,CN,Debit,,小马宝莉联名借记卡（卡面2）
+cardfaces/bank-of-hangzhou-522525024e.svg,true,Bank of Hangzhou,unionpay,CN,Debit,,小马宝莉联名借记卡（卡面3）
+cardfaces/bank-of-hangzhou-bbf2b78039.svg,true,Bank of Hangzhou,unionpay,CN,Debit,,小马宝莉联名借记卡（卡面4）
+cardfaces/agricultural-bank-of-china-b6f52158ec.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,山东来华工作外国人第三代社保卡
+cardfaces/agricultural-bank-of-china-c57d3e7eab.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,山水贵宾白金卡
+cardfaces/agricultural-bank-of-china-84277c743a.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,山水贵宾钻石卡
+cardfaces/china-minsheng-bank-f9631550d0.svg,true,China Minsheng Bank,unionpay,CN,Debit,,山西省外国人交联标彩照卡
+cardfaces/china-minsheng-bank-f631092127.svg,true,China Minsheng Bank,unionpay,CN,Debit,,山西省外国人无交联标彩照卡
+cardfaces/agricultural-bank-of-china-69a8289c42.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,山西第三代金融社会保障卡（临汾）
+cardfaces/china-merchants-bank-5319a378a6.svg,true,China Merchants Bank,unionpay,CN,Debit,,工作细胞联名借记卡 (手绘Q版卡)
+cardfaces/china-merchants-bank-c0e7ecb9ca.svg,true,China Merchants Bank,unionpay,CN,Debit,,工作细胞联名借记卡 (红细胞卡)
+cardfaces/industrial-and-commercial-bank-of-china-6fa2bc47b5.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,工商银行如意凤凰卡尊享版
+cardfaces/industrial-and-commercial-bank-of-china-5a8c78899f.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,工商银行故宫卡春卡
+cardfaces/industrial-and-commercial-bank-of-china-e8c26e94f2.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Credit,,工商银行超惠真金龙银联信用卡
+cardfaces/industrial-and-commercial-bank-of-china-5204ea271e.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Credit,622912,工银信用卡·无界白金数字卡
+cardfaces/industrial-and-commercial-bank-of-china-984461f7e2.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,工银香港科技大学（广州）
+cardfaces/ping-an-bank-686654db4e.svg,true,Ping An Bank,unionpay,CN,Credit,,平安悦享白金卡
+cardfaces/ping-an-bank-49dee9edfd.svg,true,Ping An Bank,unionpay,CN,Debit,,平安银行厦门航空联名借记卡金卡
+cardfaces/ping-an-bank-ec5958003a.svg,true,Ping An Bank,unionpay,CN,Credit,,平安银行悦享白金信用卡-盛世平安版
+cardfaces/china-citic-bank-8dde5202f7.svg,true,China Citic Bank,unionpay,CN,Debit,621773,幸福年华卡
+cardfaces/china-citic-bank-02fb23d541.svg,true,China Citic Bank,unionpay,CN,Debit,,幸福财富白金卡
+cardfaces/agricultural-bank-of-china-c7205de16a.svg,true,Agricultural Bank of China,unionpay,CN,Debit,622823,广东省三代社保卡
+cardfaces/china-guangfa-bank-fc8c86ed22.svg,true,China Guangfa Bank,unionpay,CN,Debit,,广发BEBE联名借记卡
+cardfaces/china-guangfa-bank-77bec6f114.svg,true,China Guangfa Bank,unionpay,CN,Credit,,广发银联臻萃白金卡
+cardfaces/china-guangfa-bank-d54337fa26.svg,true,China Guangfa Bank,unionpay,CN,Credit,,广发银行有鱼潮系列尊享白金信用卡
+cardfaces/china-guangfa-bank-5c59176930.svg,true,China Guangfa Bank,amex,CN,Debit,370330,广发银行美国运通Lucky借记卡
+cardfaces/china-construction-bank-bb68ed085f.svg,true,China Construction Bank,visa,CN,Credit,,建设银行龙卡尊享白金信用卡
+cardfaces/webank-8fba3dcad3.svg,true,WeBank,unionpay,CN,Debit,,微众卡
+cardfaces/huishang-bank-92caf3cb54.svg,true,Huishang Bank,unionpay,CN,Debit,,徽宁市民卡
+cardfaces/china-merchants-bank-a879f77b82.svg,true,China Merchants Bank,unionpay,CN,Debit,,必胜客联名借记卡 (黑银版)
+cardfaces/guangxi-beibu-gulf-bank-1ca53d1b52.svg,true,Guangxi Beibu Gulf Bank,unionpay,CN,Debit,622355,志愿者证借记卡
+cardfaces/ping-an-bank-cb25261da0.svg,true,Ping An Bank,unionpay,CN,Credit,,悦享白金卡
+cardfaces/china-merchants-bank-1ec17c5b2e.svg,true,China Merchants Bank,unionpay,CN,Debit,,愤怒的小鸟联名储蓄卡（高能baby）
+cardfaces/bank-of-jiangsu-66b00b69f6.svg,true,Bank of Jiangsu,unionpay,CN,Debit,,扬州南邮通达借记卡
+cardfaces/bank-of-china-fa40b2526f.svg,true,Bank of China,unionpay,CN,Debit,,扬州新市民卡
+cardfaces/china-citic-bank-d3c2ead339.svg,true,China Citic Bank,unionpay,CN,Debit,,护航计划联名卡
+cardfaces/china-merchants-bank-dc53963aad.svg,true,China Merchants Bank,unionpay,CN,Credit,,招商银行MBTI信用卡
+cardfaces/china-merchants-bank-29194f5828.svg,true,China Merchants Bank,unionpay,CN,Credit,,招商银行京东联名信用卡
+cardfaces/china-merchants-bank-6fedcec97d.svg,true,China Merchants Bank,unionpay,CN,Debit,,招商银行小米价值认同金葵花卡
+cardfaces/china-merchants-bank-adc5e386ae.svg,true,China Merchants Bank,unionpay,CN,Debit,,招商银行房贷主题卡普卡 (窗户蓝色版)
+cardfaces/china-merchants-bank-cc479e5f25.svg,true,China Merchants Bank,unionpay,CN,Debit,,招商银行招财卡
+cardfaces/china-merchants-bank-f1c1eaa4a2.svg,true,China Merchants Bank,unionpay,CN,Debit,621483,招商银行萌宠卡（狗）
+cardfaces/china-merchants-bank-a113143b37.svg,true,China Merchants Bank,unionpay,CN,Debit,,招行拥军优抚一卡通
+cardfaces/china-merchants-bank-e234d06ab9.svg,true,China Merchants Bank,unionpay,CN,Debit,,招行香港一卡通
+cardfaces/standard-chartered-bank-china-efdb7208f3.svg,true,Standard Chartered Bank (China),unionpay,CN,Debit,622994,携程优先理财白金借记卡
+cardfaces/standard-chartered-bank-china-ef46404d57.svg,true,Standard Chartered Bank (China),unionpay,CN,Debit,622994,携程优逸理财借记卡
+cardfaces/industrial-and-commercial-bank-of-china-7ea05831e5.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,故宫600年联名星耀八方卡
+cardfaces/industrial-and-commercial-bank-of-china-e0ab52be54.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,故宫联名追梦借记卡
+cardfaces/industrial-and-commercial-bank-of-china-3e7587ce2a.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,新市民主题卡
+cardfaces/agricultural-bank-of-china-31b959ec40.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,新疆生产建设兵团三代社保卡
+cardfaces/industrial-and-commercial-bank-of-china-c48c6acedf.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,新锐主题借记卡
+cardfaces/china-industrial-bank-b87af7f1a7.svg,true,China Industrial Bank,unionpay,CN,Debit,,无界借记卡
+cardfaces/china-construction-bank-3c0385a825.svg,true,China Construction Bank,unionpay,CN,Debit,,昆明智慧通一卡通IC卡
+cardfaces/china-merchants-bank-fa7ded44e2.svg,true,China Merchants Bank,unionpay,CN,Debit,,明日方舟联名储蓄卡 (白色报童阿米娅)
+cardfaces/china-merchants-bank-d08d92b9db.svg,true,China Merchants Bank,unionpay,CN,Debit,,明日方舟联名储蓄卡 (黑色罗德岛)
+cardfaces/dbs-bank-china-46999cba53.svg,true,DBS Bank (China),unionpay,CN,Debit,623187,星展丰盛理财白金借记卡
+cardfaces/dbs-bank-china-7435c98392.svg,true,DBS Bank (China),unionpay,CN,Debit,623187,星展卡
+cardfaces/industrial-and-commercial-bank-of-china-b64de364ea.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Credit,625250,星座简约白金卡 · 巨蟹座
+cardfaces/shanghai-huarui-bank-ff7ad883fb.svg,true,Shanghai Huarui Bank,unionpay,CN,Debit,,普卡
+cardfaces/standard-chartered-bank-china-2656b61ce8.svg,true,Standard Chartered Bank (China),unionpay,CN,Debit,622942;622994,智通借记卡
+cardfaces/agricultural-bank-of-china-8d818de9df.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,朝阳居民服务一卡通
+cardfaces/zhejiang-rural-commercial-united-bank-ea937b2c3f.svg,true,Zhejiang Rural Commercial United Bank,unionpay,CN,Debit,,杭州联合银行社区卡蓝色版
+cardfaces/guangxi-rural-commercial-united-bank-72847b15ca.svg,true,Guangxi Rural Commercial United Bank,unionpay,CN,Debit,623133,桂盛卡
+cardfaces/agricultural-bank-of-china-f1b3ed1c54.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,比亚迪畅行卡
+cardfaces/china-minsheng-bank-b9dd908002.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生银行优享club梵高卡
+cardfaces/zhejiang-rural-commercial-united-bank-36f84080e5.svg,true,Zhejiang Rural Commercial United Bank,unionpay,CN,Debit,,永康农商行永康丽州卡
+cardfaces/china-merchants-bank-04e6ff13bb.svg,true,China Merchants Bank,unionpay,CN,Debit,,江南百景图联名普卡 (严大人)
+cardfaces/china-minsheng-bank-e90d144fe9.svg,true,China Minsheng Bank,unionpay,CN,Debit,,江苏省三代社保卡-南京
+cardfaces/china-minsheng-bank-d53bd9f954.svg,true,China Minsheng Bank,unionpay,CN,Debit,,江苏省三代社保卡-宿迁
+cardfaces/china-minsheng-bank-8db1a4e9a4.svg,true,China Minsheng Bank,unionpay,CN,Debit,,江苏省三代社保卡-徐州
+cardfaces/china-minsheng-bank-5b8a6ad6bc.svg,true,China Minsheng Bank,unionpay,CN,Debit,,江苏省三代社保卡-无锡
+cardfaces/china-minsheng-bank-0e473efa4f.svg,true,China Minsheng Bank,unionpay,CN,Debit,,江苏省三代社保卡-泰州
+cardfaces/china-minsheng-bank-a1c03caa3b.svg,true,China Minsheng Bank,unionpay,CN,Debit,,江苏省三代社保卡-淮安
+cardfaces/china-minsheng-bank-4207ac3b48.svg,true,China Minsheng Bank,unionpay,CN,Debit,,江苏省三代社保卡-省版
+cardfaces/china-minsheng-bank-e0c45d5f7b.svg,true,China Minsheng Bank,unionpay,CN,Debit,,江苏省三代社保卡-苏州
+cardfaces/agricultural-bank-of-china-b8805105c2.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,江苏省第三代社保卡（镇江）
+cardfaces/agricultural-bank-of-china-21c3ac94b9.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,河北农行居民服务一卡通
+cardfaces/agricultural-bank-of-china-dc72a57625.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,河北农行居民服务一卡通（外国人工作许可证）
+cardfaces/zhejiang-tailong-commercial-bank-331c45a172.svg,true,Zhejiang Tailong Commercial Bank,unionpay,CN,Debit,,泰隆借记卡
+cardfaces/zhejiang-tailong-commercial-bank-f4e63e9f5c.svg,true,Zhejiang Tailong Commercial Bank,unionpay,CN,Debit,,泰隆小鲤鱼卡
+cardfaces/zhejiang-tailong-commercial-bank-13ead03713.svg,true,Zhejiang Tailong Commercial Bank,unionpay,CN,Debit,,泰隆锦鲤白金卡
+cardfaces/china-zheshang-bank-d46725e217.svg,true,China Zheshang Bank,unionpay,CN,Debit,,浙商银行携程联名借记卡
+cardfaces/bank-of-ningbo-ae2840bfc5.svg,true,Bank of NingBo,unionpay,CN,Debit,,浙江省三代社保卡（国家外国专家局）
+cardfaces/agricultural-bank-of-china-f57421dc2a.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,浙江省外国人工作许可证（聚英卡）
+cardfaces/shanghai-pudong-development-bank-90b3a22be3.svg,true,Shanghai Pudong Development Bank,unionpay,CN,Credit,622228,浦发bilibili主题信用卡
+cardfaces/shanghai-pudong-development-bank-88df62b5a8.svg,true,Shanghai Pudong Development Bank,amex,CN,Credit,,浦发运通新贵卡
+cardfaces/shanghai-pudong-development-bank-a966ed8da8.svg,true,Shanghai Pudong Development Bank,amex,CN,Credit,,浦发运通白金卡
+cardfaces/shanghai-pudong-development-bank-2415be4051.svg,true,Shanghai Pudong Development Bank,amex,CN,Credit,378331,浦发运通白金梦卡
+cardfaces/shanghai-pudong-development-bank-1976f7ab28.svg,true,Shanghai Pudong Development Bank,amex,CN,Credit,,浦发运通经典白金卡
+cardfaces/shanghai-pudong-development-bank-694ac739a7.svg,true,Shanghai Pudong Development Bank,amex,CN,Credit,,浦发运通耀红卡
+cardfaces/shanghai-pudong-development-bank-4dfcb0e3ca.svg,true,Shanghai Pudong Development Bank,amex,CN,Credit,,浦发运通萌主卡
+cardfaces/shanghai-pudong-development-bank-84fb1284a9.svg,true,Shanghai Pudong Development Bank,amex,CN,Credit,,浦发运通车主卡
+cardfaces/shanghai-pudong-development-bank-40d291185e.svg,true,Shanghai Pudong Development Bank,unionpay,CN,Debit,,浦浦发发星空版
+cardfaces/agricultural-bank-of-china-4928b288a2.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,海南外国工作许可证类型社保卡
+cardfaces/china-zheshang-bank-0093bbaf36.svg,true,China Zheshang Bank,unionpay,CN,Debit,,海宁义工联名卡
+cardfaces/bank-of-jiangsu-2e52b17319.svg,true,Bank of Jiangsu,unionpay,CN,Debit,,淮上英才借记卡
+cardfaces/china-minsheng-bank-399079c893.svg,true,China Minsheng Bank,unionpay,CN,Debit,,湖南省社保卡（三代）
+cardfaces/china-merchants-bank-bb504f2b5f.svg,true,China Merchants Bank,unionpay,CN,Credit,,火影忍者第七班卡
+cardfaces/industrial-and-commercial-bank-of-china-91d691bd9e.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,灵通账户
+cardfaces/bank-of-china-efeb881706.svg,true,Bank of China,unionpay,CN,Debit,,牛年生肖卡
+cardfaces/zhejiang-rural-commercial-united-bank-f3215de837.svg,true,Zhejiang Rural Commercial United Bank,unionpay,CN,Debit,,玉环农商行玉环工会卡
+cardfaces/china-merchants-bank-645c30c0e0.svg,true,China Merchants Bank,unionpay,CN,Debit,,王者荣耀联名卡LOGO版
+cardfaces/ping-an-bank-eed7927335.svg,true,Ping An Bank,amex,CN,Credit,,瑞幸卡运通版
+cardfaces/bank-of-jiangsu-c946d73adb.svg,true,Bank of Jiangsu,unionpay,CN,Debit,,电子证照卡
+cardfaces/bank-of-shanghai-7d78099a69.svg,true,Bank of Shanghai,unionpay,CN,Debit,623185,白条闪付
+cardfaces/bank-of-jiangsu-646e0935c5.svg,true,Bank of Jiangsu,unionpay,CN,Debit,,盐城人才借记卡（五星级）
+cardfaces/china-zheshang-bank-df1d53928b.svg,true,China Zheshang Bank,unionpay,CN,Debit,,盐城港联名卡
+cardfaces/bank-of-tangshan-78f55b881a.svg,true,Bank of Tangshan,unionpay,CN,Debit,,盛唐卡
+cardfaces/china-construction-bank-b8342ae556.svg,true,China Construction Bank,unionpay,CN,Debit,,石家庄公交IC卡
+cardfaces/jiangsu-rural-commercial-united-bank-71120b4a0b.svg,true,Jiangsu Rural Commercial United Bank,unionpay,CN,Debit,,福农卡
+cardfaces/china-merchants-bank-3a298cd628.svg,true,China Merchants Bank,unionpay,CN,Debit,621483,福建理工大学·一卡通
+cardfaces/agricultural-bank-of-china-1cce6a8bc1.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,福建省本级三代外国人社保卡
+cardfaces/bank-of-china-c34ddc91d8.svg,true,Bank of China,unionpay,CN,Debit,,私人银行借记卡
+cardfaces/industrial-and-commercial-bank-of-china-7cfc8686d5.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Credit,,科创精英信用卡
+cardfaces/agricultural-bank-of-china-e025e5497b.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,第三代社保卡（石家庄）
+cardfaces/bank-of-shanghai-50b2d065de.svg,true,Bank of Shanghai,unionpay,CN,Debit,,纪念版地球IC卡
+cardfaces/postal-savings-bank-of-china-9e135c1464.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,绿卡通（无界文旅卡）
+cardfaces/postal-savings-bank-of-china-db0c673cf4.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,绿卡通（磁条卡）
+cardfaces/china-industrial-bank-3679c5f92d.svg,true,China Industrial Bank,amex,CN,Credit,,美国运通白金信用卡（悠系列）
+cardfaces/china-citic-bank-95b70af2d5.svg,true,China Citic Bank,amex,CN,Debit,377138,美国运通金卡借记卡
+cardfaces/industrial-and-commercial-bank-of-china-40c8bfd177.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,聚财卡尊享版
+cardfaces/industrial-and-commercial-bank-of-china-a3c47824fb.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,聚财财神卡
+cardfaces/postal-savings-bank-of-china-4e411b7b48.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,胖虎卡
+cardfaces/china-merchants-bank-1548b78592.svg,true,China Merchants Bank,unionpay,CN,Debit,612483,腾讯价值认同金葵花卡
+cardfaces/china-merchants-bank-880aae05af.svg,true,China Merchants Bank,unionpay,CN,Debit,,腾讯视频联名借记卡
+cardfaces/bank-of-communications-21f03b7847.svg,true,Bank of Communications,unionpay,CN,Credit,,腾讯超V联名卡
+cardfaces/china-merchants-bank-6141f59649.svg,true,China Merchants Bank,unionpay,CN,Debit,,航海王联名卡 (20周年)
+cardfaces/china-merchants-bank-78b2238cc9.svg,true,China Merchants Bank,unionpay,CN,Credit,,芒果TV联名卡
+cardfaces/citibank-china-760600c3d6.svg,true,Citibank (China),unionpay,CN,Credit,,花旗银行礼享卡
+cardfaces/citibank-china-8b35d1426b.svg,true,Citibank (China),unionpay,CN,Credit,,花旗银行礼程卡
+cardfaces/citibank-china-76785ab250.svg,true,Citibank (China),unionpay,CN,Credit,,花旗银行至享卡
+cardfaces/citibank-china-091cd0a906.svg,true,Citibank (China),unionpay,CN,Credit,,花旗银行轻享卡
+cardfaces/jiangsu-su-merchants-bank-f379c49fa9.svg,true,Jiangsu Su Merchants Bank,unionpay,CN,Debit,,苏商银行金卡
+cardfaces/bank-of-jiangsu-2e76d1ee69.svg,true,Bank of Jiangsu,unionpay,CN,Debit,,苏超城市联名借记卡-镇江
+cardfaces/china-minsheng-bank-9bb9f390e2.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡淮安
+cardfaces/industrial-and-commercial-bank-of-china-22fb9c4bad.svg,true,Industrial and Commercial Bank of China,unionpay,CN,Debit,,虎年生肖借记卡
+cardfaces/shanghai-pudong-development-bank-1967d59f84.svg,true,Shanghai Pudong Development Bank,unionpay,CN,Debit,621792,蛇年贺岁 生肖系列借记卡
+cardfaces/bank-of-jiangsu-03a0834140.svg,true,Bank of Jiangsu,unionpay,CN,Debit,,融享龙年生肖借记卡
+cardfaces/agricultural-bank-of-china-834d01feae.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,西藏社保卡三代卡
+cardfaces/zhejiang-rural-commercial-united-bank-2a191f0fff.svg,true,Zhejiang Rural Commercial United Bank,unionpay,CN,Debit,,象山农信社新象山人卡
+cardfaces/china-merchants-bank-f6a5afe390.svg,true,China Merchants Bank,unionpay,CN,Debit,,超级飞侠IC联名卡-小爱
+cardfaces/postal-savings-bank-of-china-2b3bca3c8c.svg,true,Postal Savings Bank of China,unionpay,CN,Credit,,邮储银行华润通联名信用卡金卡
+cardfaces/postal-savings-bank-of-china-7e89332d0d.svg,true,Postal Savings Bank of China,unionpay,CN,Credit,,邮储银行家庭主题信用卡银联金卡
+cardfaces/postal-savings-bank-of-china-8196dd4b3c.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,邮储银行绿卡通（悟空卡）彩色
+cardfaces/postal-savings-bank-of-china-5e118ca9fd.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,邮储银行绿卡通（悟空卡）黑色
+cardfaces/postal-savings-bank-of-china-e54e5cfb24.svg,true,Postal Savings Bank of China,unionpay,CN,Debit,,邮储银行绿卡通（腾讯联名卡）
+cardfaces/china-construction-bank-98649144e5.svg,true,China Construction Bank,unionpay,CN,Debit,,银联复合扬州大学广陵学院联名卡
+cardfaces/bank-of-china-5becf50c33.svg,true,Bank of China,unionpay,CN,Credit,,银联白金信用卡
+cardfaces/china-construction-bank-673b5610ab.svg,true,China Construction Bank,unionpay,CN,Debit,,银联芯片宁夏社保卡（三代）
+cardfaces/china-merchants-bank-264de7fef2.svg,true,China Merchants Bank,unionpay,CN,Credit,,银联钻石卡
+cardfaces/agricultural-bank-of-china-4354a37f5c.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,镇江供销社联名乡村振兴卡
+cardfaces/china-construction-bank-f70cf1026e.svg,true,China Construction Bank,unionpay,CN,Debit,,镇江公交卡
+cardfaces/agricultural-bank-of-china-778d9c24b2.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,镇江金穗恒顺养生联名卡
+cardfaces/bank-of-china-cc27e38607.svg,true,Bank of China,unionpay,CN,Debit,621786,长城商贸通借记卡
+cardfaces/bank-of-china-1a127039bf.svg,true,Bank of China,unionpay,CN,Credit,,长城无界青春卡校园版
+cardfaces/china-construction-bank-0182a5dd72.svg,true,China Construction Bank,unionpay,CN,Debit,,长春城联交通一卡通
+cardfaces/jiangsu-changjiang-commercial-bank-cbad02b501.svg,true,Jiangsu Changjiang Commercial Bank,unionpay,CN,Debit,,长江磁条卡
+cardfaces/bank-of-jilin-3fd4b1069f.svg,true,Bank of Jilin,unionpay,CN,Debit,623131,长白山卡
+cardfaces/china-everbright-bank-9c476382d4.svg,true,China Everbright Bank,unionpay,CN,Debit,,阳光出国+卡
+cardfaces/china-everbright-bank-787f0eeeb8.svg,true,China Everbright Bank,unionpay,CN,Debit,,阳光出国+卡（白金卡）
+cardfaces/china-everbright-bank-8ca3afe841.svg,true,China Everbright Bank,unionpay,CN,Debit,,阳光出国+卡（金卡）
+cardfaces/china-construction-bank-393f39c6e1.svg,true,China Construction Bank,unionpay,CN,Debit,,陕西建行宝鸡公交一卡通
+cardfaces/china-construction-bank-3588966b10.svg,true,China Construction Bank,unionpay,CN,Debit,,青海省互联互通龙卡
+cardfaces/agricultural-bank-of-china-5e7a12f400.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,青海第三代社会保障卡残疾人专用
+cardfaces/agricultural-bank-of-china-dda0b5a401.svg,true,Agricultural Bank of China,unionpay,CN,Debit,,黑龙江省三代社保卡
+cardfaces/china-minsheng-bank-6d529519b7.svg,true,China Minsheng Bank,unionpay,CN,Debit,,黑龙江社保卡（外国人）
+cardfaces/n26-179835cb30.svg,true,N26,mastercard,DE,Debit,,N26 Mastercard (Virtual)
+cardfaces/n26-7b61944df9.svg,true,N26,mastercard,DE,Debit,,N26 Simple Business
+cardfaces/wise-cb95dc00fd.svg,true,Wise,visa,DE,Debit,456933,Wise Card EEA (Virtual)
+cardfaces/wise-97d4c317f0.svg,true,Wise,visa,DE,Debit,456933,Wise Card EEA (Old)
+cardfaces/wise-5c10f27e0c.svg,true,Wise,visa,DE,Debit,456933,Wise Eco Card EEA
+cardfaces/bybit-eu-f839c0c8b6.svg,true,Bybit EU,mastercard,GB,Debit,,Bybit EU Stockholm Open
+cardfaces/monzo-bank-4a6de9c0ce.svg,true,Monzo Bank,mastercard,GB,Credit,543121,Monzo Flex (Virtual)
+cardfaces/monzo-bank-93f0b6fe32.svg,true,Monzo Bank,mastercard,GB,Debit,535522,Monzo MasterCard
+cardfaces/pulsar-money-d15b1295ec.svg,true,Pulsar Money,visa,GB,Debit,44260100,Pulsar Money Platinum Visa Debit
+cardfaces/pulsar-money-96519952d3.svg,true,Pulsar Money,visa,GB,Debit,44260100,Pulsar Money Pro Platinum Visa Debit
+cardfaces/revolut-37f2582367.svg,true,Revolut,visa,GB,Debit,,Revolut ManchesterCity Virtual Visa
+cardfaces/santander-uk-d1d852ad95.svg,true,Santander UK,mastercard,GB,Debit,535666,Santander Debit Card
+cardfaces/starling-bank-13440d8b97.svg,true,Starling Bank,mastercard,GB,Debit,,Starling Bank Debit Card
+cardfaces/american-express-83889bc6fb.svg,true,American Express,amex,GB,Credit,,The Harrods American Express® Card
+cardfaces/wirex-43926a5799.svg,true,Wirex,visa,GB,Debit,44260100,Wirex X Cardano
+cardfaces/wise-2ffedd3e68.svg,true,Wise,visa,GB,Debit,439654,Wise Card Business
+cardfaces/wise-287776c7f5.svg,true,Wise,visa,GB,Debit,439654,Wise Card Business Virtual
+cardfaces/first-direct-bank-38dd970d6c.svg,true,first direct bank,mastercard,GB,Debit,557483,First Direct Debit
+cardfaces/monzo-bank-6e06509e85.svg,true,Monzo Bank,mastercard,GB,Credit,555060,Monzo Flex
+cardfaces/trading-212-2f43df95dc.svg,true,Trading 212,mastercard,GB,Debit,522943,Trading 212 Card
+cardfaces/trading-212-78ba7708c2.svg,true,Trading 212,mastercard,GB,Debit,522943,Trading 212 Virtual Card
+cardfaces/payoneer-6aa2a12e64.svg,true,Payoneer,mastercard,GR,Debit,522692,Payoneer card
+cardfaces/aeon-credit-service-asia-4179d5cf14.svg,true,AEON Credit Service (Asia),mastercard,HK,Credit,524365,AEON CARD WAKUWAKU
+cardfaces/airwallex-hong-kong-56ea7932ba.svg,true,Airwallex (Hong Kong),visa,HK,Credit,436797,Airwallex Visa
+cardfaces/american-express-d98d318532.svg,true,American Express,amex,HK,Credit,379390,American Express Explorer(TM) Credit Card
+cardfaces/bank-of-china-hong-kong-0ea7e2e650.svg,true,Bank of China (Hong Kong),mastercard,HK,Credit,552018,BOC CHILL PLATINUM MASTERCARD
+cardfaces/bank-of-china-hong-kong-fb386650a5.svg,true,Bank of China (Hong Kong),mastercard,HK,Credit,522865,BOC CHILL WORLD MASTERCARD / 中銀Chill World Mastercard
+cardfaces/bank-of-china-hong-kong-831cb47e43.svg,true,Bank of China (Hong Kong),unionpay,HK,Credit,626210;626211,BOC Go UnionPay Diamond Card
+cardfaces/bank-of-china-hong-kong-7fe01dd793.svg,true,Bank of China (Hong Kong),unionpay,HK,Credit,625172,BOC i-Card Dual Currency Diamond Card
+cardfaces/bank-of-china-hong-kong-17190a2ba6.svg,true,Bank of China (Hong Kong),mastercard,HK,Debit,535075,BOC Mastercard Debit Card
+cardfaces/china-construction-bank-asia-71c19d5aeb.svg,true,China Construction Bank (Asia),mastercard,HK,Credit,55472427,CCBA TRAVO World Mastercard
+cardfaces/citibank-hong-kong-ed7c25a0d4.svg,true,Citibank (Hong Kong),mastercard,HK,Debit,559737,Citi Priority Debit Mastercard
+cardfaces/dbs-bank-hong-kong-63221f4941.svg,true,DBS Bank (Hong Kong),unionpay,HK,Debit,626310,DBS Diamond Debit Card
+cardfaces/primecredit-85383e78cc.svg,true,PrimeCredit,unionpay,HK,Credit,624478,EarnMORE
+cardfaces/elebank-ec52460379.svg,true,Elebank,visa,HK,Debit,493875,Elebank Visa Platinum Card
+cardfaces/china-construction-bank-asia-9041750f2e.svg,true,China Construction Bank (Asia),visa,HK,Credit,43178420,eye Credit Card
+cardfaces/the-hongkong-and-shanghai-banking-corporation-6fe816152c.svg,true,The Hongkong and Shanghai Banking Corporation,mastercard,HK,Debit,555446,HSBC Business Debit MasterCard
+cardfaces/the-hongkong-and-shanghai-banking-corporation-f5efc666a4.svg,true,The Hongkong and Shanghai Banking Corporation,unionpay,HK,Credit,621067,HSBC Dual Currency Diamond Credit Card
+cardfaces/the-hongkong-and-shanghai-banking-corporation-76490abc84.svg,true,The Hongkong and Shanghai Banking Corporation,visa,HK,Credit,436605,HSBC EveryMile Credit Card 滙豐EveryMile信用卡
+cardfaces/the-hongkong-and-shanghai-banking-corporation-9c4aeca0d5.svg,true,The Hongkong and Shanghai Banking Corporation,mastercard,HK,Debit,541375,HSBC Mastercard Debit 滙豐萬事達卡扣賬卡
+cardfaces/the-hongkong-and-shanghai-banking-corporation-193b81ad08.svg,true,The Hongkong and Shanghai Banking Corporation,unionpay,HK,Debit,621443,HSBC One ATM Card 滙豐One自動櫃員機卡
+cardfaces/the-hongkong-and-shanghai-banking-corporation-6121f3c97d.svg,true,The Hongkong and Shanghai Banking Corporation,unionpay,HK,Debit,621443,HSBC Premier ATM Card 滙豐卓越理財自動櫃員機卡
+cardfaces/the-hongkong-and-shanghai-banking-corporation-f651e74ad6.svg,true,The Hongkong and Shanghai Banking Corporation,mastercard,HK,Credit,518542,HSBC Premier MasterCard 滙豐卓越理財信用卡
+cardfaces/the-hongkong-and-shanghai-banking-corporation-cb0cae5ade.svg,true,The Hongkong and Shanghai Banking Corporation,mastercard,HK,Credit,528946,HSBC Red Credit Card 滙豐Red信用卡
+cardfaces/the-hongkong-and-shanghai-banking-corporation-5040d5e9b7.svg,true,The Hongkong and Shanghai Banking Corporation,visa,HK,Credit,496604,HSBC Visa Signature Card 滙豐 Visa Signature 卡
+cardfaces/industrial-and-commercial-bank-of-china-asia-ddd2fa60b5.svg,true,Industrial and Commercial Bank of China (Asia),visa,HK,Credit,454327,ICBC Horoscope Visa Signature Card
+cardfaces/industrial-and-commercial-bank-of-china-asia-e846f6e83e.svg,true,Industrial and Commercial Bank of China (Asia),unionpay,HK,Credit,625801,ICBC SUP UnionPay Dual Currency Diamond Card
+cardfaces/mox-bank-ea19a53323.svg,true,Mox Bank,mastercard,HK,Debit,544729,MOX CARD
+cardfaces/payme-f6825ec9ee.svg,true,PayMe,unionpay,HK,Debit,626301,PayMe UnionPay Virtual Card
+cardfaces/hang-seng-bank-f1b9077e34.svg,true,Hang Seng Bank,unionpay,HK,Debit,623107,Prestige Banking ATM Card
+cardfaces/za-bank-f55eca867c.svg,true,ZA Bank,visa,HK,Debit,448060,StockBack x ZA Card
+cardfaces/tap-go-f308bd554c.svg,true,Tap & Go,unionpay,HK,Debit,624468,Tap N Go Card (Consumption Voucher)
+cardfaces/tap-go-caaffff8b5.svg,true,Tap & Go,mastercard,HK,Debit,559911,Tap N Go Card (Mastercard)
+cardfaces/tap-go-f38cec01a6.svg,true,Tap & Go,unionpay,HK,Debit,624468,Tap N Go Card (UnionPay)
+cardfaces/welab-bank-4119b47976.svg,true,WeLab Bank,mastercard,HK,Debit,547974,WeLab Debit Card
+cardfaces/za-bank-c09c0147bf.svg,true,ZA Bank,visa,HK,Debit,448060,ZA Card
+cardfaces/china-citic-bank-international-d6b780b76f.svg,true,China CITIC Bank International,mastercard,HK,Debit,546099,中信銀行(國際)多幣扣賬卡
+cardfaces/bank-of-china-hong-kong-95904a4caa.svg,true,Bank of China (Hong Kong),unionpay,HK,Debit,612741,中銀卡
+cardfaces/china-citic-bank-international-c3db1b0b87.svg,true,China CITIC Bank International,mastercard,HK,Credit,,信銀國際Mastercard白金卡
+cardfaces/elebank-82bba8c139.svg,true,Elebank,visa,HK,Debit,493875,大象白金卡
+cardfaces/the-bank-of-east-asia-961e06fb63.svg,true,The Bank of East Asia,mastercard,HK,Debit,545229,東亞銀行顯卓理財 World Mastercard卡
+cardfaces/the-bank-of-east-asia-bbcc117493.svg,true,The Bank of East Asia,visa,HK,Credit,438437,東亞銀行香港大學Visa卡
+cardfaces/hang-seng-bank-369ff9a70c.svg,true,Hang Seng Bank,mastercard,HK,Credit,,香港中文大學信用卡
+cardfaces/livi-bank-8638bc1c8a.svg,true,livi Bank,mastercard,HK,Debit,519018,livi Debit Mastercard
+cardfaces/permanent-tsb-7598a0c8b4.svg,true,Permanent TSB,visa,IE,Debit,431935,PTSB Debit Card
+cardfaces/ana-aa007be6c8.svg,true,ANA,visa,JP,Debit,498494,ANA Payプリペイドカード
+cardfaces/au-financial-service-corporation-666ff3a989.svg,true,au FINANCIAL SERVICE CORPORATION,mastercard,JP,Debit,516645,au PAY プリペイドカード
+cardfaces/orico-97cbfb5c79.svg,true,Orico,mastercard,JP,Credit,524804,Costco Global Card
+cardfaces/dena-1da0ea7acb.svg,true,DeNA,visa,JP,Debit,,DeNA Pay カード
+cardfaces/d-card-bd2b82fe0b.svg,true,d CARD,visa,JP,Credit,436375,dカード GOLD
+cardfaces/d-card-40a7c83f92.svg,true,d CARD,mastercard,JP,Debit,530237,dカードプリペイド
+cardfaces/d-card-23b55adc57.svg,true,d CARD,visa,JP,Debit,445891,d払いタッチ
+cardfaces/docomo-smtb-net-bank-06204fc150.svg,true,DOCOMO SMTB Net Bank,mastercard,JP,Debit,,F NEOBANKデビットカード 清宮幸太郎選手
+cardfaces/8f8c375705.svg,true,株式会社ファミマデジタルワン,jcb,JP,Prepaid,357408,FamiPay JCB プリペイド
+cardfaces/jal-payment-port-7518790391.svg,true,JAL Payment Port,mastercard,JP,Debit,538891,JAL Pay
+cardfaces/jcb-international-credit-card-286952de1a.svg,true,JCB International Credit Card,jcb,JP,Credit,354174,JCB PLATINUM (ORIGINAL SERIES)
+cardfaces/jcb-international-credit-card-ec2b579e76.svg,true,JCB International Credit Card,jcb,JP,Credit,,JCBカード W plus L
+cardfaces/kyash-b40efd99ae.svg,true,Kyash,visa,JP,Debit,412256,Kyash Card Virtual
+cardfaces/sumitomo-mitsui-card-50eda0ffa0.svg,true,Sumitomo Mitsui Card,visa,JP,Credit,,Olive フレキシブルペイ（Credit mode Only）
+cardfaces/paypay-card-bdcee8461d.svg,true,PayPay Card,jcb,JP,Credit,,PayPayカード
+cardfaces/paypay-card-ec7ddac157.svg,true,PayPay Card,mastercard,JP,Credit,,PayPayカード
+cardfaces/revolut-japan-2a53824af0.svg,true,Revolut Japan,visa,JP,Debit,49245301,Revolut Premium
+cardfaces/revolut-japan-65c0de2c94.svg,true,Revolut Japan,visa,JP,Debit,49245350,Revolut Visa
+cardfaces/revolut-japan-ae46bfdf58.svg,true,Revolut Japan,visa,JP,Debit,49245350,Revolut Visa Virtual
+cardfaces/credit-saison-87eb1f5c6d.svg,true,Credit Saison,amex,JP,Credit,377784,SAISON American Express® Card
+cardfaces/mizuho-bank-46e47930ad.svg,true,Mizuho Bank,jcb,JP,Debit,,Smart Debit
+cardfaces/sony-bank-5a0de9773f.svg,true,Sony Bank,visa,JP,Debit,,Sony Bank WALLET
+cardfaces/toyota-finance-corporation-08f87b4463.svg,true,Toyota Finance Corporation,mastercard,JP,Debit,537060,TOYOTA Wallet iD/Mastercard
+cardfaces/toyota-finance-corporation-786522c817.svg,true,Toyota Finance Corporation,jcb,JP,Prepaid,357407,TOYOTA Wallet QUICPay
+cardfaces/life-card-fba1b3787d.svg,true,Life CARD,visa,JP,Credit,,TVアニメ「負けヒロインが多すぎる！」カード
+cardfaces/aplus-90d7c11210.svg,true,APLUS,visa,JP,Prepaid,,VALUECA（バリューカ）
+cardfaces/sumitomo-mitsui-card-59a744c519.svg,true,Sumitomo Mitsui Card,visa,JP,Debit,4708834,VポイントPay
+cardfaces/wise-03f603cc83.svg,true,Wise,mastercard,JP,Debit,539033,Wise Card Japan
+cardfaces/wise-269bb580ec.svg,true,Wise,mastercard,JP,Debit,539033,Wise Card Japan (Virtual)
+cardfaces/life-card-991214bcb9.svg,true,Life CARD,visa,JP,Credit,,「リコリス・リコイル」カード
+cardfaces/sumitomo-mitsui-card-e60944e3f4.svg,true,Sumitomo Mitsui Card,visa,JP,Debit,470883,かぞくのおさいふ
+cardfaces/jfr-card-738998a9c2.svg,true,JFR Card,visa,JP,Credit,498014,さくらパンダカード VISA
+cardfaces/au-financial-service-corporation-f68b32e89e.svg,true,au FINANCIAL SERVICE CORPORATION,jcb,JP,Debit,,じぶん銀行デビット（JCB デビット）
+cardfaces/epos-card-74295f599a.svg,true,EPOS Card,visa,JP,Credit,489784,ずっと真夜中でいいのに。(ZTMY)
+cardfaces/ppih-721fb9858f.svg,true,PPIH,visa,JP,Prepaid,,どこでもマジカ
+cardfaces/mizuho-bank-ce1e5d49e4.svg,true,Mizuho Bank,jcb,JP,Debit,,みずほJCBデビット
+cardfaces/mizuho-bank-ac9e08b50c.svg,true,Mizuho Bank,mastercard,JP,Credit,525036,みずほマイレージクラブ MasterCard
+cardfaces/minna-bank-6a680ebf44.svg,true,Minna Bank,jcb,JP,Debit,357383,みんなの銀行デビットカード
+cardfaces/aplus-3ae75a6844.svg,true,APLUS,mastercard,JP,Credit,521498,アプラスカード (Mastercard)
+cardfaces/aeon-card-aeon-credit-service-380e8d8738.svg,true,Aeon Card (Aeon Credit Service),visa,JP,Credit,420523,イオンカード
+cardfaces/orico-ba189dab2f.svg,true,Orico,mastercard,JP,Credit,524805,オリコカード
+cardfaces/docomo-smtb-net-bank-5b9f59cd59.svg,true,DOCOMO SMTB Net Bank,mastercard,JP,Debit,,デビットカード Point+
+cardfaces/viewcard-d8f26c482b.svg,true,Viewcard,jcb,JP,Credit,,ビックカメラSuicaカード
+cardfaces/orico-28c8ca0c7d.svg,true,Orico,mastercard,JP,Credit,524805,マツモトキヨシメンバースカード
+cardfaces/sumitomo-mitsui-card-b607dbfbb8.svg,true,Sumitomo Mitsui Card,visa,JP,Debit,453911,ミャクペ！
+cardfaces/mercari-dccd372808.svg,true,Mercari,mastercard,JP,Debit,530234,メルペイ電子マネー
+cardfaces/credit-saison-3c646a16ae.svg,true,Credit Saison,amex,JP,Credit,377782,ヤマダLABI セゾン・アメリカン・エキスプレス®・カード
+cardfaces/sumitomo-mitsui-card-b9c94c0b4e.svg,true,Sumitomo Mitsui Card,mastercard,JP,Credit,,三井住友カード
+cardfaces/sumitomo-mitsui-card-8f1fb6ace5.svg,true,Sumitomo Mitsui Card,visa,JP,Credit,498001,三井住友カード A
+cardfaces/mitsubishi-ufj-financial-group-2ad10ff545.svg,true,Mitsubishi UFJ Financial Group,jcb,JP,Debit,357374,三菱UFJ-JCBデビット
+cardfaces/mitsubishi-ufj-financial-group-6d6637ac9b.svg,true,Mitsubishi UFJ Financial Group,visa,JP,Debit,,三菱UFJ-VISAデビット
+cardfaces/mitsubishi-ufj-financial-group-3adc4f90ed.svg,true,Mitsubishi UFJ Financial Group,visa,JP,Debit,426591,三菱ＵＦＪカード コジマプロダクションカード (White (Ink))
+cardfaces/micard-5adbe29087.svg,true,MICARD,visa,JP,Credit,469119,初音ミク エムアイカード(MIKU)
+cardfaces/rakuten-card-3900099128.svg,true,Rakuten Card,jcb,JP,Credit,358403,楽天ゴールドカード JCB
+cardfaces/sumitomo-mitsui-banking-corporation-2cf00f6d52.svg,true,Sumitomo Mitsui Banking Corporation,visa,JP,Debit,470881,Ｏｌｉｖｅフレキシブルペイ
+cardfaces/sumitomo-mitsui-card-bf8dd07bac.svg,true,Sumitomo Mitsui Card,visa,JP,Debit,470883,Ｖｉｓａプリペ
+cardfaces/s1lkpay-e6732fe55d.svg,true,S1lkpay,mastercard,KZ,Debit,521431,Mastercard Prepaid
+cardfaces/well-link-bank-180006629c.svg,true,Well Link Bank,unionpay,MO,Debit,629221,立橋銀行幸運借記卡
+cardfaces/well-link-bank-ae3b2f0417.svg,true,Well Link Bank,unionpay,MO,Credit,626295,立橋銀行銀聯五行卡（土）
+cardfaces/well-link-bank-16dcf972a2.svg,true,Well Link Bank,unionpay,MO,Credit,626295,立橋銀行銀聯五行卡（木）
+cardfaces/well-link-bank-783bf75b0d.svg,true,Well Link Bank,unionpay,MO,Credit,626295,立橋銀行銀聯五行卡（水）
+cardfaces/well-link-bank-82aee554d4.svg,true,Well Link Bank,unionpay,MO,Credit,626295,立橋銀行銀聯五行卡（火）
+cardfaces/well-link-bank-5e19279b0b.svg,true,Well Link Bank,unionpay,MO,Credit,626295,立橋銀行銀聯五行卡（金）
+cardfaces/avalanche-79e92074ad.svg,true,Avalanche,visa,PR,Credit,454924,Avalanche Card
+cardfaces/elios-1b13c5adf2.svg,true,Elios,visa,PR,Credit,44136980,Elios Platinum Visa Credit
+cardfaces/etherfi-8d0c8125e8.svg,true,Ether.fi,visa,PR,Credit,454924,Ether.fi Core
+cardfaces/etherfi-0540b8ffde.svg,true,Ether.fi,visa,PR,Credit,454924,Ether.fi Luxe
+cardfaces/etherfi-1687515695.svg,true,Ether.fi,visa,PR,Credit,454924,Ether.fi x Mr.Block
+cardfaces/hyperbeat-ca13baf567.svg,true,Hyperbeat,visa,PR,Credit,454924,Hyperbeat Pay Platinum Visa Credit
+cardfaces/infini-e905a0e3c9.svg,true,INFINI,visa,PR,Credit,454924,Infini Card
+cardfaces/kast-16943be8be.svg,true,KAST,visa,PR,Credit,454924,Kast Bitcoin Card Platinum Visa Credit
+cardfaces/kast-5e90e89bd9.svg,true,KAST,visa,PR,Credit,454924,Pengu Card
+cardfaces/plasma-413046cdcc.svg,true,Plasma,visa,PR,Debit,45492406,Plasma One Core
+cardfaces/plasma-da32601a51.svg,true,Plasma,visa,PR,Credit,45492414,Plasma One Lite
+cardfaces/plasma-9132528413.svg,true,Plasma,visa,PR,Debit,45492406,Plasma One Private Beta Edition Virtual
+cardfaces/tangem-4a8c419ace.svg,true,Tangem,visa,PR,Credit,454924,Tangem Platinum Visa Credit
+cardfaces/tuyo-c1c3803372.svg,true,Tuyo,visa,PR,Debit,454924,Tuyo
+cardfaces/alipay-payment-services-hk-11f5251841.svg,true,Alipay Payment Services (HK),mastercard,SG,Debit,53536723,AlipayHK
+cardfaces/dbs-bank-8a033bc133.svg,true,DBS Bank,visa,SG,Debit,462845,DBS Visa Debit Card
+cardfaces/hsbc-bank-singapore-2ce859c99e.svg,true,HSBC Bank (Singapore),visa,SG,Debit,458556,HSBC Premier EGA Debit
+cardfaces/maribank-e528c4be72.svg,true,MariBank,mastercard,SG,Credit,548021,MariBank Card
+cardfaces/maybank-singapore-1614f11742.svg,true,Maybank Singapore,mastercard,SG,Debit,552630,Maybank Platinum Debit Card
+cardfaces/oversea-chinese-banking-corporation-e9282b90b3.svg,true,Oversea-Chinese Banking Corporation,visa,SG,Debit,421808,OCBC Debit Card
+cardfaces/posb-bank-9b3c9a99f9.svg,true,POSB Bank,mastercard,SG,Debit,526471,PAssion POSB Debit Card
+cardfaces/redotpay-6fe6a94910.svg,true,RedotPay,visa,SG,Debit,493724,RedotPay
+cardfaces/revolut-9a78a2292f.svg,true,Revolut,visa,SG,Debit,,Revolut Manchester City Blue & White Virtual Visa
+cardfaces/revolut-7091264252.svg,true,Revolut,mastercard,SG,Debit,,Revolut Pride
+cardfaces/revolut-645e91e533.svg,true,Revolut,visa,SG,Debit,448196,Revolut Visa Grey Card
+cardfaces/revolut-a6386648bf.svg,true,Revolut,visa,SG,Debit,448196,Revolut Visa Original Card
+cardfaces/savo-32862c0cb4.svg,true,Savo,visa,SG,Debit,49372421,Savo Card
+cardfaces/standard-chartered-singapore-4c7f8f6db1.svg,true,Standard Chartered (Singapore),mastercard,SG,Debit,524355,Standard Chartered Cashback Debit Card
+cardfaces/trust-e990ce67dd.svg,true,Trust,visa,SG,Debit,417971,Trust Link Card
+cardfaces/mexc-22ae1b574c.svg,true,MEXC,visa,SG,Credit,40433705,U Card MEXC Visa Platinum Gold
+cardfaces/united-overseas-bank-6d57bd6071.svg,true,United Overseas Bank,mastercard,SG,Debit,521655,UOB FX+ Debit Card
+cardfaces/united-overseas-bank-a2af852d2e.svg,true,United Overseas Bank,visa,SG,Debit,418238,UOB One Debit VISA Card
+cardfaces/wise-d5ecb3a253.svg,true,Wise,mastercard,SG,Debit,530068,Wise Card Singapore (Virtual Mastercard)
+cardfaces/taipei-fubon-commercial-bank-e704d3e63f.svg,true,Taipei Fubon Commercial Bank,mastercard,TW,Credit,524108,Costco聯名卡
+cardfaces/cathay-united-bank-3b4556edcf.svg,true,Cathay United Bank,mastercard,TW,Debit,,Cube 簽帳金融卡
+cardfaces/taishin-international-bank-d7372d0cdf.svg,true,Taishin International Bank,visa,TW,Credit,416205,Gogoro Rewards商務御璽卡
+cardfaces/ctbc-bank-590c7d8624.svg,true,CTBC Bank,visa,TW,Credit,447757,LINE Pay Debit卡 (熊大卡面)
+cardfaces/bank-sinopac-671b94b296.svg,true,Bank SinoPac,mastercard,TW,Credit,524189,me Combo卡
+cardfaces/esun-commercial-bank-9469afa7eb.svg,true,E.SUN Commercial Bank,mastercard,TW,Credit,524255,Pi拍錢包信用卡 (少女粉粉)
+cardfaces/esun-commercial-bank-b1dbf7ed8c.svg,true,E.SUN Commercial Bank,mastercard,TW,Credit,524255,Pi拍錢包信用卡 (烏漆嘛黑)
+cardfaces/bank-sinopac-195403b166.svg,true,Bank SinoPac,mastercard,TW,Credit,524115,Vogue聯名Mastercard卡
+cardfaces/ctbc-bank-f259bec752.svg,true,CTBC Bank,visa,TW,Credit,418230,中信漢神百貨御璽卡
+cardfaces/ctbc-bank-762a40e0a0.svg,true,CTBC Bank,visa,TW,Credit,431195,中信無印良品白金卡
+cardfaces/ctbc-bank-deac56a1f7.svg,true,CTBC Bank,visa,TW,Credit,,中國信託 LINE Pay商務御璽卡
+cardfaces/ctbc-bank-abf4230b70.svg,true,CTBC Bank,visa,TW,Debit,447757,中國信託LINE Pay Debit卡
+cardfaces/ctbc-bank-dd2b470571.svg,true,CTBC Bank,mastercard,TW,Credit,,中國信託uniopen聯名卡鈦金卡
+cardfaces/ctbc-bank-13cdbaa0cf.svg,true,CTBC Bank,visa,TW,Credit,456301,中國信託中華電信普卡
+cardfaces/ctbc-bank-f45c438b9f.svg,true,CTBC Bank,mastercard,TW,Credit,524689,中國信託商旅鈦金卡
+cardfaces/ctbc-bank-1e3aba6946.svg,true,CTBC Bank,visa,TW,Credit,418230,中國信託紅利御璽卡
+cardfaces/ctbc-bank-0a3793cd6c.svg,true,CTBC Bank,visa,TW,Credit,456301,中國信託紅利普卡 (VISA)
+cardfaces/ctbc-bank-65e59f869e.svg,true,CTBC Bank,mastercard,TW,Credit,552049,中國信託紅利白金卡 (Mastercard)
+cardfaces/ctbc-bank-a22f77f235.svg,true,CTBC Bank,visa,TW,Credit,431195,中國信託紅利白金卡 (VISA)
+cardfaces/taishin-international-bank-9933f1e2ee.svg,true,Taishin International Bank,visa,TW,Credit,,全家Richart鈦金商務悠遊卡
+cardfaces/esun-commercial-bank-f328c36c97.svg,true,E.SUN Commercial Bank,mastercard,TW,Credit,523976,公務人員國民旅遊卡
+cardfaces/citibank-taiwan-bfd22b79ae.svg,true,Citibank (Taiwan),visa,TW,Credit,431178,原花旗現金回饋卡
+cardfaces/citibank-taiwan-9fe2123b0f.svg,true,Citibank (Taiwan),mastercard,TW,Credit,540805,原花旗超級紅利回饋鈦金卡
+cardfaces/taishin-international-bank-09bc4063bb.svg,true,Taishin International Bank,mastercard,TW,Debit,,台新 Richart MasterCard 金融卡
+cardfaces/taishin-international-bank-e42dfd06ef.svg,true,Taishin International Bank,mastercard,TW,Credit,414763,台新Flygo卡
+cardfaces/taishin-international-bank-dd9bdd253b.svg,true,Taishin International Bank,visa,TW,Credit,,台新Richart 卡
+cardfaces/taishin-international-bank-886818743e.svg,true,Taishin International Bank,visa,TW,Credit,414763,台新太陽御璽卡
+cardfaces/taishin-international-bank-e3717042fa.svg,true,Taishin International Bank,mastercard,TW,Credit,552003,台新新光三越白金卡
+cardfaces/taishin-international-bank-b6febb25f5.svg,true,Taishin International Bank,mastercard,TW,Credit,552003,台新新光三越鈦金卡
+cardfaces/cathay-united-bank-9e464a1d3e.svg,true,Cathay United Bank,mastercard,TW,Credit,514869,國泰世華Mastercard白金CUBE卡
+cardfaces/cathay-united-bank-15d53aaaca.svg,true,Cathay United Bank,mastercard,TW,Credit,524106,國泰世華Mastercard鈦商CUBE卡
+cardfaces/cathay-united-bank-3c77b19662.svg,true,Cathay United Bank,mastercard,TW,Credit,524106,國泰世華Mastercard鈦金CUBE卡
+cardfaces/cathay-united-bank-32b4fac4d1.svg,true,Cathay United Bank,visa,TW,Credit,428430,國泰世華VISA御璽CUBE卡
+cardfaces/bank-sinopac-5b5830196c.svg,true,Bank SinoPac,mastercard,TW,Credit,519923,夢行鈦商悠遊卡
+cardfaces/mega-international-commercial-bank-87a2f41f65.svg,true,Mega International Commercial Bank,visa,TW,Credit,412698,宇宙明星BT21信用卡
+cardfaces/esun-commercial-bank-a3bc0d1392.svg,true,E.SUN Commercial Bank,mastercard,TW,Credit,524255,家樂福ETC悠遊聯名卡
+cardfaces/taipei-fubon-commercial-bank-8cc0b37bf7.svg,true,Taipei Fubon Commercial Bank,mastercard,TW,Debit,550915,富邦悍將Debit卡
+cardfaces/dbs-bank-taiwan-bfd22b79ae.svg,true,DBS Bank (Taiwan),visa,TW,Credit,463670,星展饗樂生活白金悠遊卡
+cardfaces/esun-commercial-bank-c9a887bccd.svg,true,E.SUN Commercial Bank,mastercard,TW,Debit,,玉山Pi拍兔簽帳金融卡
+cardfaces/esun-commercial-bank-715402bf10.svg,true,E.SUN Commercial Bank,mastercard,TW,Credit,558936,玉山Ubear信用卡（黄）
+cardfaces/esun-commercial-bank-394605989a.svg,true,E.SUN Commercial Bank,mastercard,TW,Credit,558936,玉山Ubear信用卡（黑）
+cardfaces/esun-commercial-bank-536c65f920.svg,true,E.SUN Commercial Bank,visa,TW,Credit,,玉山Unicard
+cardfaces/esun-commercial-bank-ef6332cc0e.svg,true,E.SUN Commercial Bank,mastercard,TW,Credit,519480,玉山星宇航空世界卡
+cardfaces/taishin-international-bank-3baf2eabd8.svg,true,Taishin International Bank,visa,TW,Credit,416205,玫瑰Giving悠遊商務御璽卡
+cardfaces/first-commercial-bank-966ddad8c4.svg,true,First Commercial Bank,visa,TW,Credit,468828,第一銀行悠遊聯名白金卡
+cardfaces/union-bank-of-taiwan-b2ac160df3.svg,true,Union Bank Of Taiwan,visa,TW,Credit,463781,聯邦全國一卡通御璽卡
+cardfaces/union-bank-of-taiwan-bc7393138c.svg,true,Union Bank Of Taiwan,mastercard,TW,Credit,515709,聯邦幸福M悠遊鈦商卡
+cardfaces/union-bank-of-taiwan-d86218883e.svg,true,Union Bank Of Taiwan,visa,TW,Credit,410523,聯邦賴點商務御璽卡
+cardfaces/cathay-united-bank-8745139145.svg,true,Cathay United Bank,mastercard,TW,Credit,,蝦皮購物聯名鈦金卡
+cardfaces/chunghwa-post-8227dcf056.svg,true,Chunghwa Post,visa,TW,Debit,,郵政數位VISA卡
+cardfaces/bank-sinopac-17c66b823b.svg,true,Bank SinoPac,mastercard,TW,Credit,524196,鈦豐Combo卡
+cardfaces/bank-sinopac-12de0e82c0.svg,true,Bank SinoPac,mastercard,TW,Credit,524196,鈦豐卡
+cardfaces/american-express-859f3fff19.svg,true,American Express,amex,US,Credit,,American Express® Gold Card (Rose Gold)
+cardfaces/american-express-d1e4a4754a.svg,true,American Express,amex,US,Credit,,American Express® Plum Card®
+cardfaces/apple-0b05c1938e.svg,true,Apple,mastercard,US,Credit,,Apple Card
+cardfaces/bank-of-america-5d89582724.svg,true,Bank of America,visa,US,Debit,425628,Bank of America Visa Debit Card
+cardfaces/bank-of-america-1c30c6f502.svg,true,Bank of America,mastercard,US,Credit,,BankAmericard® Credit Card
+cardfaces/barclays-us-d9794b1f18.svg,true,Barclays US,visa,US,Credit,,Barclaycard Uber Credit Card
+cardfaces/american-express-f6ce17af6a.svg,true,American Express,amex,US,Credit,341109,Blue Cash Everyday
+cardfaces/bluebanc-37452624b4.svg,true,BlueBanc,mastercard,US,Debit,,BlueBanc Corporate Spend
+cardfaces/cash-app-0dd7ec6622.svg,true,Cash App,visa,US,Debit,,Cash App Card
+cardfaces/cash-app-fbebfc640b.svg,true,Cash App,visa,US,Debit,,Cash App Metal
+cardfaces/bank-of-america-66c6c67376.svg,true,Bank of America,visa,US,Credit,440066,Cash Rewards Credit Card
+cardfaces/bank-of-america-d94d3e8032.svg,true,Bank of America,mastercard,US,Credit,,Cash Rewards Credit Card
+cardfaces/chase-7e372d42c8.svg,true,Chase,visa,US,Debit,,Chase Debit Card
+cardfaces/chase-f046d806d5.svg,true,Chase,visa,US,Credit,,Chase Freedom
+cardfaces/chase-655cfec51f.svg,true,Chase,mastercard,US,Credit,521307,Chase Freedom Flex
+cardfaces/chase-c1f6866539.svg,true,Chase,visa,US,Debit,,Chase Private Client Debit Card
+cardfaces/chime-82e7f5f799.svg,true,Chime,visa,US,Debit,498503,Chime
+cardfaces/citibank-fc155fff2e.svg,true,Citibank,mastercard,US,Debit,,Citigold
+cardfaces/bank-of-america-8d729323f7.svg,true,Bank of America,mastercard,US,Credit,,Customized Cash Rewards Credit Card
+cardfaces/bank-of-america-d7dd9896e0.svg,true,Bank of America,visa,US,Credit,440066,Customized Cash Rewards Credit Card
+cardfaces/dasherdirect-13ef98584a.svg,true,DasherDirect,visa,US,Debit,444607,DasherDirect Prepaid Card
+cardfaces/deep-blue-5b4d71b44a.svg,true,Deep Blue,mastercard,US,Debit,524708,Deep Blue Debit
+cardfaces/american-express-0f543c874f.svg,true,American Express,amex,US,Credit,,Delta SkyMiles® Reserve American Express Card (747 Design)
+cardfaces/american-express-ecacd6134c.svg,true,American Express,amex,US,Credit,379799,Hilton Honors American Express Aspire Card
+cardfaces/american-express-e5c975298a.svg,true,American Express,amex,US,Credit,379799,Hilton Honors American Express Card
+cardfaces/american-express-c7a37a85f6.svg,true,American Express,amex,US,Credit,,Hilton Honors American Express Surpass Card
+cardfaces/hsbc-bank-usa-dc1701c7bd.svg,true,HSBC Bank (USA),mastercard,US,Credit,,HSBC Premier MasterCard
+cardfaces/hsbc-bank-usa-6a87571759.svg,true,HSBC Bank (USA),mastercard,US,Debit,,HSBC Premier MasterCard Debit
+cardfaces/chase-a28df739e8.svg,true,Chase,mastercard,US,Credit,546604,IHG Rewards
+cardfaces/krak-2e07ae9513.svg,true,Krak,mastercard,US,Debit,53211342,Krak Card
+cardfaces/krak-c4ea51c424.svg,true,Krak,mastercard,US,Debit,53211342,Krak Card Virtual
+cardfaces/chase-1f9c435c50.svg,true,Chase,visa,US,Credit,,Marriott Bonvoy Bountiful® Credit Card
+cardfaces/american-express-501fcc0680.svg,true,American Express,amex,US,Credit,341258,Marriott Bonvoy Brilliant® American Express® Card
+cardfaces/bank-of-america-be439cb02d.svg,true,Bank of America,mastercard,US,Credit,,MLB™ Cash Rewards MasterCard
+cardfaces/morgan-stanley-a23f42baa3.svg,true,Morgan Stanley,mastercard,US,Debit,552492,Morgan Stanley CashPlus Debit Card
+cardfaces/netspend-1195372071.svg,true,Netspend,mastercard,US,Debit,529062,Netspend Prepaid Card
+cardfaces/paypal-ba495696e6.svg,true,PayPal,mastercard,US,Debit,514377,PayPal Debit Mastercard
+cardfaces/american-express-3b062f7d55.svg,true,American Express,amex,US,Credit,,Platinum Card®
+cardfaces/american-express-c515efd1eb.svg,true,American Express,amex,US,Credit,,Platinum Card® (Floral)
+cardfaces/bank-of-america-563a6f4e07.svg,true,Bank of America,visa,US,Credit,,Premium Rewards® Credit Card
+cardfaces/bank-of-america-d02501c5a7.svg,true,Bank of America,visa,US,Credit,,Premium Rewards® Elite Credit Card
+cardfaces/chase-5492bd3a70.svg,true,Chase,visa,US,Credit,,Prime Visa
+cardfaces/american-express-ded2b34ee6.svg,true,American Express,amex,US,Debit,370914,Rewards Checking Card
+cardfaces/chase-b02e30c619.svg,true,Chase,visa,US,Debit,,Sapphire Banking Debit Card
+cardfaces/chase-0259ee0fcd.svg,true,Chase,visa,US,Credit,,Sapphire Preferred
+cardfaces/chase-61a388e8f8.svg,true,Chase,visa,US,Credit,,Sapphire Reserve
+cardfaces/shopify-4ead019906.svg,true,Shopify,visa,US,Credit,485954,Shopify Balance Card
+cardfaces/chase-ec324bd51e.svg,true,Chase,visa,US,Credit,,The Ritz-Carlton® Credit Card
+cardfaces/charles-schwab-bank-796bff615f.svg,true,Charles Schwab Bank,visa,US,Debit,,The Schwab Bank Visa® Platinum Debit Card
+cardfaces/bank-of-america-408c7e95f3.svg,true,Bank of America,visa,US,Credit,,Travel Rewards Credit Card
+cardfaces/bank-of-america-d39fbe4f4e.svg,true,Bank of America,visa,US,Credit,,Unlimited Cash Rewards Credit Card
+cardfaces/chase-9a2531fbfc.svg,true,Chase,visa,US,Credit,,World of Hyatt Credit Card
+cardfaces/x-3071162b5b.svg,true,X,visa,US,Debit,,X Card
+cardfaces/american-express-da7d49a960.svg,true,American Express,,,,,Hilton Honors American Express Card
+cardfaces/american-express-c31f63a010.svg,true,American Express,,,,,Supplementary Gold Card
+cardfaces/chase-uk-e9caee8126.svg,true,Chase UK,,,,,Chase Debit Card
+cardfaces/china-minsheng-bank-0675b8efc6.svg,true,China Minsheng Bank,unionpay,CN,Debit,,八桂幸福卡（创）
+cardfaces/china-minsheng-bank-53552957b9.svg,true,China Minsheng Bank,unionpay,CN,Debit,,八桂幸福卡（福）
+cardfaces/china-minsheng-bank-59384e4884.svg,true,China Minsheng Bank,unionpay,CN,Debit,,八桂幸福卡（健）
+cardfaces/china-minsheng-bank-4f718d4de9.svg,true,China Minsheng Bank,unionpay,CN,Debit,,八桂幸福卡（居）
+cardfaces/china-minsheng-bank-57b4d60aa6.svg,true,China Minsheng Bank,unionpay,CN,Debit,,八桂幸福卡（美）
+cardfaces/china-minsheng-bank-0f5e5a34a7.svg,true,China Minsheng Bank,unionpay,CN,Debit,,八桂幸福卡（食）
+cardfaces/china-minsheng-bank-6e6506a056.svg,true,China Minsheng Bank,unionpay,CN,Debit,,八桂幸福卡（行）
+cardfaces/china-minsheng-bank-42d9d86e7f.svg,true,China Minsheng Bank,unionpay,CN,Debit,,八桂幸福卡（优居）
+cardfaces/china-minsheng-bank-037d6f3e13.svg,true,China Minsheng Bank,unionpay,CN,Debit,,滨惠连联主题借记卡
+cardfaces/china-minsheng-bank-28aaa644a4.svg,true,China Minsheng Bank,unionpay,CN,Debit,,大家财险联名卡（黑）
+cardfaces/china-minsheng-bank-b664415284.svg,true,China Minsheng Bank,unionpay,CN,Debit,,大家财险联名卡（蓝）
+cardfaces/china-minsheng-bank-06d3ad548d.svg,true,China Minsheng Bank,unionpay,CN,Debit,,大统集团联名卡-活力版
+cardfaces/china-minsheng-bank-22ced5caf3.svg,true,China Minsheng Bank,unionpay,CN,Debit,,大统集团联名卡-青春版
+cardfaces/china-minsheng-bank-f2a789630d.svg,true,China Minsheng Bank,unionpay,CN,Debit,,电子科技大学联名卡-宣邦楼
+cardfaces/china-minsheng-bank-80dd4b37fc.svg,true,China Minsheng Bank,unionpay,CN,Debit,,电子科技大学联名卡-主楼
+cardfaces/china-minsheng-bank-40a5a15bce.svg,true,China Minsheng Bank,unionpay,CN,Debit,,海惠卡
+cardfaces/china-minsheng-bank-ee6c6ffd34.svg,true,China Minsheng Bank,unionpay,CN,Debit,,海丝版闽惠卡
+cardfaces/china-minsheng-bank-89267f78f9.svg,true,China Minsheng Bank,unionpay,CN,Debit,,合力超市联名卡
+cardfaces/china-minsheng-bank-0bdb2e63df.svg,true,China Minsheng Bank,unionpay,CN,Debit,,惠生活主题无界卡
+cardfaces/china-minsheng-bank-469399f09c.svg,true,China Minsheng Bank,unionpay,CN,Debit,,济南民生物流一卡通
+cardfaces/china-minsheng-bank-db0637ec72.svg,true,China Minsheng Bank,unionpay,CN,Debit,,佳发教育联名借记卡
+cardfaces/china-minsheng-bank-6fb6586653.svg,true,China Minsheng Bank,unionpay,CN,Debit,,乐秦-i咸阳卡
+cardfaces/china-minsheng-bank-b7554d389d.svg,true,China Minsheng Bank,unionpay,CN,Debit,,陇原竞技联名借记卡
+cardfaces/china-minsheng-bank-214f5afa09.svg,true,China Minsheng Bank,unionpay,CN,Debit,,洛享卡（牡丹）
+cardfaces/china-minsheng-bank-f5b04167eb.svg,true,China Minsheng Bank,unionpay,CN,Debit,,洛享卡（神都）
+cardfaces/china-minsheng-bank-4e28d2cb8f.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生嗨购卡—普卡
+cardfaces/china-minsheng-bank-5be10e9f74.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生惠聚赣鄱卡
+cardfaces/china-minsheng-bank-65fcbbfebd.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生惠生活-小八乐购卡
+cardfaces/china-minsheng-bank-6c76253dc0.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生惠生活联名卡-国风卡
+cardfaces/china-minsheng-bank-5b189bef9e.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生惠生活联名卡-魔方卡
+cardfaces/china-minsheng-bank-1042bc403e.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生冀享卡（保定）
+cardfaces/china-minsheng-bank-4c464088fb.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生冀享卡（沧州）
+cardfaces/china-minsheng-bank-3519d095bb.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生冀享卡（邯郸）
+cardfaces/china-minsheng-bank-237392ed5c.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生冀享卡（衡水）
+cardfaces/china-minsheng-bank-c931e3aeff.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生冀享卡（秦皇岛）
+cardfaces/china-minsheng-bank-e211f3374f.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生冀享卡（石家庄）
+cardfaces/china-minsheng-bank-558c075246.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生冀享卡（唐山）
+cardfaces/china-minsheng-bank-82387eafb9.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生冀享卡（张家口）
+cardfaces/china-minsheng-bank-c969d73574.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生农场优享club梵高卡
+cardfaces/china-minsheng-bank-9098726cc1.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生上海德邦快递联名卡
+cardfaces/china-minsheng-bank-e7b3e8cfbd.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生同行卡-华蒙星篮球卡
+cardfaces/china-minsheng-bank-818cf32c34.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生同行卡-男孩版
+cardfaces/china-minsheng-bank-c6ca15f529.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生同行卡-女孩版
+cardfaces/china-minsheng-bank-69de2bdcbe.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生同行卡-守望自然江豚卡
+cardfaces/china-minsheng-bank-bb33c782dc.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生同行卡-守望自然母子情深卡
+cardfaces/china-minsheng-bank-2a1cd02089.svg,true,China Minsheng Bank,unionpay,CN,Debit,,民生同行卡-守望自然熊猫卡
+cardfaces/china-minsheng-bank-43c2cb9967.svg,true,China Minsheng Bank,unionpay,CN,Debit,,闽惠卡
+cardfaces/china-minsheng-bank-9a8836c8a2.svg,true,China Minsheng Bank,unionpay,CN,Debit,,闽惠卡—福州福卡
+cardfaces/china-minsheng-bank-366b4abbd6.svg,true,China Minsheng Bank,unionpay,CN,Debit,,闽惠卡—龙岩福卡
+cardfaces/china-minsheng-bank-119710bbc4.svg,true,China Minsheng Bank,unionpay,CN,Debit,,闽惠卡—宁德福卡
+cardfaces/china-minsheng-bank-4feb0ccd6f.svg,true,China Minsheng Bank,unionpay,CN,Debit,,闽惠卡—莆田福卡
+cardfaces/china-minsheng-bank-1932fc1cb8.svg,true,China Minsheng Bank,unionpay,CN,Debit,,闽惠卡—漳州福卡
+cardfaces/china-minsheng-bank-4a5c31a16d.svg,true,China Minsheng Bank,unionpay,CN,Debit,,明康汇联名卡
+cardfaces/china-minsheng-bank-9869da59f8.svg,true,China Minsheng Bank,unionpay,CN,Debit,,欧亚集团联名卡
+cardfaces/china-minsheng-bank-60e80e2aa5.svg,true,China Minsheng Bank,unionpay,CN,Debit,,瓯悦卡
+cardfaces/china-minsheng-bank-076db027c1.svg,true,China Minsheng Bank,unionpay,CN,Debit,,青惠卡（五月的风版）
+cardfaces/china-minsheng-bank-15c9b1f1a5.svg,true,China Minsheng Bank,unionpay,CN,Debit,,青惠卡（栈桥版）
+cardfaces/china-minsheng-bank-3198388c2c.svg,true,China Minsheng Bank,unionpay,CN,Debit,,荣程联名卡
+cardfaces/china-minsheng-bank-7be5497b42.svg,true,China Minsheng Bank,unionpay,CN,Debit,,顺丰速运联名借记卡
+cardfaces/china-minsheng-bank-00aa6d4167.svg,true,China Minsheng Bank,unionpay,CN,Debit,,四川大学校友联名卡黑色版
+cardfaces/china-minsheng-bank-fcf7eb024c.svg,true,China Minsheng Bank,unionpay,CN,Debit,,四川大学校友联名卡红色版
+cardfaces/china-minsheng-bank-a1cb2f406b.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-常州
+cardfaces/china-minsheng-bank-0da9296b22.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-连云港
+cardfaces/china-minsheng-bank-6e70ebdcb7.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-南京
+cardfaces/china-minsheng-bank-0e0a43a304.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-南通
+cardfaces/china-minsheng-bank-d2728ccdf0.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-苏州
+cardfaces/china-minsheng-bank-f6b174fbb8.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-宿迁
+cardfaces/china-minsheng-bank-bbdb66e51c.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-泰州
+cardfaces/china-minsheng-bank-fb2e09a42b.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-无锡
+cardfaces/china-minsheng-bank-76d260c6c3.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-徐州
+cardfaces/china-minsheng-bank-882d3d99a5.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-盐城
+cardfaces/china-minsheng-bank-4b93b4fbab.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-扬州
+cardfaces/china-minsheng-bank-4e3e05bb60.svg,true,China Minsheng Bank,unionpay,CN,Debit,,苏韵城市主题卡-镇江
+cardfaces/china-minsheng-bank-7a2aa65982.svg,true,China Minsheng Bank,unionpay,CN,Debit,,享道联名卡（司机端卡）
+cardfaces/china-minsheng-bank-7de24b6b03.svg,true,China Minsheng Bank,unionpay,CN,Debit,,新鹏城联名卡（极简版）
+cardfaces/china-minsheng-bank-8bb44c51f0.svg,true,China Minsheng Bank,unionpay,CN,Debit,,信阳西亚联名卡（美好）
+cardfaces/china-minsheng-bank-a0b3d497e0.svg,true,China Minsheng Bank,unionpay,CN,Debit,,信阳西亚联名卡（微笑）
+cardfaces/china-minsheng-bank-55080990bb.svg,true,China Minsheng Bank,unionpay,CN,Debit,,兴龙广缘联名卡横版
+cardfaces/china-minsheng-bank-faaaa64e10.svg,true,China Minsheng Bank,unionpay,CN,Debit,,椰子薪资理财卡
+cardfaces/china-minsheng-bank-5593bd68d4.svg,true,China Minsheng Bank,unionpay,CN,Debit,,银联普通IC卡
+cardfaces/china-minsheng-bank-10baf5f03e.svg,true,China Minsheng Bank,unionpay,CN,Debit,,悠享家卡
+cardfaces/china-minsheng-bank-181810ee3e.svg,true,China Minsheng Bank,unionpay,CN,Debit,,豫通卡（魅力版）
+cardfaces/china-minsheng-bank-b04747d223.svg,true,China Minsheng Bank,unionpay,CN,Debit,,豫通卡（双汇联名版）
+cardfaces/china-minsheng-bank-4cd059a8fb.svg,true,China Minsheng Bank,unionpay,CN,Debit,,悦来悦喜联名借记卡（蓝色）
+cardfaces/china-minsheng-bank-fea29623a1.svg,true,China Minsheng Bank,unionpay,CN,Debit,,云蒙惠卡（草原版）
+cardfaces/china-minsheng-bank-2c53dced1a.svg,true,China Minsheng Bank,unionpay,CN,Debit,,云蒙惠卡（胡杨林版)
+cardfaces/china-minsheng-bank-fa3617a23d.svg,true,China Minsheng Bank,unionpay,CN,Debit,,云蒙惠卡（家家悦联名版）
+cardfaces/china-minsheng-bank-0617ec8ec8.svg,true,China Minsheng Bank,unionpay,CN,Debit,,浙+主题卡
+cardfaces/china-minsheng-bank-68321099c2.svg,true,China Minsheng Bank,unionpay,CN,Debit,,重百联名卡普卡
+cardfaces/dbs-bank-8d2e3f72e5.svg,true,DBS Bank,mastercard,SG,Debit,,PAssion POSB Debit Card
+cardfaces/first-commercial-bankbank-f67bcb48ad.svg,true,First Commercial BankBank,visa,TW,Credit,,第一銀行悠遊聯名白金卡
+cardfaces/hsbc-singapore-0e9599ce52.svg,true,HSBC Singapore,visa,SG,Debit,,HSBC Premier EGA Debit
+cardfaces/maybank-sg-72077dc34b.svg,true,Maybank SG,mastercard,SG,Debit,,Maybank Platinum Debit Card
+cardfaces/ping-an-bank-e3196814f3.svg,true,Ping An Bank,unionpay,CN,Debit,,厦航
+cardfaces/ping-an-bank-9a481597d2.svg,true,Ping An Bank,,,,,宇宙软着陆金卡
+cardfaces/shanghai-pudong-development-bank-faf38abbae.svg,true,Shanghai Pudong Development Bank,,,,,12栋1
+cardfaces/the-hongkong-and-shanghai-banking-corporation-599ab39796.svg,true,The Hongkong and Shanghai Banking Corporation,mastercard,HK,Debit,,HSBC Mastercard Debit 滙豐萬事達卡扣賬卡 (新)
+cardfaces/the-hongkong-and-shanghai-banking-corporation-29822280e9.svg,true,The Hongkong and Shanghai Banking Corporation,mastercard,HK,Credit,,HSBC Premier MasterCard 滙豐卓越理財信用卡 (Old)
+cardfaces/the-toronto-dominion-bank-e83759e1f2.svg,true,The Toronto-Dominion Bank,mastercard,CA,Debit,,TD Cash Back Visa Card
+cardfaces/trading-212-2efe267d98.svg,true,Trading 212,mastercard,GB,Debit,,Trading 212 Virtual Card (Black)
+cardfaces/trading-212-905b9d3bb5.svg,true,Trading 212,mastercard,GB,Debit,,Trading 212 Virtual Card (Cyan)
+cardfaces/trading-212-46584136fa.svg,true,Trading 212,mastercard,GB,Debit,,Trading 212 Virtual Card (Green)
+cardfaces/trading-212-4e559714f3.svg,true,Trading 212,mastercard,GB,Debit,,Trading 212 Virtual Card (Orange)
+cardfaces/trading-212-4f0eb5d9d6.svg,true,Trading 212,mastercard,GB,Debit,,Trading 212 Virtual Card (Pink)
+cardfaces/trading-212-d495bd6aba.svg,true,Trading 212,mastercard,GB,Debit,,Trading 212 Virtual Card (White)
+cardfaces/trading-212-9c21b86382.svg,true,Trading 212,mastercard,GB,Debit,,Trading 212 Virtual Card (Yellow)
+cardfaces/wise-1b977c5756.svg,true,Wise,visa,SG,Debit,,Wise Card Singapore (Visa)
+cardfaces/wise-b3fd727f5c.svg,true,Wise,visa,GB,Debit,,Wise Infinite Card (Virtual Blue)

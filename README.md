@@ -43,7 +43,7 @@
 
 银行卡片正面设计图（空白卡面，无芯片 / 无卡号），统一 **1000×630 WebP**，比例 1.586，用于卡面展示。
 
-全部平铺在 `cardfaces/` 下，文件名 `<银行slug>-<编号>.svg`（如 `bank-of-america-0231.svg`）；无银行标识的用 `<品牌>-<编号>.svg` 或 `generic-<编号>.svg`，共 **272** 张。来源：uscardforum / cloudfront / paypal / cubeupload（微信截条已剔除）。
+全部平铺在 `cardfaces/` 下，文件名 `<银行slug>-<编号>.svg`（如 `bank-of-america-0231.svg`）；无银行标识的用 `<品牌>-<编号>.svg` 或 `generic-<编号>.svg`，共 **1084** 张。来源：uscardforum / cloudfront / paypal / cubeupload / Cardentify(cards.no2.ac) / arklab.top；全部为 1000×630 统一规格。
 
 完整卡面在 `cardfaces/` 主目录；局部裁切、卡背面等不完整的设计稿移到 `cardfaces/rejects/`，`index.csv` 的 `is_full_card` 列标明。
 
@@ -51,7 +51,7 @@
 https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/cardfaces/bank-of-america-0231.svg
 ```
 
-银行、品牌、国家、是否完整卡面见 `cardfaces/index.csv`。
+银行、品牌、国家、卡类型、`bins`、是否完整卡面见 `cardfaces/index.csv`（`bins` 为该卡面已知卡号前缀，可直接用于精确匹配）。
 
 仅保留 `.svg`（1000×630 容器，内嵌 WebP 像素，单张约 24 KB，视觉与原图 1:1）。
 
