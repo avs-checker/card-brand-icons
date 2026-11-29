@@ -36,3 +36,20 @@
 | verve | <img src="https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/regional/verve.svg?sanitize=true" width="60"> | — | — |
 | visa | — | <img src="https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/datatrans/visa.svg?sanitize=true" width="60"> <img src="https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/datatrans/visa-alt.svg?sanitize=true" width="60"> | <img src="https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/aaronfagan/visa.svg?sanitize=true" width="50"> |
 | vpay | <img src="https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/regional/vpay.svg?sanitize=true" width="60"> | <img src="https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/datatrans/vpay.svg?sanitize=true" width="60"> | — |
+
+---
+
+## 卡面素材（cardfaces）
+
+银行卡片正面设计图（空白卡面，无芯片 / 无卡号），统一 **1000×630 WebP**，比例 1.586，用于卡面展示。
+
+| 目录 | 数量 | 来源 |
+|---|---|---|
+| `cardfaces/uscc` | 272 | uscardforum / cloudfront / paypal / cubeupload |
+| `cardfaces/wechat` | 18 | 微信截取，多为局部条状 |
+
+```text
+https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/cardfaces/uscc/u_cubeupload_com/0232_card.webp
+```
+
+文件名为序号，与银行对应关系见 `cardfaces/index.csv`（待人工标注）。
