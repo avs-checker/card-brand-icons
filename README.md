@@ -43,13 +43,13 @@
 
 银行卡片正面设计图（空白卡面，无芯片 / 无卡号），统一 **1000×630 WebP**，比例 1.586，用于卡面展示。
 
-全部平铺在 `cardfaces/` 下，文件名 `NNNN_card.svg`（编号连续，缺号即已剔除），共 **272** 张。来源：uscardforum / cloudfront / paypal / cubeupload（微信截条已剔除）。
+全部平铺在 `cardfaces/` 下，文件名 `<银行slug>-<编号>.svg`（如 `bank-of-america-0231.svg`）；无银行标识的用 `<品牌>-<编号>.svg` 或 `generic-<编号>.svg`，共 **272** 张。来源：uscardforum / cloudfront / paypal / cubeupload（微信截条已剔除）。
 
 ```text
-https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/cardfaces/0231_card.svg
+https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/cardfaces/bank-of-america-0231.svg
 ```
 
-文件名为序号，与银行对应关系见 `cardfaces/index.csv`（待人工标注）。
+银行、品牌、国家、是否完整卡面见 `cardfaces/index.csv`。
 
 仅保留 `.svg`（1000×630 容器，内嵌 WebP 像素，单张约 24 KB，视觉与原图 1:1）。
 

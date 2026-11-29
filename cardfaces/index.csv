@@ -1,21 +1,152 @@
 file,is_full_card,bank,brand,country,notes
-cardfaces/0152_card.svg,true,AOD FEDERAL CREDIT UNION,visa,UNITED STATES,美国国旗斜构图
-cardfaces/0171_card.svg,true,中国建设银行 CHINA CONSTRUCTION BANK,unionpay,CHINA,银灰底五彩50喷涂
-cardfaces/0191_card.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,黑金百夫长花纹边
-cardfaces/0211_card.svg,true,MORGAN STANLEY / AMERICAN EXPRESS,amex,UNITED STATES,黑底细竖条纹
-cardfaces/0231_card.svg,true,BANK OF AMERICA,visa,UNITED STATES,深红几何斜带
-cardfaces/0251_card.svg,true,,mastercard,UNITED STATES,银灰底橙线IHG
-cardfaces/0271_card.svg,true,CITI,mastercard,UNITED STATES,深青线框纹章
-cardfaces/0291_card.svg,true,FIDELITY INVESTMENTS,visa,UNITED STATES,绿渐变水印标志
-cardfaces/0311_card.svg,true,OCCU,visa,UNITED STATES,黑底白字极简
-cardfaces/0331_card.svg,true,CTBC BANK 中國信託銀行,visa,TAIWAN,黑白线框蓝球体
-cardfaces/0113_card.svg,true,HSBC,,UNITED KINGDOM,红狮低多边形灰底
-cardfaces/0120_card.svg,true,us bank,visa,UNITED STATES,海滩日落海龟
-cardfaces/0128_card.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,银灰百夫长
-cardfaces/0136_card.svg,true,,discover,UNITED STATES,曼哈顿天际线
-cardfaces/0142_card.svg,true,HSBC,unionpay,UNITED KINGDOM,黑色钻石狮头
-cardfaces/0145_card.svg,true,HSBC,mastercard,UNITED KINGDOM,黑金大理石纹
-cardfaces/0146_card.svg,true,BARCLAYS,visa,UNITED KINGDOM,黑底银色弧光
-cardfaces/0147_card.svg,true,AMERICAN EXPRESS,amex,UNITED STATES,深底绿植百夫长
-cardfaces/0149_card.svg,true,,visa,UNITED STATES,墨绿蔬菜纹理
-cardfaces/0150_card.svg,true,CHASE,visa,UNITED STATES,紫格联合航空
+cardfaces/acorns-0373.svg,true,Acorns,visa,US,绿底橡果debit
+cardfaces/agricultural-bank-of-china-0155.svg,true,Agricultural Bank of China,unionpay,CN,农行借记绿水滴
+cardfaces/ally-0195.svg,true,Ally,mastercard,US,借记卡
+cardfaces/american-express-0125.svg,false,American Express,amex,US,百夫长局部裁切
+cardfaces/american-express-0140.svg,true,American Express,amex,FR,运通空白模板卡
+cardfaces/american-express-0144.svg,false,American Express,amex,CA,百夫长黑金
+cardfaces/american-express-0196.svg,true,American Express,amex,US,百夫长Business
+cardfaces/american-express-0197.svg,true,American Express,amex,US,亚马逊商务黑卡
+cardfaces/american-express-0199.svg,true,American Express,amex,,商务加卡
+cardfaces/american-express-0200.svg,true,American Express,amex,US,运通BlueCash
+cardfaces/american-express-0203.svg,false,American Express,amex,US,达美航空联名
+cardfaces/american-express-0205.svg,true,American Express,amex,US,百夫长绿卡
+cardfaces/american-express-0206.svg,true,American Express,amex,US,希尔顿蓝卡
+cardfaces/american-express-0207.svg,true,American Express,amex,US,希尔顿荣誉客会
+cardfaces/american-express-0209.svg,true,American Express,amex,,万豪联名
+cardfaces/american-express-0210.svg,true,American Express,amex,US,运通万豪联名卡
+cardfaces/american-express-0214.svg,true,American Express,amex,US,商务卡酒红
+cardfaces/american-express-0340.svg,false,American Express,amex,CA,加航Aeroplan
+cardfaces/american-express-0342.svg,true,American Express,amex,US,花卉版
+cardfaces/american-express-0350.svg,false,American Express,amex,US,Preferred灰白
+cardfaces/american-express-0363.svg,false,American Express,amex,,希尔顿卡背面
+cardfaces/american-express-0364.svg,true,American Express,amex,US,百夫长金卡空白
+cardfaces/american-express-0374.svg,true,American Express,amex,US,金卡百夫长空白
+cardfaces/anz-0367.svg,false,ANZ,visa,AU,ANZ粉色卡局部
+cardfaces/apple-0360.svg,false,Apple,other,US,苹果账户卡
+cardfaces/apple-cash-0168.svg,true,Apple Cash,visa,US,苹果现金虚拟卡
+cardfaces/banana-republic-0326.svg,true,Banana Republic,visa,US,香蕉共和国灰卡
+cardfaces/bank-of-america-0117.svg,true,Bank of America,visa,US,美银校友联名借记
+cardfaces/bank-of-america-0139.svg,false,Bank of America,visa,,局部特写
+cardfaces/bank-of-america-0179.svg,true,Bank of America,visa,US,美银雕像借记卡
+cardfaces/bank-of-america-0218.svg,true,Bank of America,mastercard,US,美银白底模板
+cardfaces/bank-of-america-0224.svg,true,Bank of America,visa,US,粉红丝带联名
+cardfaces/bank-of-america-0227.svg,true,Bank of America,mastercard,US,卡其斜纹
+cardfaces/bank-of-america-0228.svg,false,Bank of America,visa,US,美银返现局部
+cardfaces/bank-of-america-0230.svg,true,Bank of America,mastercard,,定制返现
+cardfaces/bank-of-america-0232.svg,true,Bank of America,visa,US,美银红色借记卡
+cardfaces/bank-of-america-0235.svg,false,Bank of America,visa,US,旅行奖励卡
+cardfaces/bank-of-america-0237.svg,true,Bank of America,visa,US,密歇根校友
+cardfaces/bank-of-america-0289.svg,true,Bank of America,visa,US,返现卡
+cardfaces/bank-of-america-0383.svg,true,Bank of America,visa,US,密歇根校友M
+cardfaces/bank-of-china-0157.svg,false,Bank of China,mastercard,China,局部特写
+cardfaces/bank-of-china-0163.svg,true,中国银行,unionpay,CN,长城借记卡
+cardfaces/bank-of-china-0167.svg,true,Bank of China,unionpay,China,长城环球通
+cardfaces/bank-of-communications-0158.svg,true,Bank of Communications,unionpay,CN,交行太平洋借记
+cardfaces/bank-of-ningbo-0153.svg,false,宁波银行,unionpay,CN,汇通卡局部
+cardfaces/barclaycard-0135.svg,false,Barclaycard,mastercard,UK,背面缩略图
+cardfaces/barclaycard-0221.svg,true,Barclaycard,mastercard,GB,巴克莱奖励万事达
+cardfaces/bmo-0134.svg,true,BMO,mastercard,CA,麦吉尔校友
+cardfaces/bmo-0376.svg,true,BMO,mastercard,Canada,蓝色几何
+cardfaces/brex-0238.svg,true,Brex,mastercard,US,黑灰极简
+cardfaces/brex-0343.svg,true,Brex,mastercard,US,米色橙带
+cardfaces/brex-0344.svg,false,Brex,mastercard,US,Brex右侧裁切
+cardfaces/california-bank-trust-0124.svg,true,California Bank & Trust,visa,US,蓝黑波浪
+cardfaces/capital-one-0346.svg,true,Capital One,,,Venture X
+cardfaces/cash-app-0242.svg,true,Cash App,visa,US,CashApp黑卡
+cardfaces/center-parc-credit-union-0347.svg,true,Center Parc Credit Union,visa,US,信用社Visa借记
+cardfaces/charles-schwab-bank-0323.svg,true,Charles Schwab Bank,visa,US,嘉信借记竖条
+cardfaces/chase-0189.svg,true,Chase,visa,US,大通蓝宝石优选卡
+cardfaces/chase-0245.svg,false,Chase,visa,US,迪士尼冰雪
+cardfaces/chase-0247.svg,true,Chase,visa,US,Freedom
+cardfaces/chase-0248.svg,true,Chase,mastercard,US,Freedom Flex
+cardfaces/chase-0249.svg,true,Chase,visa,US,Chase自由无限
+cardfaces/chase-0252.svg,true,Chase,visa,,Ink商业返现
+cardfaces/chase-0253.svg,true,Chase,visa,US,大通商务优选卡
+cardfaces/chase-0256.svg,false,Chase,visa,US,私人客户借记
+cardfaces/chase-0258.svg,true,Chase,visa,US,蓝宝石
+cardfaces/chase-0260.svg,false,Chase,visa,US,西南航空卡局部
+cardfaces/chase-0262.svg,true,Chase,visa,,星战联名
+cardfaces/chase-0263.svg,true,Chase,visa,US,大通美联航联名卡
+cardfaces/chase-0269.svg,true,Chase,visa,US,Sapphire黑卡
+cardfaces/chase-0277.svg,false,Chase,visa,US,西南航空联名
+cardfaces/chase-0352.svg,true,Chase,visa,US,美联航Gateway
+cardfaces/chase-0382.svg,false,Chase,visa,US,万豪Boundless
+cardfaces/chase-0384.svg,true,Chase,mastercard,US,IHG精英卡浅蓝
+cardfaces/china-citic-bank-international-0137.svg,true,China CITIC Bank International,mastercard,HK,中信国际Jewel
+cardfaces/china-construction-bank-0161.svg,false,中国建设银行,unionpay,CN,龙卡通储蓄卡
+cardfaces/china-merchants-bank-0154.svg,true,China Merchants Bank,unionpay,CN,飞鸟纹白金
+cardfaces/citi-0266.svg,true,Citi,mastercard,US,美航联名
+cardfaces/citi-0268.svg,true,Citi,mastercard,US,双倍返现
+cardfaces/citi-0354.svg,true,Citi,visa,US,灰底吉约纹
+cardfaces/citibank-0259.svg,true,Citibank,mastercard,,Citigold棕金
+cardfaces/citibank-0270.svg,false,Citibank,mastercard,US,花旗Premier裁切
+cardfaces/citibank-0353.svg,true,Citibank,mastercard,US,AAdvantage航图
+cardfaces/citizens-bank-0273.svg,true,Citizens Bank,visa,,薄荷绿借记
+cardfaces/clydesdale-bank-0241.svg,true,Clydesdale Bank,mastercard,UK,曼联联名
+cardfaces/columbia-bank-0274.svg,true,Columbia Bank,visa,US,哥伦比亚银行借记
+cardfaces/dcu-0193.svg,false,DCU,visa,US,绿色几何借记
+cardfaces/deserve-0279.svg,true,Deserve,mastercard,US,EDU学生卡
+cardfaces/discover-0182.svg,false,Discover,discover,US,纽约夜景
+cardfaces/discover-0280.svg,true,Discover,discover,US,Cashback三角形
+cardfaces/discover-0283.svg,false,Discover,discover,,上条裁切
+cardfaces/discover-0284.svg,true,Discover,discover,US,优胜美地风景卡
+cardfaces/discover-0287.svg,false,Discover,discover,US,彩虹圆点
+cardfaces/discover-bank-0281.svg,true,Discover Bank,discover,US,it卡蓝色模板
+cardfaces/e-trade-0356.svg,true,E*TRADE,mastercard,,纯紫借记
+cardfaces/fairwinds-credit-union-0290.svg,true,Fairwinds Credit Union,visa,US,深蓝帆形debit
+cardfaces/fidelity-0178.svg,false,Fidelity,visa,,上下裁切
+cardfaces/first-national-bank-of-omaha-0292.svg,true,First National Bank of Omaha,visa,US,第一银行蓝块
+cardfaces/generic-0114.svg,true,,,US,州旗图案无标识
+cardfaces/generic-0116.svg,true,,,,州主题卡 无品牌
+cardfaces/gesa-credit-union-0294.svg,true,Gesa Credit Union,visa,,蓝绿菱格
+cardfaces/hmbradley-0186.svg,true,HMBradley,mastercard,US,竖条纹薄荷绿
+cardfaces/hmbradley-0188.svg,false,HMBradley,mastercard,,四边裁切
+cardfaces/hmbradley-0295.svg,true,HMBradley,mastercard,US,黑色万事达借记
+cardfaces/hmbradley-0298.svg,false,HMBradley,mastercard,US,粉黑竖条
+cardfaces/hmbradley-0300.svg,true,HMBradley,mastercard,US,竖版借记
+cardfaces/hmbradley-0301.svg,true,HMBradley,mastercard,US,竖版带芯片
+cardfaces/hsbc-0185.svg,true,HSBC,mastercard,,紫狮Premier
+cardfaces/hsbc-0302.svg,true,HSBC,mastercard,GB,汇丰借记狮头
+cardfaces/hsbc-0304.svg,true,HSBC,mastercard,,狮头低多边形
+cardfaces/hsbc-0305.svg,true,HSBC,mastercard,,汇丰黑狮Premier
+cardfaces/hsbc-0377.svg,true,HSBC,visa,AU,汇丰白金借记卡
+cardfaces/icbc-0176.svg,false,ICBC,unionpay,CN,工行卡面无卡号
+cardfaces/jd-pay-0165.svg,false,JD Pay,unionpay,CN,京东闪付横幅
+cardfaces/jr-east-0129.svg,true,JR东日本,other,JP,绿色Suica企鹅卡
+cardfaces/jr-east-0362.svg,true,JR East,other,JP,西瓜交通卡
+cardfaces/mastercard-0127.svg,true,,mastercard,,苹果信用卡
+cardfaces/mastercard-0216.svg,false,,mastercard,US,苹果卡模板
+cardfaces/mastercard-0217.svg,true,,mastercard,,米色森林debit
+cardfaces/mastercard-0220.svg,false,,mastercard,,裁剪 无行名
+cardfaces/mastercard-0239.svg,true,,mastercard,US,凯尔特人队卡面
+cardfaces/mastercard-0366.svg,true,,mastercard,,黄色极简
+cardfaces/monifi-0308.svg,false,Monifi,visa,US,橙白斜切
+cardfaces/monzo-0332.svg,false,Monzo,mastercard,GB,纯色设计稿
+cardfaces/netspend-0310.svg,true,Netspend,visa,US,预付借记
+cardfaces/ocbc-0172.svg,false,OCBC,visa,SG,借记白金红橙
+cardfaces/penfed-0313.svg,true,PenFed,visa,US,灰底V字箭头
+cardfaces/penfed-credit-union-0312.svg,true,PenFed Credit Union,visa,US,灰底Debit
+cardfaces/pnc-bank-0315.svg,true,PNC Bank,visa,,彩色光绘
+cardfaces/pnc-bank-0316.svg,true,PNC Bank,visa,US,密歇根大学联名卡
+cardfaces/postal-savings-bank-of-china-0174.svg,true,邮政储蓄银行,unionpay,CN,U+卡借记
+cardfaces/remitly-0370.svg,false,Remitly,visa,US,Passbook借记
+cardfaces/revolut-0319.svg,false,Revolut,maestro,GB,蓝紫渐变
+cardfaces/sable-0321.svg,false,Sable,mastercard,US,局部无号码
+cardfaces/santander-0322.svg,true,Santander,mastercard,,红白火焰
+cardfaces/shanghai-public-transport-card-0164.svg,false,Shanghai Public Transport Card,,CN,交通卡非银行
+cardfaces/sofi-0372.svg,true,SoFi,mastercard,US,world debit
+cardfaces/sunflower-bank-0325.svg,true,Sunflower Bank,visa,,蓝色菱格
+cardfaces/td-0123.svg,true,TD,visa,CA,TD旅行卡
+cardfaces/treecard-0329.svg,false,Treecard,mastercard,GB,木纹质感
+cardfaces/u-s-bank-0184.svg,true,U.S. Bank,visa,US,Altitude
+cardfaces/u-s-bank-0333.svg,true,U.S. Bank,visa,US,Altitude Go红
+cardfaces/u-s-bank-0334.svg,false,U.S. Bank,visa,US,Altitude裁切
+cardfaces/upgrade-0380.svg,false,Upgrade,visa,US,纯绿借记
+cardfaces/varo-0336.svg,true,Varo,visa,,紫底马线稿
+cardfaces/venmo-0357.svg,true,Venmo,mastercard,US,Venmo白色借记卡
+cardfaces/verity-credit-union-0337.svg,true,Verity Credit Union,visa,US,西雅图市场风景卡
+cardfaces/visa-0121.svg,true,,visa,,虚拟卡绿色六边
+cardfaces/visa-0132.svg,false,,visa,US,Atmos奖励卡
+cardfaces/visa-0226.svg,true,,visa,US,阿拉斯加航空
+cardfaces/zolve-0175.svg,true,Zolve,visa,US,青绿Z标
