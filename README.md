@@ -45,6 +45,8 @@
 
 全部平铺在 `cardfaces/` 下，文件名 `<银行slug>-<编号>.svg`（如 `bank-of-america-0231.svg`）；无银行标识的用 `<品牌>-<编号>.svg` 或 `generic-<编号>.svg`，共 **272** 张。来源：uscardforum / cloudfront / paypal / cubeupload（微信截条已剔除）。
 
+完整卡面在 `cardfaces/` 主目录；局部裁切、卡背面等不完整的设计稿移到 `cardfaces/rejects/`，`index.csv` 的 `is_full_card` 列标明。
+
 ```text
 https://raw.githubusercontent.com/avs-checker/card-brand-icons/main/cardfaces/bank-of-america-0231.svg
 ```
