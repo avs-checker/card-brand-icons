@@ -3,7 +3,7 @@ cardfaces/30th-anniversary-edi-4d7a4230.svg,true,30th Anniversary Edi…,,,,,f6b
 cardfaces/7-eleven-265.svg,true,7-ELEVEN,visa,UNITED STATES,,,convenience-store icon p
 cardfaces/7-eleven-australia-102cfe3f95.svg,true,7-Eleven Australia,visa,AU,Prepaid,428313,7-Eleven Gift Card
 cardfaces/77-1015.svg,true,77 BANK,jcb,JAPAN,,,77 JCB借记卡
-cardfaces/8f8c375705.svg,true,株式会社ファミマデジタルワン,jcb,JP,Prepaid,357408,FamiPay JCB プリペイド
+cardfaces/famima-digital-one-8f8c375705.svg,true,株式会社ファミマデジタルワン,jcb,JP,Prepaid,357408,FamiPay JCB プリペイド
 cardfaces/abank-card-1019.svg,true,Abank Card,jcb,JAPAN,,,Only One Debit 样卡，日文“ふみふ
 cardfaces/abc-zhong-guo-nong-ye-1035.svg,true,ABC 中国农业银行,unionpay,CHINA,,,DEBIT; 绿色水滴卡面
 cardfaces/acb-1026.svg,true,ACB,jcb,VIETNAM,,,"'Prepaid', lime green; c"
@@ -1787,7 +1787,7 @@ cardfaces/bank-of-china-fd7dc3e5.svg,true,BANK OF CHINA,unionpay,CHINA,,,牛年�
 cardfaces/generic-fdb78f87.svg,true,,unionpay,CHINA,,,云闪付 二次元
 cardfaces/bank-of-china-fff34ae4.svg,true,BANK OF CHINA,unionpay,CHINA,,,1516614888432168
 cardfaces/chiba-bank-x-1011.svg,true,CHIBA BANK,jcb,JAPAN,,,89294_pic_debit_01.png
-cardfaces/16-bank-x-1020.svg,true,16 BANK,jcb,JP,,,89342_pic_debit_36.png
+cardfaces/16-bank-1020.svg,true,16 BANK,jcb,JP,,,89342_pic_debit_36.png
 cardfaces/american-express-x-1031.svg,true,AMERICAN EXPRESS,amex,US,,,0147_card
 cardfaces/aod-federal-credit-union-x-1032.svg,true,AOD FEDERAL CREDIT UNION,visa,UNITED STATES,,,American flag design; is
 cardfaces/china-merchants-bank-x-1034.svg,true,CHINA MERCHANTS BANK,unionpay,CHINA,,,0154_card
@@ -7295,7 +7295,7 @@ cardfaces/wu-han-tong-58f1eb.svg,true,武汉通,,CN,,,武汉通交联销售版
 cardfaces/wu-lu-mu-qi-00e4dd.svg,true,乌鲁木齐银行,,CN,,,U享易购信用卡
 cardfaces/wu-lu-mu-qi-88ee94.svg,true,乌鲁木齐银行,,CN,,,京东联名卡
 cardfaces/wu-lu-mu-qi-a4a4f2.svg,true,乌鲁木齐银行,,CN,,,京东联名信用卡
-cardfaces/x-3071162b5b.svg,true,X,visa,US,Debit,,X Card
+cardfaces/x-card-3071162b5b.svg,true,X,visa,US,Debit,,X Card
 cardfaces/xi-an-04b648.svg,true,西安银行,,CN,,,金丝路信用卡 - 标准卡  普卡
 cardfaces/xi-an-5c482b.svg,true,西安银行,,CN,,,金丝路信用卡 - 标准卡  钻石卡
 cardfaces/xi-an-7bcde0.svg,true,西安银行,,CN,,,延长壳牌联名信用卡
